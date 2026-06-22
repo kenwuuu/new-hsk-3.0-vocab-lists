@@ -1,0 +1,200 @@
+hsk_level,number,word,pinyin,pos,translation
+2,1,啊,a,auxiliary,"ah, oh"
+2,2,爱好,àihào,verb、noun,to like; hobby
+2,3,白色,báisè,noun,white
+2,4,班,bān,noun、（classifier）,"class, team; (measure word for groups)"
+2,5,帮,bāng,verb,to help
+2,6,帮忙,bāngmáng,verb,to help
+2,7,包,bāo,verb、noun、classifier,"to wrap, to pack; bag; measure word for bundles"
+2,8,本子,běnzi,noun,notebook
+2,9,比,bǐ,verb、preposition,to compare; than
+2,10,笔,bǐ,noun、（classifier）,pen; (measure word for writing tools)
+2,11,别,bié,adverb,"don’t, not bad"
+2,12,不错,búcuò,adjective,"not bad, pretty good"
+2,13,不好意思,bù hǎoyìsi,,"sorry, embarrassed"
+2,14,长,cháng,adjective,long
+2,15,车站,chēzhàn,noun,station
+2,16,出,chū,verb,"to go out, to leave"
+2,17,出国,chūguó,verb,to go abroad
+2,18,出来,chūlái,verb,to come out
+2,19,出门,chūmén,verb,to go out
+2,20,出去,chūqù,verb,to go out
+2,21,床,chuáng,noun,bed
+2,22,词,cí,noun,"word, term"
+2,23,次,cì,classifier、（adjective）,measure word of time or occasion; (next in order)
+2,24,从,cóng,preposition、（adverb）,from; (ever)
+2,25,从小,cóngxiǎo,adverb,from childhood
+2,26,错,cuò,adjective,"wrong, mistaken"
+2,27,打,dǎ,verb,"to hit, to play, to make"
+2,28,打车,dǎchē,verb,to take a taxi
+2,29,打开,dǎkāi,verb,to open
+2,30,但,dàn,conjunction、（adverb）,"but, however; (only, merely)"
+2,31,但是,dànshì,conjunction,"but, however"
+2,32,得,de,auxiliary,particle indicating degree or manner
+2,33,地,de,auxiliary,particle modifying an adjective into an adverb
+2,34,等,děng,verb、（preposition）,"to wait; (and so on, until)"
+2,35,地铁,dìtiě,noun,"subway, metro"
+2,36,点,diǎn,verb、（noun、classifier）,"to light, to ignite; (point, dot; to order)"
+2,37,懂,dǒng,verb,to understand
+2,38,动,dòng,verb,"to move, to act"
+2,39,饭馆,fànguǎn,noun,restaurant
+2,40,飞,fēi,verb,to fly
+2,41,高,gāo,adjective、noun,"tall, high; height"
+2,42,高中,gāozhōng,noun,high school
+2,43,告诉,gàosu,verb,to tell
+2,44,个子,gèzi,noun,"height, stature"
+2,45,跟,gēn,preposition、conjunction、（noun、verb）,"with; and; (heel; to follow, to accompany)"
+2,46,公交车,gōngjiāochē,noun,bus
+2,47,过,guò,verb,"to pass, to cross; excessive"
+2,48,过来,guòlái,verb,to come over
+2,49,过年,guònián,verb,to celebrate the New Year
+2,50,过去,guòqù,verb,to go over
+2,51,过,guo,auxiliary,particle indicating past experience
+2,52,还是,háishi,adverb、conjunction,still; or
+2,53,黑色,hēisè,noun,black
+2,54,红茶,hóngchá,noun,black tea
+2,55,红色,hóngsè,noun,red
+2,56,后面,hòumiàn,noun,"behind, back"
+2,57,花,huā,verb,to spend (money or time)
+2,58,花2,huā,noun、（adjective）,flower; (colorful)
+2,59,画,huà,verb、noun,"to draw, to paint; painting, picture"
+2,60,坏,huài,adjective,"bad, broken"
+2,61,回来,huílái,verb,to come back
+2,62,回去,huíqù,verb,to go back
+2,63,机场,jīchǎng,noun,airport
+2,64,机票,jīpiào,noun,airplane ticket
+2,65,记得,jìde,verb,to remember
+2,66,间,jiān,classifier、（noun）,measure word for rooms; between
+2,67,教,jiāo,verb,to teach
+2,68,教室,jiàoshì,noun,classroom
+2,69,介绍,jièshào,verb,to introduce
+2,70,进,jìn,verb,to enter
+2,71,近,jìn,adjective,"near, close"
+2,72,进来,jìnlái,verb,to come in
+2,73,进去,jìnqù,verb,to go in
+2,74,经常,jīngcháng,adverb,often
+2,75,酒店,jiǔdiàn,noun,hotel
+2,76,就,jiù,adverb、（preposition）,"just, then; (as early as, only, as soon as)"
+2,77,咖啡,kāfēi,noun,coffee
+2,78,开始,kāishǐ,verb、noun,to start; beginning
+2,79,开学,kāixué,verb,school starts
+2,80,考,kǎo,verb,"to test, to take an exam"
+2,81,考试,kǎoshì,verb、noun,to take an exam; exam
+2,82,可能,kěnéng,adjective、noun、verb,possible; possibility; may
+2,83,裤子,kùzi,noun,pants
+2,84,快,kuài,adjective、adverb,"fast; soon, quickly"
+2,85,快乐,kuàilè,adjective,"happy, joyful"
+2,86,快要,kuàiyào,adverb,"soon, almost"
+2,87,篮球,lánqiú,noun,basketball
+2,88,累,lèi,adjective、verb,tired; to tire
+2,89,离,lí,verb,"to leave, to be away from"
+2,90,里面,lǐmiàn,noun,inside
+2,91,楼,lóu,noun,"building, floor"
+2,92,路,lù,noun,"road, path"
+2,93,路上,lùshang,noun,on the road
+2,94,旅游,lǚyóu,verb,to travel
+2,95,绿茶,lǜchá,noun,green tea
+2,96,绿色,lǜsè,noun、（adjective）,green color; (green)
+2,97,慢,màn,adjective,slow
+2,98,没意思,méi yìsi,,"boring, uninteresting"
+2,99,每,měi,pronoun、（adverb）,"every, each; (per)"
+2,100,门,mén,noun,"door, gate"
+2,101,门口,ménkǒu,noun,"doorway, entrance"
+2,102,门票,ménpiào,noun,ticket
+2,103,面,miàn,suffix、（verb、noun、classifier）,"suffix indicating a person with a certain characteristic; (to face; side, aspect; measure word for flat objects)"
+2,104,名,míng,noun、classifier,"name, reputation; measure word for people"
+2,105,拿,ná,verb,"to take, to hold"
+2,106,那么,nàme,pronoun、conjunction,"so, like that; then"
+2,107,那样,nàyàng,pronoun,like that
+2,108,奶茶,nǎichá,noun,milk tea
+2,109,奶奶,nǎinai,noun,grandmother
+2,110,男孩儿,nánháir,noun,boy
+2,111,鸟,niǎo,noun,bird
+2,112,女孩儿,nǚháir,noun,girl
+2,113,旁边,pángbiān,noun,side
+2,114,跑,pǎo,verb,to run
+2,115,跑步,pǎobù,verb,"to run, jogging"
+2,116,票,piào,noun,ticket
+2,117,妻子,qīzi,noun,wife
+2,118,起来,qǐlái,verb,"to get up, to stand up; used after verbs to indicate upward movement or beginning"
+2,119,前面,qiánmiàn,noun,front
+2,120,晴,qíng,adjective,"sunny, clear"
+2,121,球,qiú,noun,"ball, sphere"
+2,122,让,ràng,verb、（preposition）,"to let, to allow; (by)"
+2,123,肉,ròu,noun,meat
+2,124,商场,shāngchǎng,noun,shopping mall
+2,125,上来,shànglái,verb,to come up
+2,126,上面,shàngmiàn,noun,"above, top"
+2,127,上去,shàngqù,verb,to go up
+2,128,上网,shàngwǎng,verb,"to go online, to surf the Internet"
+2,129,身体,shēntǐ,noun,body
+2,130,生日,shēngrì,noun,birthday
+2,131,时,shí,noun、（classifier）,"time, moment; (season, period)"
+2,132,事情,shìqing,noun,"matter, affair"
+2,133,手,shǒu,noun,hand
+2,134,手表,shǒubiǎo,noun,"watch, wristwatch"
+2,135,书包,shūbāo,noun,"backpack, schoolbag"
+2,136,舒服,shūfu,adjective,comfortable
+2,137,送,sòng,verb,"to give, to send, to see off"
+2,138,虽然,suīrán,conjunction,although
+2,139,所以,suǒyǐ,conjunction,"so, therefore"
+2,140,疼,téng,adjective、（verb）,"painful, sore; (to hurt)"
+2,141,踢,tī,verb,to kick
+2,142,题,tí,noun,"question, problem, topic"
+2,143,条,tiáo,classifier、（noun）,"measure word for long, thin, or strip-like objects; (clause, item)"
+2,144,跳舞,tiàowǔ,verb,to dance
+2,145,头,tóu,noun、（classifier）、（adjective）,head; (measure word for animals); (first)
+2,146,外国,wàiguó,noun,foreign country
+2,147,外面,wàimiàn,noun,outside
+2,148,完,wán,verb,to finish
+2,149,万,wàn,number,ten thousand
+2,150,往,wǎng,verb、preposition,to go; toward
+2,151,网上,wǎngshang,noun,online
+2,152,忘,wàng,verb,to forget
+2,153,位,wèi,classifier,measure word for people
+2,155,希望,xīwàng,verb,to hope
+2,156,洗,xǐ,verb,to wash
+2,157,洗手间,xǐshǒujiān,noun,"restroom, toilet"
+2,158,下来,xiàlái,verb,to come down
+2,159,下面,xiàmiàn,noun,"below, under"
+2,160,下去,xiàqù,verb,to go down
+2,161,小孩儿,xiǎoháir,noun,"child, little kid"
+2,162,小时候,xiǎoshíhou,noun,childhood
+2,163,笑,xiào,verb,"to laugh, to smile"
+2,164,姓,xìng,noun、verb,surname; to be surnamed
+2,165,姓名,xìngmíng,noun,full name
+2,166,颜色,yánsè,noun,color
+2,167,眼睛,yǎnjing,noun,eye
+2,168,药,yào,noun,"medicine, drug"
+2,169,药店,yàodiàn,noun,pharmacy
+2,170,爷爷,yéye,noun,grandfather
+2,171,一会儿,yíhuìr,numberclassifier、（adverb）,"a while, a moment; (soon, in a little while)"
+2,172,已经,yǐjīng,adverb,already
+2,173,一起,yìqǐ,adverb,together
+2,174,意思,yìsi,noun,"meaning, idea"
+2,175,阴,yīn,adjective,cloudy
+2,176,因为,yīnwèi,preposition、conjunction,because; because of
+2,177,游,yóu,verb,to swim
+2,178,游泳,yóuyǒng,verb,to swim
+2,179,有意思,yǒu yìsi,,"interesting, enjoyable"
+2,180,有时,yǒushí,adverb,sometimes
+2,181,右,yòu,noun,right
+2,182,右边,yòubian,noun,right side
+2,183,鱼,yú,noun,fish
+2,184,远,yuǎn,adjective,far
+2,185,运动,yùndòng,verb、noun,"to move, to exercise; sports, exercise"
+2,186,站,zhàn,noun,"station, stop; to stand"
+2,187,丈夫,zhàngfu,noun,husband
+2,188,这么,zhème,pronoun,"so, such, like this"
+2,189,这样,zhèyàng,pronoun,"like this, so"
+2,190,着,zhe,auxiliary,particle indicating ongoing action or state
+2,191,正,zhèng,adverb、（adjective）,"just, exactly, right; (straight)"
+2,192,周,zhōu,noun、（classifier）,"week; (measure word for circumference, cycle)"
+2,193,准备,zhǔnbèi,verb,to prepare
+2,194,自己,zìjǐ,pronoun,oneself
+2,195,走,zǒu,verb,to walk
+2,196,走路,zǒulù,verb,to walk
+2,197,足球,zúqiú,noun,"soccer, football"
+2,198,最,zuì,adverb,"most, -est"
+2,199,左,zuǒ,noun,left
+2,200,左边,zuǒbian,noun,left side

@@ -1,0 +1,1789 @@
+hsk_level,number,word,pinyin,pos,translation
+6,1,岸,àn,名,"shore, coast, bank"
+6,2,案例,ànlì,名,"case, example"
+6,3,按摩,ànmó,动,massage
+6,4,暗示,ànshì,动,"to hint, to imply"
+6,5,昂贵,ángguì,形,expensive
+6,6,白白,báibái,副,"in vain, for nothing"
+6,7,白领,báilǐng,名,white-collar worker
+6,8,摆,bǎi,动,"to place, to arrange"
+6,9,摆放,bǎifàng,动,"to put, to place"
+6,10,百分点,bǎifēndiǎn,名,percentage point
+6,11,百货,bǎihuò,名,department store
+6,12,摆脱,bǎituō,动,"to get rid of, to break away from"
+6,13,败,bài,动,"to be defeated, to fail"
+6,14,拜访,bàifǎng,动,"to visit, to call on"
+6,15,拜年,bàinián,动,to pay a New Year’s visit
+6,16,版,bǎn,名、量,"edition, version; measure word for editions"
+6,17,版本,bǎnběn,名,version
+6,18,伴随,bànsuí,动,to accompany
+6,19,扮演,bànyǎn,动,"to play the role of, to act as"
+6,20,榜样,bǎngyàng,名,"example, model"
+6,21,棒球,bàngqiú,名,baseball
+6,22,保管,bǎoguǎn,动,"to take care of, to keep"
+6,23,保健,bǎojiàn,动,health care
+6,24,保暖,bǎonuǎn,动,to keep warm
+6,25,保修,bǎoxiū,动,to guarantee repair
+6,26,保障,bǎozhàng,动、名,"to ensure, to guarantee; guarantee"
+6,27,爆,bào,动,"to explode, to burst"
+6,28,爆发,bàofā,动,to break out
+6,29,报刊,bàokān,名,newspapers and magazines
+6,30,暴力,bàolì,名,violence
+6,31,暴露,bàolù,动,to expose
+6,32,报社,bàoshè,名,newspaper office
+6,33,爆炸,bàozhà,动,to explode
+6,34,悲观,bēiguān,形,pessimistic
+6,35,悲剧,bēijù,名,tragedy
+6,36,悲伤,bēishāng,形,sad
+6,37,北极,běijí,名,North Pole
+6,38,北美洲,Běiměizhōu,名,North America
+6,39,被动,bèidòng,形,passive
+6,40,被迫,bèipò,动,to be forced
+6,41,背心,bèixīn,名,"vest, undershirt"
+6,42,备用,bèiyòng,动,"standby, backup"
+6,43,倍增,bèizēng,动,to double
+6,44,奔跑,bēnpǎo,动,to run
+6,45,本能,běnnéng,名、副,instinct; instinctively
+6,46,本身,běnshēn,代,itself
+6,47,本土,běntǔ,名,"local, native territory"
+6,48,逼,bī,动,to force
+6,49,比方,bǐfang,动,"to analogize, to compare"
+6,50,比重,bǐzhòng,名,proportion
+6,51,闭,bì,动,to close
+6,52,避,bì,动,to avoid
+6,53,必修,bìxiū,形,compulsory (course)
+6,54,编,biān,动,"to weave, to edit, to write"
+6,55,编辑,biānjí,动、名,to edit; editor
+6,56,编写,biānxiě,动,to write
+6,57,遍地,biàndì,动、副,"all over, everywhere; everywhere"
+6,58,便捷,biànjié,形,"convenient, fast"
+6,59,变质,biànzhì,动,"to go bad, to deteriorate"
+6,60,兵,bīng,名,soldier
+6,61,病毒,bìngdú,名,virus
+6,62,播,bō,动,to broadcast
+6,63,播种,bōzhǒng,动,to sow seeds
+6,64,博览会,bólǎnhuì,名,"exposition, fair"
+6,65,薄弱,bóruò,形,"weak, fragile"
+6,66,脖子,bózi,名,neck
+6,67,不耐烦,bú nàifán,,impatient
+6,68,不顾,búgù,动,"to disregard, to ignore"
+6,69,不料,búliào,连,"unexpectedly, to one’s surprise"
+6,70,不适,búshì,形,"uncomfortable, unwell"
+6,71,不至于,búzhìyú,动,"not to the extent of, unlikely to"
+6,72,补,bǔ,动,"to supplement, to make up"
+6,73,捕,bǔ,动,"to catch, to capture"
+6,74,补偿,bǔcháng,动,to compensate
+6,75,补课,bǔkè,动,to make up a missed lesson
+6,76,补贴,bǔtiē,动、名,to subsidize; subsidy
+6,77,补习,bǔxí,动,to take supplementary lessons
+6,78,布,bù,名,cloth
+6,79,不安,bù’ān,形,"uneasy, anxious"
+6,80,不曾,bùcéng,副,"never, not yet"
+6,81,不成,bùchéng,动、形、助,"won’t do, not work; no good; used in rhetorical questions"
+6,82,不得,bùdé,动,"must not, cannot"
+6,83,部队,bùduì,名,"troops, army"
+6,84,不禁,bùjīn,副,"cannot help but, cannot refrain from"
+6,85,不时,bùshí,副、名,"at times, occasionally; sometimes"
+6,86,部位,bùwèi,名,"position, part"
+6,87,不许,bùxǔ,动,"not allowed, forbidden"
+6,88,不宜,bùyí,动,"not advisable, should not"
+6,89,不已,bùyǐ,动,"endlessly, without stop"
+6,90,布置,bùzhì,动,"to arrange, to decorate"
+6,91,不止,bùzhǐ,动、副,to not stop; incessantly
+6,92,步骤,bùzhòu,名,"step, procedure"
+6,93,猜测,cāicè,动,to guess
+6,94,财产,cáichǎn,名,"property, assets"
+6,95,财富,cáifù,名,wealth
+6,96,才华,cáihuá,名,talent
+6,97,才能,cáinéng,名,"ability, talent"
+6,98,财务,cáiwù,名,"finance, financial affairs"
+6,99,财物,cáiwù,名,"property, belongings"
+6,100,材质,cáizhì,名,"material, texture"
+6,101,踩,cǎi,动,to step on
+6,102,采购,cǎigòu,动、名,to purchase; procurement
+6,103,彩虹,cǎihóng,名,rainbow
+6,104,采集,cǎijí,动,"to collect, to gather"
+6,105,采纳,cǎinà,动,"to adopt, to accept"
+6,106,彩票,cǎipiào,名,lottery ticket
+6,107,参展,cānzhǎn,动,to participate in an exhibition
+6,108,残疾,cánjí,名,disability
+6,109,仓库,cāngkù,名,warehouse
+6,110,草原,cǎoyuán,名,"grassland, prairie"
+6,111,侧,cè,名、动,side; to lean to one side
+6,112,策划,cèhuà,动,"to plan, to plot"
+6,113,测量,cèliáng,动,to measure
+6,114,策略,cèlüè,名,"strategy, tactic"
+6,115,层次,céngcì,名,"level, layer"
+6,116,层面,céngmiàn,名,"level, dimension"
+6,117,叉,chā,名、动,"fork; to cross, to fork"
+6,118,差异,chāyì,名,difference
+6,119,插座,chāzuò,名,"socket, outlet"
+6,120,查询,cháxún,动,"to query, to check"
+6,121,拆除,chāichú,动,"to demolish, to remove"
+6,122,产出,chǎnchū,动,"to produce, to yield"
+6,123,产地,chǎndì,名,"place of origin, producing area"
+6,124,肠,cháng,名,intestine
+6,125,长短,chángduǎn,名,"length, duration"
+6,126,常规,chángguī,名、形,"convention, rule; conventional"
+6,127,常年,chángnián,副、名,all year round; perennial
+6,128,长寿,chángshòu,形,longevity
+6,129,常温,chángwēn,名,room temperature
+6,130,场次,chǎngcì,名,"number of performances, sessions"
+6,131,场地,chǎngdì,名,"site, location"
+6,132,场馆,chǎngguǎn,名,"venue, stadium, exhibition center"
+6,133,场合,chǎnghé,名,"occasion, situation"
+6,134,厂家,chǎngjiā,名,manufacturer
+6,135,场景,chǎngjǐng,名,scene
+6,136,场面,chǎngmiàn,名,"scene, spectacle"
+6,137,厂商,chǎngshāng,名,"manufacturer, company"
+6,138,畅通,chàngtōng,形,"unimpeded, clear"
+6,139,畅销,chàngxiāo,动,to sell well
+6,140,抄,chāo,动,"to copy, to transcribe"
+6,141,超越,chāoyuè,动,"to surpass, to exceed"
+6,142,朝代,cháodài,名,dynasty
+6,143,潮流,cháoliú,名,"trend, tide"
+6,144,潮湿,cháoshī,形,"damp, humid"
+6,145,嘲笑,cháoxiào,动,"to mock, to ridicule"
+6,146,炒股,chǎogǔ,动,to speculate in stocks
+6,147,吵架,chǎojià,动,to quarrel
+6,148,撤回,chèhuí,动,"to withdraw, to recall"
+6,149,撤销,chèxiāo,动,"to cancel, to abolish"
+6,150,沉重,chénzhòng,形,"heavy, burdensome"
+6,151,趁,chèn,介,to take advantage of
+6,152,撑,chēng,动,"to prop up, to support"
+6,153,称号,chēnghào,名,"title, appellation"
+6,154,称呼,chēnghu,动、名,to address; form of address
+6,155,称作,chēngzuò,动,to be called
+6,156,成,chéng,量,measure word for one-tenth
+6,157,乘,chéng,动,"to ride, to take"
+6,158,盛,chéng,动,"to hold, to contain"
+6,159,承办,chéngbàn,动,"to undertake, to contract"
+6,160,惩罚,chéngfá,动,to punish
+6,161,成交,chéngjiāo,动,"to conclude a deal, to transact"
+6,162,承诺,chéngnuò,动,"to promise, to commit"
+6,164,呈现,chéngxiàn,动,"to present, to appear"
+6,165,成效,chéngxiào,名,"effect, result"
+6,166,诚信,chéngxìn,形,"honest, trustworthy"
+6,167,成语,chéngyǔ,名,"idiom, chengyu"
+6,168,城镇,chéngzhèn,名,"town, small city"
+6,169,持久,chíjiǔ,形,"lasting, enduring"
+6,170,持有,chíyǒu,动,"to hold, to possess"
+6,171,尺,chǐ,量、名,measure word for length; ruler
+6,172,尺寸,chǐcùn,名,size
+6,173,冲动,chōngdòng,名、形,impulse; impulsive
+6,174,冲击,chōngjī,动,"impact, shock, to assault"
+6,175,充实,chōngshí,形、动,"substantial, rich; to enrich"
+6,176,冲突,chōngtū,动,conflict; to conflict
+6,177,崇拜,chóngbài,动,"to worship, to adore"
+6,178,重建,chóngjiàn,动,to rebuild
+6,179,冲,chòng,动、介,towards; with the force of
+6,180,抽奖,chōujiǎng,动,"to draw a prize, to enter a lucky draw"
+6,181,抽象,chōuxiàng,形,abstract
+6,182,愁,chóu,动,to worry
+6,183,筹备,chóubèi,动,"to prepare, to make arrangements"
+6,184,初步,chūbù,形,"preliminary, initial"
+6,185,出场,chūchǎng,动,"to appear on stage, to enter"
+6,186,初等,chūděng,形,elementary
+6,187,出境,chūjìng,动,to leave the country
+6,188,出力,chūlì,动,"to exert effort, to contribute"
+6,189,出名,chūmíng,形,"famous, well-known"
+6,190,出入,chūrù,名,discrepancy
+6,191,出示,chūshì,动,"to show, to present"
+6,192,出游,chūyóu,动,to go on a trip
+6,193,出于,chūyú,动,"out of, due to"
+6,194,除,chú,动、介,"to remove, to divide; except"
+6,195,除非,chúfēi,连,unless
+6,196,储存,chǔcún,动,"to store, to keep"
+6,197,处罚,chǔfá,动,to punish
+6,198,储蓄,chǔxù,动、名,"to save, to deposit; savings"
+6,199,处处,chùchù,副,everywhere
+6,200,穿过,chuānguò,动,"to go through, to pass through"
+6,201,传承,chuánchéng,动,to inherit and carry forward
+6,202,传达,chuándá,动,"to convey, to pass on"
+6,203,传染,chuánrǎn,动,to infect
+6,204,传染病,chuánrǎnbìng,名,infectious disease
+6,205,传授,chuánshòu,动,"to impart, to teach"
+6,206,传输,chuánshū,动,"to transmit, to transfer"
+6,207,传真,chuánzhēn,名,fax
+6,208,船只,chuánzhī,名,"ship, vessel"
+6,209,串,chuàn,名、量,"string, bunch; measure word for strings"
+6,210,窗口,chuāngkǒu,名,window
+6,211,闯,chuǎng,动,"to rush, to break in"
+6,212,创办,chuàngbàn,动,"to establish, to found"
+6,213,创建,chuàngjiàn,动,"to establish, to create"
+6,214,创立,chuànglì,动,"to found, to set up"
+6,215,创意,chuàngyì,名、动,creativity; creative
+6,216,垂直,chuízhí,动,to be vertical
+6,217,纯,chún,形、副,pure; purely
+6,218,瓷器,cíqì,名,porcelain
+6,219,此刻,cǐkè,名,this moment
+6,220,刺,cì,动、名,"to stab, to prick; thorn"
+6,221,次数,cìshù,名,number of times
+6,222,匆匆,cōngcōng,形,"hasty, hurried"
+6,223,匆忙,cōngmáng,形,"hasty, hurried"
+6,224,从未,cóngwèi,副,"never, ever"
+6,225,从业,cóngyè,动,"to be employed, to work in a profession"
+6,226,醋,cù,名,vinegar
+6,227,脆,cuì,形,"crisp, brittle"
+6,228,脆弱,cuìruò,形,"fragile, weak"
+6,229,村庄,cūnzhuāng,名,village
+6,230,存储,cúnchǔ,动,to store
+6,231,寸,cùn,量,"cun, Chinese inch"
+6,232,挫折,cuòzhé,动,to frustrate
+6,233,搭,dā,动,"to build, to set up"
+6,234,搭配,dāpèi,动、形,"to match, to pair; matching"
+6,235,答复,dáfù,动,"to reply, to answer"
+6,236,打交道,dǎ jiāodao,,"to come into contact with, to deal with"
+6,237,打动,dǎdòng,动,"to move, to touch"
+6,238,打击,dǎjī,动,"to strike, to attack"
+6,239,打架,dǎjià,动,to fight
+6,240,打卡,dǎkǎ,动,to punch in
+6,241,打雷,dǎléi,动,to thunder
+6,242,打造,dǎzào,动,"to create, to build"
+6,243,打仗,dǎzhàng,动,"to fight, to go to war"
+6,244,大臣,dàchén,名,"minister, high official"
+6,246,大地,dàdì,名,"earth, land"
+6,247,大都,dàdū,副,"mostly, mainly"
+6,248,大方,dàfang,形,"generous, natural"
+6,249,大幅,dàfú,副,"substantially, greatly"
+6,250,大伙儿,dàhuǒr,代,everyone
+6,251,大使,dàshǐ,名,ambassador
+6,252,大师,dàshī,名,"master, expert"
+6,253,大洋洲,Dàyángzhōu,名,Oceania
+6,254,大致,dàzhì,形、副,"roughly, approximately; general"
+6,255,呆,dāi,形,"dull, blank"
+6,256,待,dài,动,"to stay, to wait"
+6,257,代价,dàijià,名,"price, cost"
+6,258,贷款,dàikuǎn,动、名,to lend; loan
+6,259,代理,dàilǐ,动,"to act as an agent, to represent"
+6,260,带领,dàilǐng,动,"to lead, to guide"
+6,261,单纯,dānchún,形,"simple, pure"
+6,262,单调,dāndiào,形,"monotonous, dull"
+6,263,耽误,dānwu,动,"to delay, to waste time"
+6,264,担忧,dānyōu,动,"to worry, to be anxious"
+6,265,蛋白质,dànbáizhì,名,protein
+6,266,诞生,dànshēng,动,"to be born, to emerge"
+6,267,当场,dāngchǎng,副,"on the spot, at the scene"
+6,268,当初,dāngchū,名,"originally, at that time"
+6,269,当代,dāngdài,名,"contemporary, the present age"
+6,270,当今,dāngjīn,名,"now, at present"
+6,271,当面,dāngmiàn,副,"face to face, in person"
+6,272,当下,dāngxià,名、副,"at the present moment, right away; immediately, at once"
+6,273,当选,dāngxuǎn,动,to be elected
+6,274,档案,dàng’àn,名,"file, record"
+6,275,当天,dàngtiān,名,that very day
+6,276,岛,dǎo,名,island
+6,277,倒闭,dǎobì,动,to go bankrupt
+6,278,倒车,dǎochē,动,"to reverse, to back up"
+6,279,导师,dǎoshī,名,"supervisor, mentor"
+6,280,道德,dàodé,名、形,"morality, ethics; moral"
+6,281,倒是,dàoshì,副,"contrary to expectation, but"
+6,282,得了,déle,动、助,to finish; used after 动s to express possibility
+6,283,得以,déyǐ,动,"to be able to, so that"
+6,284,得知,dézhī,动,"to learn of, to hear about"
+6,285,灯笼,dēnglong,名,lantern
+6,286,等级,děngjí,名,"grade, rank"
+6,287,滴,dī,动、量,to drip; measure word
+6,288,低碳,dītàn,形,low-carbon
+6,289,抵达,dǐdá,动,"to arrive, to reach"
+6,290,抵抗,dǐkàng,动,to resist
+6,291,地道,dìdao,形,"authentic, genuine"
+6,292,地方,dìfāng,名,"place, location"
+6,293,地形,dìxíng,名,"terrain, landform"
+6,294,地域,dìyù,名,"region, area"
+6,295,地质,dìzhì,名,geology
+6,296,点击,diǎnjī,动,to click
+6,297,典礼,diǎnlǐ,名,ceremony
+6,298,点燃,diǎnrán,动,to ignite
+6,299,典型,diǎnxíng,名、形,"model; typical, representative"
+6,300,电饭锅,diànfànguō,名,rice cooker
+6,301,电力,diànlì,名,"power, electricity"
+6,302,店铺,diànpù,名,"shop, store"
+6,303,电源,diànyuán,名,"power source, outlet"
+6,304,吊,diào,动,"to hang, to suspend"
+6,305,调动,diàodòng,动,"to transfer, to mobilize"
+6,306,钓鱼,diàoyú,动,to fish
+6,307,跌,diē,动,to fall
+6,308,顶,dǐng,名、动、量,top; to carry on the head; measure word for hats
+6,309,订单,dìngdān,名,"order form, purchase order"
+6,310,订婚,dìnghūn,动,"to get engaged, to be betrothed"
+6,311,定价,dìngjià,动、名,to set a price; price
+6,312,定时,dìngshí,动、名,to set a time; timing
+6,313,定位,dìngwèi,动、名,"to position, to locate; position"
+6,314,定义,dìngyì,名、动,definition; to define
+6,315,定制,dìngzhì,动,to customize
+6,316,栋,dòng,量,measure word for buildings
+6,317,动机,dòngjī,名,"motive, motivation"
+6,318,动力,dònglì,名,"power, driving force"
+6,319,动漫,dòngmàn,名,"animation, anime"
+6,320,动态,dòngtài,名、形,"dynamic, trend; dynamic"
+6,321,动听,dòngtīng,形,pleasant to listen to
+6,322,逗,dòu,动、形,to tease; funny
+6,323,斗争,dòuzhēng,动、名,"to struggle; struggle, fight"
+6,324,都市,dūshì,名,city
+6,325,毒,dú,名、动、形,"poison, toxin; to poison; poisonous"
+6,326,渡,dù,动,to cross a river
+6,327,端,duān,动,"to hold, to carry"
+6,328,短缺,duǎnquē,动,"shortage, to be short of"
+6,329,对称,duìchèn,形,symmetrical
+6,330,对接,duìjiē,动,"to dock, to link up"
+6,331,对抗,duìkàng,动,"to confront, to oppose"
+6,332,对立,duìlì,动,"to oppose, to be in opposition"
+6,333,对应,duìyìng,动、形,to correspond; corresponding
+6,334,蹲,dūn,动,to squat
+6,335,顿时,dùnshí,副,"suddenly, immediately"
+6,337,多亏,duōkuī,动,"thanks to, fortunately"
+6,338,多媒体,duōméitǐ,名,multimedia
+6,339,多余,duōyú,动、形,"to be more than needed; superfluous, unnecessary"
+6,340,多元,duōyuán,形,"diverse, pluralistic"
+6,341,夺,duó,动,"to seize, to take"
+6,342,夺取,duóqǔ,动,"to capture, to take by force"
+6,343,躲避,duǒbì,动,"to avoid, to hide"
+6,344,恶心,ěxin,形、动,"nauseating, disgusting; to feel nauseous"
+6,345,恶劣,èliè,形,"bad, vile"
+6,346,儿科,érkē,名,pediatrics
+6,347,耳环,ěrhuán,名,earring
+6,348,二氧化碳,èryǎnghuàtàn,名,carbon dioxide
+6,349,发病,fābìng,动,to fall ill
+6,350,发愁,fāchóu,动,"to worry, to feel anxious"
+6,351,发电,fādiàn,动,to generate electricity
+6,352,发动,fādòng,动,"to start, to launch"
+6,353,发放,fāfàng,动,"to distribute, to issue"
+6,354,发光,fāguāng,动,"to glow, to emit light"
+6,355,发票,fāpiào,名,"invoice, receipt"
+6,356,发行,fāxíng,动,"to publish, to issue"
+6,357,发炎,fāyán,动,to become inflamed
+6,358,发育,fāyù,动,"to grow, to develop"
+6,359,法定,fǎdìng,形,"legal, statutory"
+6,360,法官,fǎguān,名,judge
+6,361,法规,fǎguī,名,"laws, regulations"
+6,362,番,fān,量,"measure word for actions, occurrences"
+6,363,繁忙,fánmáng,形,busy
+6,364,凡是,fánshì,副,"all, every"
+6,365,繁殖,fánzhí,动,"to breed, to reproduce"
+6,366,反馈,fǎnkuì,动,to give feedback
+6,367,反思,fǎnsī,动,"to reflect, to think back"
+6,368,犯,fàn,动,"to commit a crime, to violate"
+6,369,方方面面,fāngfāngmiànmiàn,名,"all aspects, every side"
+6,370,方位,fāngwèi,名,"direction, position"
+6,371,方言,fāngyán,名,dialect
+6,372,妨碍,fáng’ài,动,"to hinder, to obstruct"
+6,373,房价,fángjià,名,housing price
+6,374,防治,fángzhì,动,"to prevent, to control"
+6,375,访谈,fǎngtán,动,to interview
+6,376,放大,fàngdà,动,"to enlarge, to magnify"
+6,377,放飞,fàngfēi,动,to fly freely
+6,378,飞速,fēisù,副,"at lightning speed, rapidly"
+6,379,肥,féi,形、动、名,fat; to become fat; fertilizer
+6,380,肥胖,féipàng,形,"obese, fat"
+6,381,肥沃,féiwò,形,fertile
+6,382,肺,fèi,名,lung
+6,383,肺炎,fèiyán,名,pneumonia
+6,384,分工,fēngōng,动,division of labor
+6,385,分级,fēnjí,动,"to classify, to grade"
+6,386,分期,fēnqī,动,to pay in installments
+6,387,分散,fēnsàn,形、动,dispersed; to scatter
+6,388,氛围,fēnwéi,名,"atmosphere, ambiance"
+6,389,粉,fěn,名、形,powder; pink
+6,390,愤怒,fènnù,形,angry
+6,391,封闭,fēngbì,动,"to seal, to close"
+6,392,风光,fēngguāng,名,"scenery, view"
+6,393,风力,fēnglì,名,"wind power, wind force"
+6,394,丰收,fēngshōu,动,bountiful harvest
+6,395,风雨,fēngyǔ,名,"wind and rain, hardships"
+6,396,奉献,fèngxiàn,动,"to devote, to dedicate"
+6,397,夫人,fūrén,名,"wife, madam"
+6,398,服,fú,动,"to serve, to obey; clothing"
+6,399,浮,fú,动,to float
+6,400,服从,fúcóng,动,"to obey, to comply"
+6,401,幅度,fúdù,名,"range, scope, extent"
+6,402,符号,fúhào,名,"symbol, sign"
+6,403,福利,fúlì,名、动,"welfare, benefit; to provide welfare"
+6,404,服用,fúyòng,动,to take (medicine)
+6,405,辅导,fǔdǎo,动,"to coach, to tutor"
+6,406,辅助,fǔzhù,动、形,"to assist, auxiliary"
+6,407,副2,fù,形,"deputy, vice-"
+6,408,覆盖,fùgài,动,to cover
+6,409,附件,fùjiàn,名,attachment; accessory
+6,410,负面,fùmiàn,形,"negative, adverse"
+6,411,富裕,fùyù,形、动,wealthy; to enrich
+6,412,赋予,fùyǔ,动,"to endow, to give"
+6,413,该,gāi,代,"that, such"
+6,414,改编,gǎibiān,动,to adapt
+6,415,改造,gǎizào,动,"to transform, to rebuild"
+6,416,概率,gàilǜ,名,probability
+6,417,肝,gān,名,liver
+6,418,干脆,gāncuì,形、副,"decisive, straightforward; simply, just"
+6,419,尴尬,gāngà,形,"embarrassed, awkward"
+6,420,干旱,gānhàn,形,"dry, arid"
+6,421,干扰,gānrǎo,动,"to disturb, to interfere"
+6,422,干燥,gānzào,形,dry
+6,423,感激,gǎnjī,动,"to appreciate, to be grateful"
+6,424,赶忙,gǎnmáng,副,"hurriedly, quickly"
+6,425,感染,gǎnrǎn,动,"to infect, to influence"
+6,426,感想,gǎnxiǎng,名,"impression, feeling"
+6,427,钢笔,gāngbǐ,名,pen
+6,428,港口,gǎngkǒu,名,port
+6,429,岗位,gǎngwèi,名,"post, job"
+6,430,高层,gāocéng,名、形,"high-level, upper class; high-ranking"
+6,431,高超,gāochāo,形,"superb, excellent"
+6,432,高等,gāoděng,形,"higher, advanced"
+6,433,高端,gāoduān,形、名,"high-end, high-level; high-end product"
+6,434,高峰,gāofēng,名,"peak, summit"
+6,435,高尚,gāoshàng,形,"noble, lofty"
+6,436,高手,gāoshǒu,名,"expert, master"
+6,438,高原,gāoyuán,名,plateau
+6,439,稿件,gǎojiàn,名,manuscript
+6,440,稿子,gǎozi,名,"draft, manuscript"
+6,441,割,gē,动,to cut
+6,442,歌唱,gēchàng,动,to sing
+6,443,隔壁,gébì,名,next door
+6,444,革命,gémìng,动、形,revolution; revolutionary
+6,445,个体,gètǐ,名,individual
+6,446,给予,jǐyǔ,动,to give
+6,447,跟前,gēnqián,名,"in front of, near"
+6,448,跟随,gēnsuí,动,to follow
+6,449,跟踪,gēnzōng,动,"to track, to tail"
+6,450,公,gōng,形,"public, fair"
+6,451,宫,gōng,名,"palace, temple"
+6,452,公安,gōng’ān,名,public security
+6,453,工地,gōngdì,名,construction site
+6,454,工夫,gōngfu,名,"effort, time, skill"
+6,455,公告,gōnggào,动、名,"announcement, notice; to announce"
+6,456,供给,gōngjǐ,动,"to supply, to provide"
+6,457,攻击,gōngjī,动,to attack
+6,458,公开,gōngkāi,形、动,"open, public; to make public"
+6,459,公民,gōngmín,名,citizen
+6,460,公认,gōngrèn,动,to be generally recognized
+6,461,功效,gōngxiào,名,"efficacy, effect"
+6,462,工序,gōngxù,名,"process, procedure"
+6,463,公益,gōngyì,名,public welfare
+6,464,供应,gōngyìng,动,to supply
+6,465,公元,gōngyuán,名,Gregorian calendar A.D.
+6,466,公正,gōngzhèng,形,"fair, just"
+6,467,公众,gōngzhòng,名,"public, the general public"
+6,468,公主,gōngzhǔ,名,princess
+6,469,巩固,gǒnggù,形、动,solid; to consolidate
+6,470,共计,gòngjì,动,"to total, to amount to"
+6,471,沟,gōu,名,ditch
+6,472,构造,gòuzào,动,"to construct, to build"
+6,473,孤独,gūdú,形,lonely
+6,474,姑姑,gūgu,名,aunt (father’s sister)
+6,475,古典,gǔdiǎn,形,classical
+6,476,古迹,gǔjì,名,"historic site, relic"
+6,477,股票,gǔpiào,名,"stock, share"
+6,478,古人,gǔrén,名,ancient people
+6,479,股市,gǔshì,名,stock market
+6,480,骨头,gǔtou,名,bone
+6,481,鼓舞,gǔwǔ,动、形,"to inspire, to encourage; inspiring"
+6,482,顾,gù,动,"to attend to, to look after"
+6,483,固体,gùtǐ,名,solid
+6,484,顾问,gùwèn,名,"consultant, advisor"
+6,485,故障,gùzhàng,名,"breakdown, malfunction"
+6,486,拐,guǎi,动,"to turn, to limp"
+6,487,拐弯,guǎiwān,动,to turn a corner
+6,488,官,guān,名,"official, government official"
+6,489,关爱,guān’ài,动,"to care for, to show concern"
+6,490,官方,guānfāng,名,"official, government"
+6,491,观光,guānguāng,动,to sightsee
+6,492,关怀,guānhuái,动,"to care for, to show concern"
+6,493,关联,guānlián,动,"to be related, to be connected"
+6,494,观赏,guānshǎng,动,"to view, to admire"
+6,495,官员,guānyuán,名,"official, government official"
+6,496,管道,guǎndào,名,"pipe, tubing"
+6,497,罐,guàn,名,"can, jar"
+6,498,广阔,guǎngkuò,形,"vast, wide"
+6,499,归,guī,动、介,to return; by
+6,500,规范,guīfàn,名、形、动,"norm, standard, rule; standard, normative; to standardize, to regulate"
+6,501,规划,guīhuà,名、动,plan; to plan
+6,502,归还,guīhuán,动,to return
+6,503,规矩,guīju,名、形,"rule, custom; well-behaved"
+6,504,轨道,guǐdào,名,"track, orbit"
+6,505,跪,guì,动,to kneel
+6,506,贵重,guìzhòng,形,"precious, valuable"
+6,507,棍,gùn,名,"stick, rod"
+6,508,国宝,guóbǎo,名,national treasure
+6,509,国产,guóchǎn,形,domestically produced
+6,510,国歌,guógē,名,national anthem
+6,511,国旗,guóqí,名,national flag
+6,512,国情,guóqíng,名,national conditions
+6,513,国王,guówáng,名,king
+6,514,过渡,guòdù,动,to transition
+6,515,过后,guòhòu,名,afterwards
+6,516,过时,guòshí,动、形,"to go out of fashion; outdated, obsolete"
+6,517,海内外,hǎi nèiwài,,both at home and abroad
+6,518,海岸,hǎi’àn,名,"coast, shore"
+6,519,海拔,hǎibá,名,altitude
+6,520,海面,hǎimiàn,名,sea surface
+6,521,海域,hǎiyù,名,sea area
+6,522,害,hài,名、动,harm; to harm
+6,523,寒冬,hándōng,名,cold winter
+6,524,含义,hányì,名,"meaning, implication"
+6,525,罕见,hǎnjiàn,形,"rare, seldom seen"
+6,526,旱灾,hànzāi,名,drought
+6,527,航空,hángkōng,动,aviation
+6,528,毫不,háo bù,,not at all
+6,529,毫无,háo wú,,completely without
+6,530,毫米,háomǐ,量,millimeter
+6,531,毫升,háoshēng,量,milliliter
+6,532,好不,hǎobù,副,"very, really"
+6,533,好感,hǎogǎn,名,good feeling
+6,534,好容易,hǎoróngyì,形,with difficulty
+6,535,好客,hàokè,形,hospitable
+6,536,好学,hàoxué,动,to be eager to learn
+6,537,号召,hàozhào,动,"to call upon, to appeal"
+6,538,合并,hébìng,动,"to merge, to combine"
+6,539,合成,héchéng,动,"to synthesize, to compose"
+6,540,和平,hépíng,名,peace
+6,541,和谐,héxié,形,harmonious
+6,542,核心,héxīn,名,core
+6,543,嘿,hēi,叹,hey
+6,544,黑暗,hēi’àn,形,dark
+6,545,痕迹,hénjì,名,"trace, mark"
+6,546,狠,hěn,形、动、副,"fierce, cruel; to harden one’s heart; fiercely"
+6,547,恨,hèn,动,to hate
+6,548,横,héng,形、动、名,"horizontal, across; to cross; horizontal line"
+6,549,衡量,héngliáng,动,"to measure, to weigh"
+6,550,宏大,hóngdà,形,"grand, magnificent"
+6,551,洪水,hóngshuǐ,名,flood
+6,552,后代,hòudài,名,"offspring, descendants"
+6,553,后期,hòuqī,名,"late stage, later period"
+6,554,后人,hòurén,名,"later generations, people of later times"
+6,555,后退,hòutuì,动,"to retreat, to move back"
+6,556,后者,hòuzhě,名,the latter
+6,557,忽略,hūlüè,动,"to neglect, to overlook"
+6,558,壶,hú,名,"pot, kettle"
+6,559,胡子,húzi,名,"beard, mustache"
+6,560,户,hù,量,measure word for households
+6,561,互助,hùzhù,动,mutual aid
+6,562,花朵,huāduǒ,名,flower
+6,563,花生,huāshēng,名,peanut
+6,564,滑冰,huábīng,动,to skate
+6,565,滑行,huáxíng,动,"to glide, to slide"
+6,566,滑雪,huáxuě,动,to ski
+6,567,划,huà,动,"to row, to paddle"
+6,568,划分,huàfēn,动,"to divide, to partition"
+6,569,化石,huàshí,名,fossil
+6,570,话筒,huàtǒng,名,microphone
+6,571,化妆,huàzhuāng,动,to put on makeup
+6,572,怀,huái,名、动,"chest, bosom; to hold in mind"
+6,573,怀念,huáiniàn,动,to cherish the memory of
+6,574,怀孕,huáiyùn,动,to be pregnant
+6,575,欢乐,huānlè,形,"happy, joyful"
+6,576,环,huán,名、量、动,"ring, loop; measure word for rings; to surround"
+6,577,还原,huányuán,动,"to restore, to return to original state"
+6,578,患,huàn,动,"to contract, to suffer from"
+6,579,幻想,huànxiǎng,动、名,"to fantasize; fantasy, illusion"
+6,580,患者,huànzhě,名,patient
+6,581,黄,huáng,名,yellow
+6,582,皇帝,huángdì,名,emperor
+6,583,灰尘,huīchén,名,dust
+6,584,灰心,huīxīn,形,"discouraged, downhearted"
+6,585,回报,huíbào,动,"to repay, to return"
+6,586,回顾,huígù,动,"to look back, to review"
+6,587,回头,huítóu,动、副、连,to turn around; later; if
+6,588,汇,huì,动,"to remit, to converge"
+6,589,汇报,huìbào,动,"to report, to give an account"
+6,590,绘画,huìhuà,动,"to draw, to paint"
+6,591,会见,huìjiàn,动,to meet
+6,592,汇款,huìkuǎn,动、名,to remit money; remittance
+6,593,婚姻,hūnyīn,名,marriage
+6,594,混,hùn,动、副,"to mix, to blend; carelessly"
+6,595,混合,hùnhé,动,"to mix, to blend"
+6,596,混乱,hùnluàn,形,"chaotic, disorderly"
+6,597,活力,huólì,名,"vitality, energy"
+6,598,活跃,huóyuè,形、动,"active, dynamic; to be active"
+6,599,火柴,huǒchái,名,match
+6,600,火灾,huǒzāi,名,"fire disaster, fire"
+6,601,货币,huòbì,名,currency
+6,602,货车,huòchē,名,"truck, freight car"
+6,603,击败,jībài,动,to defeat
+6,604,基地,jīdì,名,"base, foundation"
+6,605,机动车,jīdòngchē,名,motor vehicle
+6,606,饥饿,jī’è,形,hungry
+6,607,激发,jīfā,动,"to inspire, to stimulate"
+6,608,基金,jījīn,名,fund
+6,609,激励,jīlì,动,"to encourage, to motivate"
+6,610,激情,jīqíng,名,"passion, enthusiasm"
+6,611,机械,jīxiè,名、形,"machinery, machine; mechanical"
+6,612,基因,jīyīn,名,gene
+6,613,机遇,jīyù,名,opportunity
+6,614,机制,jīzhì,名,mechanism
+6,615,即便,jíbiàn,连,"even if, even though"
+6,616,极端,jíduān,名、副、形,"extreme, extremity; extremely; extreme, radical"
+6,617,急救,jíjiù,动,"first aid, emergency treatment"
+6,618,急切,jíqiè,形,"eager, impatient"
+6,619,集团,jítuán,名,"group, corporation"
+6,620,极为,jíwéi,副,extremely
+6,621,吉祥,jíxiáng,形,"auspicious, lucky"
+6,622,继承,jìchéng,动,to inherit
+6,623,季军,jìjūn,名,"third place, bronze medalist"
+6,624,纪律,jìlǜ,名,discipline
+6,625,寂寞,jìmò,形,lonely
+6,626,技巧,jìqiǎo,名,"skill, technique"
+6,627,技艺,jìyì,名,"skill, artistry"
+6,628,夹,jiā,动,"to press, to squeeze"
+6,629,加倍,jiābèi,动、副,to double; double
+6,630,家常,jiācháng,名,daily life
+6,631,家家户户,jiājiāhùhù,名,every household
+6,632,加剧,jiājù,动,"to intensify, to aggravate"
+6,633,家居,jiājū,名,"household, home"
+6,634,家属,jiāshǔ,名,family member
+6,635,加以,jiāyǐ,动、连,"to apply, to add; in addition"
+6,636,家园,jiāyuán,名,homeland
+6,637,加重,jiāzhòng,动,"to increase in weight, to aggravate"
+6,638,假设,jiǎshè,动、名,to suppose; hypothesis
+6,639,嫁,jià,动,to marry
+6,640,尖,jiān,形、名,"sharp, pointed; tip"
+6,641,肩膀,jiānbǎng,名,shoulder
+6,642,监测,jiāncè,动,to monitor
+6,643,坚定,jiāndìng,形、动,"firm, steadfast; to strengthen"
+6,644,监督,jiāndū,动,to supervise
+6,645,坚固,jiāngù,形,"strong, solid"
+6,646,坚决,jiānjué,形,"resolute, determined"
+6,647,艰难,jiānnán,形,"difficult, hard"
+6,648,艰辛,jiānxīn,形,"arduous, tough"
+6,649,坚硬,jiānyìng,形,"hard, solid"
+6,650,兼职,jiānzhí,动、名,to hold multiple jobs; part-time job
+6,651,检测,jiǎncè,动,"to test, to examine"
+6,652,简化,jiǎnhuà,动,to simplify
+6,653,简介,jiǎnjiè,动、名,to introduce briefly; brief introduction
+6,654,减弱,jiǎnruò,动,"to weaken, to diminish"
+6,655,减压,jiǎnyā,动,to reduce pressure
+6,656,检验,jiǎnyàn,动,"to inspect, to test"
+6,657,剑,jiàn,名,sword
+6,658,箭,jiàn,名,arrow
+6,659,鉴定,jiàndìng,动、名,"to appraise, to identify; appraisal"
+6,660,间隔,jiàngé,名、动,"interval, gap; to separate"
+6,661,间接,jiànjiē,形,indirect
+6,662,健全,jiànquán,形、动,"sound, healthy; to perfect"
+6,663,建筑物,jiànzhùwù,名,building
+6,664,将军,jiāngjūn,名,general
+6,665,讲解,jiǎngjiě,动,to explain
+6,666,奖牌,jiǎngpái,名,medal
+6,667,奖品,jiǎngpǐn,名,prize
+6,668,酱,jiàng,名、动,"sauce, paste; to sauce"
+6,669,酱油,jiàngyóu,名,soy sauce
+6,670,胶带,jiāodài,名,"tape, adhesive tape"
+6,671,焦点,jiāodiǎn,名,focus
+6,672,交际,jiāojì,动,social interaction
+6,673,焦虑,jiāolǜ,形,anxious
+6,674,胶水,jiāoshuǐ,名,glue
+6,675,交谈,jiāotán,动,"to chat, to converse"
+6,676,郊外,jiāowài,名,suburb
+6,677,角落,jiǎoluò,名,corner
+6,678,脚印,jiǎoyìn,名,footprint
+6,679,较为,jiàowéi,副,relatively
+6,680,教训,jiàoxùn,动、名,to teach a lesson; lesson
+6,681,结,jiē,动,to bear (fruit)
+6,682,结果,jiēguǒ,动,"to bear fruit, to produce a result"
+6,683,接连,jiēlián,动、副,"in a row, one after another; repeatedly"
+6,684,结实,jiēshi,形,"sturdy, strong"
+6,685,街头,jiētóu,名,street
+6,686,杰出,jiéchū,形,"outstanding, prominent"
+6,687,节能,jiénéng,动,to save energy
+6,688,结尾,jiéwěi,动、名,to end; end
+6,689,截至,jiézhì,动,"as of, up to"
+6,690,截止,jiézhǐ,动,"to end, to cut off"
+6,691,节奏,jiézòu,名,rhythm
+6,692,解,jiě,动,"to untie, to solve"
+6,693,解答,jiědá,动,"to answer, to explain"
+6,694,解读,jiědú,动,to interpret
+6,695,解放,jiěfàng,动,to liberate
+6,696,解说,jiěshuō,动,to explain
+6,697,借鉴,jièjiàn,动,to draw lessons from
+6,698,戒指,jièzhi,名,ring
+6,699,借助,jièzhù,动,to use as a means
+6,700,金额,jīn’é,名,amount of money
+6,701,金牌,jīnpái,名,gold medal
+6,702,金钱,jīnqián,名,money
+6,703,金融,jīnróng,名,finance
+6,704,金属,jīnshǔ,名,metal
+6,705,金子,jīnzi,名,gold
+6,706,尽,jìn,动、（副）,"to exhaust, to use up; (to the utmost)"
+6,707,进而,jìn’ér,连,"then, and then"
+6,708,进度,jìndù,名,progress
+6,709,进化,jìnhuà,动,evolution
+6,710,近来,jìnlái,名,recently
+6,711,近视,jìnshì,形,nearsighted
+6,712,进展,jìnzhǎn,动,"progress, advance"
+6,713,精美,jīngměi,形,"exquisite, delicate"
+6,714,精确,jīngquè,形,"accurate, precise"
+6,715,惊人,jīngrén,形,"astonishing, amazing"
+6,716,经商,jīngshāng,动,to engage in business
+6,717,精通,jīngtōng,动,"to master, be proficient in"
+6,718,精心,jīngxīn,形,"meticulously, carefully"
+6,719,惊讶,jīngyà,形,"surprised, amazed"
+6,720,精致,jīngzhì,形,"delicate, refined"
+6,721,精准,jīngzhǔn,形,"accurate, precise"
+6,722,井,jǐng,名,well
+6,723,警告,jǐnggào,动,to warn
+6,724,景观,jǐngguān,名,"landscape, view"
+6,725,景象,jǐngxiàng,名,"scene, sight"
+6,726,颈椎,jǐngzhuī,名,cervical vertebra
+6,727,净,jìng,形、副,"clean, net; merely, only"
+6,728,竞赛,jìngsài,动,to compete
+6,729,镜头,jìngtóu,名,"lens, camera shot"
+6,730,纠纷,jiūfēn,名,dispute
+6,731,纠正,jiūzhèng,动,"to correct, to rectify"
+6,732,酒精,jiǔjīng,名,alcohol
+6,733,酒水,jiǔshuǐ,名,alcoholic beverages
+6,734,就读,jiùdú,动,to attend school
+6,735,舅舅,jiùjiu,名,uncle
+6,736,救命,jiùmìng,动,to save a life
+6,737,就算,jiùsuàn,连,even if
+6,738,救援,jiùyuán,动,"rescue, relief"
+6,739,救灾,jiùzāi,动,to provide disaster relief
+6,740,救助,jiùzhù,动,"to help, to rescue"
+6,741,局1,jú,量,"measure word for games, sets"
+6,742,局2,jú,名,"bureau, office, situation"
+6,743,菊花,júhuā,名,chrysanthemum
+6,744,局面,júmiàn,名,situation
+6,745,局限,júxiàn,动,"to limit, to restrict"
+6,746,举动,jǔdòng,名,"action, move"
+6,747,剧本,jùběn,名,script
+6,748,聚集,jùjí,动,to gather
+6,749,俱乐部,jùlèbù,名,club
+6,750,剧烈,jùliè,形,"intense, fierce"
+6,751,捐款,juānkuǎn,动、名,to donate money; donation
+6,752,捐赠,juānzèng,动,to donate
+6,753,卷,juǎn,动、名、量,"to roll, to curl; roll; measure word for rolls"
+6,754,卷,juàn,量、名,measure word for books; volume
+6,755,决策,juécè,动、名,to decide; decision-making
+6,756,绝望,juéwàng,动,to despair
+6,757,军队,jūnduì,名,army
+6,758,军人,jūnrén,名,soldier
+6,759,均匀,jūnyún,形,"even, uniform"
+6,760,卡片,kǎpiàn,名,card
+6,761,开创,kāichuàng,动,"to start, to initiate"
+6,762,开关,kāiguān,名,switch
+6,763,开启,kāiqǐ,动,"to open, to start"
+6,764,开设,kāishè,动,to open a business or course
+6,765,开头,kāitóu,动、名,"to start, to begin; beginning"
+6,766,砍,kǎn,动,"to cut, to chop"
+6,767,看不起,kànbuqǐ,动,to look down upon
+6,768,看待,kàndài,动,"to regard, to treat"
+6,769,看得起,kàndeqǐ,动,to think highly of
+6,770,看好,kànhǎo,动,"to be optimistic about, to fancy"
+6,771,看似,kànsì,动,"to seem, to appear"
+6,772,看中,kànzhòng,动,to take a fancy to
+6,773,看重,kànzhòng,动,"to value, to regard as important"
+6,774,康复,kāngfù,动,to recover
+6,775,考察,kǎochá,动,"to investigate, to inspect"
+6,776,考古,kǎogǔ,动、名,to engage in archaeology; archaeology
+6,777,考核,kǎohé,动,"to assess, to examine"
+6,778,考验,kǎoyàn,动,"to test, to put to the test"
+6,779,科,kē,名,"field, branch of study"
+6,780,科幻,kēhuàn,名,science fiction
+6,781,科目,kēmù,名,"subject, course"
+6,782,科普,kēpǔ,动,to popularize science
+6,783,可口,kěkǒu,形,"delicious, tasty"
+6,784,可怜,kělián,形、动,pitiful; to pity
+6,785,渴望,kěwàng,动,"to long for, to thirst for"
+6,786,可行,kěxíng,形,"feasible, workable"
+6,787,客车,kèchē,名,passenger bus
+6,788,课题,kètí,名,"topic, research question"
+6,789,肯,kěn,动,to be willing
+6,790,恐惧,kǒngjù,形,"fearful, terrified"
+6,791,空地,kòngdì,名,"open space, vacant land"
+6,792,空闲,kòngxián,形、名,"free, leisure; free time"
+6,793,口感,kǒugǎn,名,"taste, texture"
+6,794,口号,kǒuhào,名,slogan
+6,795,口腔,kǒuqiāng,名,oral cavity
+6,796,口头,kǒutóu,名、形,"oral, 动al; superficial"
+6,797,扣,kòu,动、名,"to deduct, to button; button"
+6,798,枯燥,kūzào,形,"dry, boring"
+6,799,酷,kù,形,"cool, awesome"
+6,800,夸,kuā,动,"to boast, to praise"
+6,801,夸奖,kuājiǎng,动,to praise
+6,802,夸张,kuāzhāng,形,exaggerated
+6,803,会计,kuàijì,名,accountant
+6,804,快捷,kuàijié,形,"fast, quick"
+6,805,款,kuǎn,名、量,sum of money; measure word for items
+6,806,款式,kuǎnshì,名,"style, design"
+6,807,亏损,kuīsǔn,动,to lose money
+6,808,困扰,kùnrǎo,动,"to trouble, to disturb"
+6,809,扩展,kuòzhǎn,动,to expand
+6,810,落,là,动,"to leave behind, to lag behind"
+6,811,辣椒,làjiāo,名,chili pepper
+6,812,啦,la,助,particle expressing excitement or certainty
+6,813,来临,láilín,动,"to come, to arrive"
+6,814,来往,láiwǎng,动,to come and go
+6,815,赖,lài,形、动,"bad; to rely on, to depend on"
+6,816,拦,lán,动,to block
+6,817,栏,lán,名,"railing, column"
+6,818,兰花,lánhuā,名,orchid
+6,819,烂,làn,形,"rotten, worn-out; soft"
+6,820,狼,láng,名,wolf
+6,821,朗读,lǎngdú,动,to read aloud
+6,822,牢,láo,名、形,"prison; firm, solid"
+6,823,劳动力,láodònglì,名,labor force
+6,824,老实,lǎoshi,形,"honest, well-behaved"
+6,825,老鼠,lǎoshǔ,名,mouse
+6,826,老太太,lǎotàitai,名,old lady
+6,827,乐于,lèyú,动,"to be happy to, to be willing to"
+6,828,雷,léi,名,thunder
+6,829,类别,lèibié,名,category
+6,830,理,lǐ,名、动,"reason, logic; to manage"
+6,831,理财,lǐcái,动,to manage money
+6,832,理科,lǐkē,名,"science, sciences"
+6,833,理念,lǐniàn,名,"idea, concept"
+6,834,理性,lǐxìng,形、名,"rational, reasonable; reason"
+6,835,立,lì,动,"to stand, to set up"
+6,836,粒,lì,名、量,grain; measure word for small particles
+6,837,立场,lìchǎng,名,"position, standpoint"
+6,838,力度,lìdù,名,"intensity, strength"
+6,839,历经,lìjīng,动,"to experience, to go through"
+6,840,历年,lìnián,名,over the years
+6,841,例外,lìwài,动、名,to be an exception; exception
+6,842,利息,lìxī,名,interest
+6,843,联合国,Liánhéguó,名,United Nations
+6,844,联网,liánwǎng,动,"to network, to connect to the internet"
+6,845,联想,liánxiǎng,动,"to associate, to connect"
+6,846,链接,liànjiē,动,to link
+6,847,两岸,liǎng’àn,名,"both sides, both coasts"
+6,848,两极,liǎngjí,名,two poles
+6,849,晾,liàng,动,"to dry, to air"
+6,850,料1,liào,名,material
+6,851,料2,liào,动,"to guess, to anticipate"
+6,852,淋,lín,动,"to drench, to pour"
+6,853,凌晨,língchén,名,"very early morning, dawn"
+6,854,流程,liúchéng,名,"process, flow"
+6,855,流动,liúdòng,动,to flow
+6,856,浏览器,liúlǎnqì,名,browser
+6,857,流量,liúliàng,名,"traffic, internet data, flow rate"
+6,858,流入,liúrù,动,to flow into
+6,859,流通,liútōng,动,to circulate
+6,860,楼道,lóudào,名,"corridor, hallway"
+6,861,露,lòu,动,"to expose, to reveal"
+6,862,漏洞,lòudòng,名,"loophole, leak"
+6,863,露1,lù,动,"to expose, to reveal"
+6,864,路程,lùchéng,名,"distance, journey"
+6,865,路况,lùkuàng,名,road conditions
+6,866,路面,lùmiàn,名,road surface
+6,867,录像,lùxiàng,动、名,video recording; to record
+6,868,录用,lùyòng,动,"to hire, to recruit"
+6,869,录制,lùzhì,动,to record
+6,870,旅程,lǚchéng,名,journey
+6,871,旅途,lǚtú,名,"trip, journey"
+6,872,履行,lǚxíng,动,"to perform, to fulfill"
+6,873,率,lǜ,后缀,"suffix meaning rate, proportion"
+6,874,绿化,lǜhuà,动,"to afforest, to green"
+6,875,轮,lún,名、动、量,wheel; to take turns; measure word for rounds
+6,876,轮船,lúnchuán,名,"steamship, ship"
+6,877,轮流,lúnliú,动,to take turns
+6,878,轮椅,lúnyǐ,名,wheelchair
+6,879,轮子,lúnzi,名,wheel
+6,880,论坛,lùntán,名,forum
+6,881,落地,luòdì,动,to land
+6,882,落后,luòhòu,动、形,to lag behind; backward
+6,883,马虎,mǎhu,形,"careless, sloppy"
+6,884,码头,mǎtóu,名,"dock, pier"
+6,885,蚂蚁,mǎyǐ,名,ant
+6,886,嘛,ma,助,particle indicating obviousness or emphasis
+6,887,埋,mái,动,to bury
+6,888,迈,mài,动,"to step, to stride"
+6,889,麦克风,màikèfēng,名,microphone
+6,890,漫长,màncháng,形,"very long, lengthy"
+6,891,漫画,mànhuà,名,"comic, cartoon"
+6,892,盲人,mángrén,名,blind person
+6,893,冒,mào,动,"to emit, to risk"
+6,894,冒险,màoxiǎn,动,to take a risk
+6,895,贸易,màoyì,名,trade
+6,896,煤,méi,名,coal
+6,897,梅花,méihuā,名,plum blossom
+6,898,眉毛,méimao,名,eyebrow
+6,899,美观,měiguān,形,"beautiful, aesthetically pleasing"
+6,900,弥补,míbǔ,动,"to compensate, to make up for"
+6,901,迷人,mírén,形,"charming, fascinating"
+6,902,密,mì,形,"dense, close"
+6,903,密度,mìdù,名,density
+6,904,蜜蜂,mìfēng,名,bee
+6,905,密集,mìjí,动、形,to concentrate; dense
+6,906,棉,mián,名,cotton
+6,907,免,miǎn,动,"to exempt, to avoid"
+6,908,勉强,miǎnqiǎng,形、动,reluctant; to force oneself
+6,909,免税,miǎnshuì,动,"tax-free, duty-free"
+6,910,免疫,miǎnyì,动,to be immune
+6,911,面部,miànbù,名,"face, facial part"
+6,912,面粉,miànfěn,名,flour
+6,913,面子,miànzi,名,"face, reputation"
+6,914,描绘,miáohuì,动,to depict
+6,915,描写,miáoxiě,动,to describe
+6,916,妙,miào,形,"wonderful, excellent"
+6,917,灭,miè,动,"to extinguish, to destroy"
+6,918,民歌,míngē,名,folk song
+6,919,民间,mínjiān,名,"folk, among the people"
+6,920,民俗,mínsú,名,folk custom
+6,921,民宿,mínsù,名,homestay
+6,922,民众,mínzhòng,名,"public, populace"
+6,923,民主,mínzhǔ,名、形,democracy; democratic
+6,924,名额,míng’é,名,"quota, number of places"
+6,925,明亮,míngliàng,形,bright
+6,926,明明,míngmíng,副,"obviously, clearly"
+6,927,名气,míngqi,名,"fame, reputation"
+6,928,名胜,míngshèng,名,famous scenic spot
+6,929,命令,mìnglìng,动、名,"to order, to command; order"
+6,930,命名,mìngmíng,动,to name
+6,931,模仿,mófǎng,动,to imitate
+6,932,模拟,mónǐ,动,to simulate
+6,933,模特儿,mótèr,名,model
+6,934,摩托车,mótuōchē,名,motorcycle
+6,935,模型,móxíng,名,"model, mold"
+6,936,默默,mòmò,副,silently
+6,937,模样,múyàng,名,"appearance, look"
+6,938,母,mǔ,形,female
+6,939,母语,mǔyǔ,名,mother tongue
+6,940,木材,mùcái,名,"timber, wood"
+6,941,目录,mùlù,名,"catalog, list"
+6,942,奶粉,nǎifěn,名,milk powder
+6,943,难点,nándiǎn,名,difficult point
+6,944,南极洲,Nánjízhōu,名,Antarctica
+6,945,南美洲,Nánměizhōu,名,South America
+6,946,难免,nánmiǎn,形,"inevitable, hard to avoid"
+6,947,脑袋,nǎodai,名,head
+6,948,脑子,nǎozi,名,brain
+6,949,内涵,nèihán,名,connotation
+6,950,内科,nèikē,名,internal medicine
+6,951,内外,nèiwài,名,inside and outside
+6,952,内衣,nèiyī,名,underwear
+6,953,能量,néngliàng,名,energy
+6,954,能源,néngyuán,名,energy
+6,955,泥,ní,名,mud
+6,956,年度,niándù,名,year
+6,957,年终,niánzhōng,名,end of the year
+6,958,念书,niànshū,动,"to study, to attend school"
+6,959,扭,niǔ,动,"to twist, to turn"
+6,960,农产品,nóngchǎnpǐn,名,agricultural product
+6,961,浓厚,nónghòu,形,"strong, rich"
+6,962,农田,nóngtián,名,farmland
+6,963,暖,nuǎn,形、动,warm; to warm up
+6,964,暖气,nuǎnqì,名,heater
+6,965,偶像,ǒuxiàng,名,idol
+6,966,排除,páichú,动,"to exclude, to eliminate"
+6,967,排放,páifàng,动,"to emit, to discharge"
+6,968,排练,páiliàn,动,to rehearse
+6,969,排名,páimíng,动,to rank
+6,970,盘,pán,量、（动）,"measure word for plates, coils; (to coil)"
+6,971,盼望,pànwàng,动,"to long for, to look forward to"
+6,972,庞大,pángdà,形,huge
+6,973,抛,pāo,动,to throw
+6,974,泡,pào,名、动,bubble; to steep
+6,975,赔偿,péicháng,动,to compensate
+6,976,陪同,péitóng,动,to accompany
+6,977,培育,péiyù,动,"to cultivate, to breed"
+6,978,配备,pèibèi,动、名,"to equip, to allocate; equipment"
+6,979,佩服,pèifú,动,to admire
+6,980,配套,pèitào,动,to form a complete set
+6,981,喷,pēn,动,to spray
+6,982,捧,pěng,动、量,to hold in both hands; (measure word for handfuls)
+6,983,碰撞,pèngzhuàng,动,to collide
+6,984,披,pī,动,to drape over
+6,985,皮,pí,名、形,"skin, leather; tough, pliable"
+6,986,疲劳,píláo,形,tired
+6,987,片刻,piànkè,名,short moment
+6,988,片面,piànmiàn,形,one-sided
+6,989,骗子,piànzi,名,swindler
+6,990,飘,piāo,动、形,"to float; light, airy"
+6,991,漂,piāo,动,to drift
+6,992,频道,píndào,名,channel
+6,993,频繁,pínfán,形,frequent
+6,994,贫困,pínkùn,形,"poor, impoverished"
+6,995,频率,pínlǜ,名,frequency
+6,996,品尝,pǐncháng,动,to taste
+6,997,平等,píngděng,形,equal
+6,998,平凡,píngfán,形,ordinary
+6,999,平方,píngfāng,名、量,square; measure word
+6,1000,平方米,píngfāngmǐ,量,square meter
+6,1001,评估,pínggū,动,"to evaluate, to assess"
+6,1002,评论,pínglùn,动、名,to comment; comment
+6,1003,评选,píngxuǎn,动,"to select, to choose"
+6,1004,坡,pō,名、形,slope; sloping
+6,1005,泼,pō,动,to splash
+6,1006,破产,pòchǎn,动,to go bankrupt
+6,1007,迫切,pòqiè,形,"urgent, pressing"
+6,1008,扑,pū,动,to pounce on
+6,1009,铺,pū,动,"to spread, to pave"
+6,1010,扑灭,pūmiè,动,to extinguish
+6,1011,朴素,pǔsù,形,"simple, plain"
+6,1012,欺骗,qīpiàn,动,to deceive
+6,1013,期望,qīwàng,动,"to expect, to hope for"
+6,1014,期限,qīxiàn,名,time limit
+6,1015,其间,qíjiān,名,in the meantime
+6,1016,齐全,qíquán,形,"complete, full set"
+6,1017,棋子,qízǐ,名,chess piece
+6,1018,起初,qǐchū,名,at first
+6,1019,起点,qǐdiǎn,名,starting point
+6,1020,启动,qǐdòng,动,to start
+6,1021,启发,qǐfā,动,to inspire
+6,1022,启示,qǐshì,动、名,to reveal; enlightenment
+6,1023,启事,qǐshì,名,"notice, announcement"
+6,1024,起源,qǐyuán,动、名,to originate; origin
+6,1025,气氛,qìfēn,名,atmosphere
+6,1026,气体,qìtǐ,名,gas
+6,1027,气味,qìwèi,名,"smell, odor"
+6,1028,气质,qìzhì,名,temperament
+6,1029,恰当,qiàdàng,形,appropriate
+6,1030,恰好,qiàhǎo,副,"just right, exactly"
+6,1031,恰恰,qiàqià,副,"just, exactly"
+6,1032,牵,qiān,动,"to pull, to involve"
+6,1034,谦虚,qiānxū,形、动,modest; to be modest
+6,1035,前景,qiánjǐng,名,"prospect, future"
+6,1036,潜力,qiánlì,名,potential
+6,1037,前期,qiánqī,名,early stage
+6,1038,前提,qiántí,名,premise
+6,1039,前者,qiánzhě,名,the former
+6,1040,枪,qiāng,名,gun
+6,1041,墙壁,qiángbì,名,wall
+6,1042,强化,qiánghuà,动,to strengthen
+6,1043,强壮,qiángzhuàng,形、动,"strong, robust; to strengthen"
+6,1044,强迫,qiǎngpò,动,to force
+6,1045,瞧,qiáo,动,"to look, to see"
+6,1046,桥梁,qiáoliáng,名,bridge
+6,1047,巧妙,qiǎomiào,形,"clever, ingenious"
+6,1048,切实,qièshí,形,"practical, realistic"
+6,1049,亲密,qīnmì,形,"close, intimate"
+6,1050,亲属,qīnshǔ,名,relative
+6,1051,勤劳,qínláo,形,hardworking
+6,1052,清,qīng,形、动,clear; to clear
+6,1053,清晨,qīngchén,名,early morning
+6,1054,青春,qīngchūn,名,youth
+6,1055,青春期,qīngchūnqī,名,adolescence
+6,1056,清淡,qīngdàn,形,"light, mild"
+6,1057,清洁,qīngjié,形,clean
+6,1058,清理,qīnglǐ,动,to clean
+6,1059,清扫,qīngsǎo,动,to sweep
+6,1060,倾听,qīngtīng,动,to listen attentively
+6,1061,清洗,qīngxǐ,动,to wash
+6,1062,清晰,qīngxī,形,clear
+6,1063,倾向,qīngxiàng,动、名,to tend; tendency
+6,1064,清醒,qīngxǐng,形、动,sober; to wake up
+6,1065,情节,qíngjié,名,plot
+6,1066,晴朗,qínglǎng,形,"sunny, clear"
+6,1067,情形,qíngxing,名,situation
+6,1068,求,qiú,动,"to request, to seek"
+6,1069,求婚,qiúhūn,动,to propose marriage
+6,1070,求救,qiújiù,动,to cry for help
+6,1071,求职,qiúzhí,动,to apply for a job
+6,1072,求助,qiúzhù,动,to ask for help
+6,1073,区分,qūfēn,动,to differentiate
+6,1074,渠道,qúdào,名,channel
+6,1075,曲,qǔ,名,"song, tune"
+6,1076,娶,qǔ,动,to marry
+6,1077,取代,qǔdài,动,to replace
+6,1078,趣味,qùwèi,名,"interest, delight"
+6,1079,圈,quān,名、动,"circle, ring; to circle"
+6,1080,全程,quánchéng,名,whole journey
+6,1081,权力,quánlì,名,"power, authority"
+6,1082,券,quàn,名,"ticket, coupon"
+6,1083,缺陷,quēxiàn,名,defect
+6,1084,确立,quèlì,动,to establish
+6,1085,群众,qúnzhòng,名,"crowd, masses"
+6,1086,燃料,ránliào,名,fuel
+6,1087,染,rǎn,动,to dye
+6,1088,热点,rèdiǎn,名,hot spot
+6,1089,热度,rèdù,名,heat
+6,1090,热门,rèmén,名,"hot, popular"
+6,1091,热水器,rèshuǐqì,名,water heater
+6,1092,热线,rèxiàn,名,hotline
+6,1093,热议,rèyì,动,heated discussion
+6,1095,人家,rénjia,代,"other people, I, you"
+6,1096,人均,rénjūn,动,per capita
+6,1098,人士,rénshì,名,"personage, figure"
+6,1099,人事,rénshì,名,"personnel, human resources"
+6,1100,人为,rénwéi,形,man-made
+6,1101,人行道,rénxíngdào,名,sidewalk
+6,1102,忍受,rěnshòu,动,to endure
+6,1103,认错,rèncuò,动,to admit a mistake
+6,1104,认定,rèndìng,动,"to determine, to conclude"
+6,1105,认可,rènkě,动,to approve
+6,1106,认同,rèntóng,动,to identify with
+6,1107,认知,rènzhī,动,"to recognize, to be aware of"
+6,1108,仍旧,réngjiù,副,"still, yet"
+6,1109,日后,rìhòu,名,in the future
+6,1110,日前,rìqián,名,a few days ago
+6,1111,日夜,rìyè,名,day and night
+6,1112,日益,rìyì,副,"increasingly, day by day"
+6,1113,融合,rónghé,动,"to blend, to merge"
+6,1114,融化,rónghuà,动,to melt
+6,1115,容量,róngliàng,名,capacity
+6,1116,融入,róngrù,动,to integrate into
+6,1117,荣誉,róngyù,名,honor
+6,1118,柔软,róuruǎn,形,soft
+6,1119,入境,rùjìng,动,to enter a country
+6,1120,入门,rùmén,动、名,"to get started, to learn the basics; introduction"
+6,1121,入选,rùxuǎn,动,to be selected
+6,1122,弱点,ruòdiǎn,名,"weakness, weak point"
+6,1123,撒,sǎ,动,to sprinkle
+6,1124,塞,sāi,动、名,"to stuff, to squeeze; cork"
+6,1125,赛事,sàishì,名,competition event
+6,1126,散,sǎn,动,to scatter
+6,1127,散文,sǎnwén,名,prose
+6,1128,散,sàn,动,"to scatter, to disperse"
+6,1129,散发,sànfā,动,"to emit, to give off"
+6,1130,嗓子,sǎngzi,名,throat
+6,1131,丧失,sàngshī,动,to lose
+6,1132,扫描,sǎomiáo,动,to scan
+6,1133,杀,shā,动,to kill
+6,1134,刹车,shāchē,动、名,to brake; brake
+6,1135,鲨鱼,shāyú,名,shark
+6,1136,筛选,shāixuǎn,动,"to screen, to filter"
+6,1137,山顶,shāndǐng,名,mountaintop
+6,1138,山峰,shānfēng,名,mountain peak
+6,1139,山坡,shānpō,名,mountain slope
+6,1140,闪,shǎn,动,to flash
+6,1141,闪电,shǎndiàn,名,lightning
+6,1142,扇,shàn,量,"measure word for doors, windows"
+6,1143,商标,shāngbiāo,名,trademark
+6,1144,伤口,shāngkǒu,名,wound
+6,1145,伤亡,shāngwáng,动、名,to be injured; casualties
+6,1146,伤员,shāngyuán,名,wounded person
+6,1147,上当,shàngdàng,动,"to be cheated, to fall for a trick"
+6,1148,上级,shàngjí,名,"superior, higher level"
+6,1149,上进,shàngjìn,动,to make progress
+6,1150,上市,shàngshì,动,to go public with shares
+6,1151,上述,shàngshù,形,above-mentioned
+6,1152,上台,shàngtái,动,to take the stage
+6,1153,上旬,shàngxún,名,early part of the month
+6,1154,少儿,shào’ér,名,children
+6,1155,舌头,shétou,名,tongue
+6,1156,社,shè,名,society
+6,1157,射,shè,动,to shoot
+6,1158,涉及,shèjí,动,"to involve, to relate to"
+6,1159,射击,shèjī,动,shooting
+6,1160,摄像,shèxiàng,动,"to videotape, to film"
+6,1161,设想,shèxiǎng,动,"to imagine, to conceive"
+6,1162,摄像头,shèxiàngtóu,名,camera
+6,1163,身心,shēnxīn,名,body and mind
+6,1164,深夜,shēnyè,名,late night
+6,1165,神,shén,名、形,"god, spirit; amazing"
+6,1166,神经,shénjīng,名,nerve
+6,1167,神奇,shénqí,形,magical
+6,1168,审美,shěnměi,动,to appreciate beauty
+6,1169,升,shēng,量,liter
+6,1170,生成,shēngchéng,动,to generate
+6,1171,声调,shēngdiào,名,tone
+6,1172,生命力,shēngmìnglì,名,vitality
+6,1173,生态,shēngtài,名,ecology
+6,1174,升学,shēngxué,动,to go on to higher education
+6,1175,剩余,shèngyú,动,"remaining, surplus"
+6,1176,诗词,shīcí,名,poetry
+6,1177,湿度,shīdù,名,humidity
+6,1178,师父,shīfu,名,"master, teacher"
+6,1179,诗歌,shīgē,名,poetry
+6,1180,狮子,shīzi,名,lion
+6,1181,识,shí,动,to know
+6,1182,拾,shí,动,to pick up
+6,1183,识别,shíbié,动,to distinguish
+6,1184,时光,shíguāng,名,time
+6,1185,实话,shíhuà,名,truth
+6,1186,实惠,shíhuì,名、形,"tangible benefit, substantial; practical"
+6,1187,时机,shíjī,名,opportunity
+6,1188,时尚,shíshàng,名、形,fashion; fashionable
+6,1189,实时,shíshí,副,"real-time, in real time"
+6,1190,时速,shísù,名,speed per hour
+6,1191,石油,shíyóu,名,petroleum
+6,1192,食欲,shíyù,名,appetite
+6,1193,实质,shízhì,名,"substance, essence"
+6,1194,十足,shízú,形,"full, complete, pure"
+6,1195,使劲,shǐjìn,动,to exert effort
+6,1196,士兵,shìbīng,名,soldier
+6,1197,适度,shìdù,形,"moderate, appropriate"
+6,1198,示范,shìfàn,动,to demonstrate
+6,1199,释放,shìfàng,动,to release
+6,1200,事后,shìhòu,名,after the event
+6,1201,视觉,shìjué,名,vision
+6,1202,势力,shìlì,名,"power, influence"
+6,1203,视力,shìlì,名,eyesight
+6,1204,试图,shìtú,动,"to attempt, to try"
+6,1205,事务,shìwù,名,"affairs, matters"
+6,1206,事项,shìxiàng,名,"item, matter"
+6,1207,适宜,shìyí,形,"suitable, appropriate"
+6,1208,收藏,shōucáng,动,to collect
+6,1209,收购,shōugòu,动,"to purchase, to acquire"
+6,1210,收取,shōuqǔ,动,to collect
+6,1211,收益,shōuyì,名,"profit, gain"
+6,1212,手臂,shǒubì,名,arm
+6,1213,手法,shǒufǎ,名,"technique, method"
+6,1214,手势,shǒushì,名,gesture
+6,1215,首要,shǒuyào,形,"primary, chief"
+6,1216,寿命,shòumìng,名,lifespan
+6,1217,受灾,shòuzāi,动,to be hit by a disaster
+6,1218,输出,shūchū,动,to output
+6,1219,书画,shūhuà,名,calligraphy and painting
+6,1220,书籍,shūjí,名,books
+6,1221,书面,shūmiàn,形,"written, in writing"
+6,1222,输送,shūsòng,动,"to transport, to convey"
+6,1223,书写,shūxiě,动,to write
+6,1224,属,shǔ,动,to belong to
+6,1225,薯片,shǔpiàn,名,potato chip
+6,1226,竖,shù,形、动、名,vertical; to erect; vertical line
+6,1227,树立,shùlì,动,to establish
+6,1228,数目,shùmù,名,"number, quantity"
+6,1229,数字化,shùzìhuà,动,to digitize
+6,1230,衰老,shuāilǎo,形,"to age, to grow old"
+6,1231,率领,shuàilǐng,动,"to lead, to command"
+6,1232,率先,shuàixiān,副,to take the lead
+6,1233,水稻,shuǐdào,名,unhusked rice
+6,1234,水库,shuǐkù,名,reservoir
+6,1235,水流,shuǐliú,名,flow of water
+6,1236,水面,shuǐmiàn,名,water surface
+6,1237,水泥,shuǐní,名,cement
+6,1238,瞬间,shùnjiān,名,instant
+6,1239,思路,sīlù,名,train of thought
+6,1240,思念,sīniàn,动,"to miss, to long for"
+6,1241,死亡,sǐwáng,动,to die
+6,1242,松,sōng,形、动,loose; to loosen
+6,1243,艘,sōu,量,measure word for ships
+6,1244,搜集,sōují,动,to collect
+6,1245,塑造,sùzào,动,"to shape, to mold"
+6,1246,素质,sùzhì,名,"quality, caliber"
+6,1247,算了,suànle,动、助,forget it; that’s enough
+6,1248,算是,suànshì,动、副,to be considered as; quite
+6,1249,虽,suī,连,although
+6,1250,岁数,suìshu,名,age
+6,1251,岁月,suìyuè,名,years
+6,1252,损坏,sǔnhuài,动,to damage
+6,1253,损伤,sǔnshāng,动,to harm
+6,1254,所,suǒ,助,particle used to indicate passive voice or to nominalize 动s
+6,1255,踏实,tāshi,形,"steady, firm"
+6,1256,塔,tǎ,名,pagoda
+6,1257,台风,táifēng,名,typhoon
+6,1258,台球,táiqiú,名,billiards
+6,1259,太空,tàikōng,名,space
+6,1260,太阳能,tàiyángnéng,名,solar energy
+6,1261,谈论,tánlùn,动,to discuss
+6,1262,谈判,tánpàn,动,to negotiate
+6,1263,弹性,tánxìng,名,elasticity
+6,1264,探索,tànsuǒ,动,to explore
+6,1265,探讨,tàntǎo,动,"to discuss, to deliberate"
+6,1266,汤圆,tāngyuán,名,"sweet dumplings, Tangyuan"
+6,1267,糖果,tángguǒ,名,candy
+6,1268,烫,tàng,动、形,to scald; hot
+6,1269,掏,tāo,动,"to pull out, to dig out"
+6,1270,逃,táo,动,to escape
+6,1271,逃跑,táopǎo,动,"to flee, to run away"
+6,1272,淘气,táoqì,形,naughty
+6,1273,淘汰,táotài,动,"to eliminate, to be eliminated"
+6,1274,套餐,tàocān,名,"set meal, combo"
+6,1275,特,tè,副,"especially, particularly"
+6,1276,特长,tècháng,名,"specialty, strong point"
+6,1277,特地,tèdì,副,"especially, for a specific purpose"
+6,1278,特定,tèdìng,形,"specific, particular"
+6,1279,特性,tèxìng,名,characteristic
+6,1280,特意,tèyì,副,"deliberately, on purpose"
+6,1281,题材,tícái,名,"theme, subject matter"
+6,1282,提取,tíqǔ,动,to extract
+6,1283,提示,tíshì,动,"to prompt, to point out"
+6,1284,体操,tǐcāo,名,gymnastics
+6,1285,体积,tǐjī,名,volume
+6,1286,体系,tǐxì,名,system
+6,1287,添,tiān,动,to add
+6,1288,天才,tiāncái,名,genius
+6,1289,添加,tiānjiā,动,to add
+6,1290,天然,tiānrán,形,"natural, innate"
+6,1291,天然气,tiānránqì,名,natural gas
+6,1292,天文,tiānwén,名,astronomy
+6,1293,天下,tiānxià,名,"the world, under heaven"
+6,1294,天真,tiānzhēn,形,"naive, innocent"
+6,1295,田,tián,名,"field, farmland"
+6,1296,田径,tiánjìng,名,track and field
+6,1297,调节,tiáojié,动,to adjust
+6,1298,跳水,tiàoshuǐ,动,diving
+6,1299,贴近,tiējìn,动、形,"to press close to; close, intimate"
+6,1300,听话,tīnghuà,形,"obedient, well-behaved"
+6,1301,听觉,tīngjué,名,sense of hearing
+6,1302,听取,tīngqǔ,动,"to listen to, to hear"
+6,1303,通道,tōngdào,名,"passage, channel"
+6,1304,通风,tōngfēng,动,to ventilate
+6,1305,通话,tōnghuà,动,to talk on the phone
+6,1306,通信,tōngxìn,动,"communication by letter, phone, etc."
+6,1307,通讯,tōngxùn,名,communication
+6,1308,通用,tōngyòng,动,to be in common use
+6,1309,铜,tóng,名,copper
+6,1310,同伴,tóngbàn,名,companion
+6,1311,同行,tóngháng,动、名,to work in the same profession; colleague
+6,1312,童话,tónghuà,名,fairy tale
+6,1313,同类,tónglèi,形、名,similar; of the same kind
+6,1314,铜牌,tóngpái,名,bronze medal
+6,1315,痛快,tòngkuài,形,"joyful, delighted"
+6,1316,偷,tōu,动、副,to steal; stealthily
+6,1317,偷偷,tōutōu,副,"secretly, stealthily"
+6,1318,头脑,tóunǎo,名,"mind, brains"
+6,1319,投票,tóupiào,动,to vote
+6,1320,投诉,tóusù,动,to complain
+6,1321,投资,tóuzī,动、名,to invest; investment
+6,1322,透,tòu,动、形,"to penetrate, to pass through; thorough"
+6,1323,透过,tòuguò,动,through
+6,1324,透露,tòulù,动,to reveal
+6,1325,透明,tòumíng,形,transparent
+6,1326,突发,tūfā,动,"sudden, unexpected"
+6,1327,突破,tūpò,动,to break through
+6,1328,图案,tú’àn,名,"pattern, design"
+6,1329,图表,túbiǎo,名,"chart, diagram"
+6,1330,徒弟,túdì,名,apprentice
+6,1331,途径,tújìng,名,"way, channel"
+6,1332,图像,túxiàng,名,image
+6,1333,吐,tǔ,动,to spit
+6,1334,土壤,tǔrǎng,名,soil
+6,1335,吐,tù,动,to vomit
+6,1336,团结,tuánjié,动、形,to unite; united
+6,1337,团体,tuántǐ,名,group
+6,1338,团圆,tuányuán,动,to reunite
+6,1339,推测,tuīcè,动,"to speculate, to guess"
+6,1340,推销,tuīxiāo,动,to promote sales
+6,1341,推行,tuīxíng,动,"to carry out, to implement"
+6,1342,退税,tuìshuì,动,tax refund
+6,1343,吞,tūn,动,to swallow
+6,1344,拖,tuō,动,"to drag, to pull"
+6,1345,拖延,tuōyán,动,to delay
+6,1346,托运,tuōyùn,动,to check luggage
+6,1347,挖,wā,动,to dig
+6,1348,哇,wā,拟声,wow
+6,1349,娃娃,wáwa,名,"doll, baby"
+6,1350,歪,wāi,形,crooked
+6,1351,外表,wàibiǎo,名,"appearance, exterior"
+6,1352,外交,wàijiāo,名,diplomacy
+6,1353,外界,wàijiè,名,outside world
+6,1354,外科,wàikē,名,surgery
+6,1355,外来,wàilái,形,"external, foreign"
+6,1356,外甥,wàisheng,名,nephew
+6,1357,弯曲,wānqū,形,curved
+6,1358,顽强,wánqiáng,形,"tenacious, indomitable"
+6,1359,万物,wànwù,名,"all things, everything"
+6,1360,王子,wángzǐ,名,prince
+6,1361,网,wǎng,名、动,"net, network; to net"
+6,1362,往后,wǎnghòu,名,"from now on, later"
+6,1363,往来,wǎnglái,动,to come and go
+6,1364,往年,wǎngnián,名,past years
+6,1365,望,wàng,动,"to look at, to gaze"
+6,1366,危机,wēijī,名,crisis
+6,1367,微小,wēixiǎo,形,tiny
+6,1368,违规,wéiguī,动,to violate a rule
+6,1369,维护,wéihù,动,"to maintain, to uphold"
+6,1370,为难,wéinán,形、动,difficult; to make things difficult
+6,1371,围棋,wéiqí,名,Go
+6,1372,为期,wéiqī,动,"to be scheduled for, to last"
+6,1373,维生素,wéishēngsù,名,vitamin
+6,1374,为止,wéizhǐ,动,"up to, until"
+6,1375,委屈,wěiqu,形、动,wronged; to feel wronged
+6,1376,委托,wěituō,动,"to entrust, to commission"
+6,1377,未,wèi,副,"not yet, not"
+6,1378,未必,wèibì,副,"not necessarily, may not"
+6,1379,未成年人,wèichéngniánrén,名,minor
+6,1380,为此,wèicǐ,连,"for this reason, therefore"
+6,1381,为何,wèihé,副,"why, for what reason"
+6,1382,味觉,wèijué,名,sense of taste
+6,1383,胃口,wèikǒu,名,appetite
+6,1384,温和,wēnhé,形,"mild, gentle"
+6,1385,温柔,wēnróu,形,"gentle, tender"
+6,1386,文档,wéndàng,名,document
+6,1387,文具,wénjù,名,stationery
+6,1388,文科,wénkē,名,liberal arts
+6,1389,文明,wénmíng,名、形,civilization; civilized
+6,1390,闻名,wénmíng,动,famous
+6,1391,文物,wénwù,名,cultural relic
+6,1392,文献,wénxiàn,名,"document, literature"
+6,1393,文艺,wényì,名,literature and art
+6,1394,乌龟,wūguī,名,tortoise
+6,1395,污水,wūshuǐ,名,sewage
+6,1396,无所谓,wúsuǒwèi,动,"to be indifferent, not to matter"
+6,1397,无疑,wúyí,动,undoubtedly
+6,1398,武器,wǔqì,名,weapon
+6,1399,误,wù,动,"to mistake, to misunderstand"
+6,1400,误解,wùjiě,动、名,to misunderstand; misunderstanding
+6,1401,物体,wùtǐ,名,"object, body"
+6,1402,吸取,xīqǔ,动,to absorb
+6,1403,媳妇,xífu,名,daughter-in-law
+6,1404,习俗,xísú,名,custom
+6,1405,喜剧,xǐjù,名,comedy
+6,1406,喜事,xǐshì,名,happy event
+6,1407,洗漱,xǐshù,动,to wash
+6,1408,细胞,xìbāo,名,cell
+6,1409,细菌,xìjūn,名,bacteria
+6,1410,系列,xìliè,名,series
+6,1411,戏曲,xìqǔ,名,traditional opera
+6,1412,细致,xìzhì,形,"meticulous, careful"
+6,1413,吓,xià,动,to frighten
+6,1414,下功夫,xià gōngfu,,"to put in effort, to work hard"
+6,1415,下单,xiàdān,动,to place an order
+6,1416,夏令营,xiàlìngyíng,名,summer camp
+6,1417,下线,xiàxiàn,动,to go offline
+6,1418,下旬,xiàxún,名,late part of the month
+6,1419,鲜明,xiānmíng,形,"bright, distinct"
+6,1420,先前,xiānqián,名,previously
+6,1421,鲜艳,xiānyàn,形,"bright, vivid"
+6,1422,嫌,xián,动,"to suspect, to dislike"
+6,1423,显,xiǎn,形、动,obvious; to show
+6,1424,险,xiǎn,形、副,dangerous; nearly
+6,1425,显著,xiǎnzhù,形,"significant, remarkable"
+6,1426,限,xiàn,动,to limit
+6,1427,线,xiàn,名、量,"thread, line; measure word for lines"
+6,1428,现存,xiàncún,动,existing
+6,1429,限度,xiàndù,名,limit
+6,1430,现货,xiànhuò,名,spot goods
+6,1431,陷入,xiànrù,动,"to fall into, to be caught in"
+6,1432,线索,xiànsuǒ,名,clue
+6,1433,限于,xiànyú,动,to be limited to
+6,1434,相差,xiāngchà,动,"to differ, to be different"
+6,1435,香肠,xiāngcháng,名,sausage
+6,1436,相传,xiāngchuán,动,"to hand down, to pass on"
+6,1437,相等,xiāngděng,动,to be equal
+6,1438,相连,xiānglián,动,to be connected
+6,1439,香水,xiāngshuǐ,名,perfume
+6,1440,相应,xiāngyìng,动,"to correspond, to match"
+6,1441,项链,xiàngliàn,名,necklace
+6,1442,象棋,xiàngqí,名,Chinese chess
+6,1443,相声,xiàngsheng,名,crosstalk
+6,1444,向往,xiàngwǎng,动,to yearn for
+6,1445,消除,xiāochú,动,to eliminate
+6,1446,消毒,xiāodú,动,to disinfect
+6,1447,消防,xiāofáng,动,firefighting
+6,1448,消耗,xiāohào,动,to consume
+6,1449,消灭,xiāomiè,动,to annihilate
+6,1450,小麦,xiǎomài,名,wheat
+6,1451,小气,xiǎoqi,形,stingy
+6,1452,小偷儿,xiǎotōur,名,thief
+6,1453,笑容,xiàoróng,名,smile
+6,1454,效应,xiàoyìng,名,effect
+6,1455,歇,xiē,动,to rest
+6,1456,携带,xiédài,动,to carry
+6,1457,协会,xiéhuì,名,association
+6,1458,协调,xiétiáo,形、动,coordinated; to coordinate
+6,1459,协助,xiézhù,动,to assist
+6,1460,心爱,xīn’ài,形,beloved
+6,1461,心底,xīndǐ,名,bottom of the heart
+6,1462,新款,xīnkuǎn,名,new style
+6,1463,心灵,xīnlíng,名,"heart, soul"
+6,1464,新媒体,xīnméitǐ,名,new media
+6,1465,心目,xīnmù,名,mind’s eye
+6,1466,新能源,xīnnéngyuán,名,new energy
+6,1467,薪水,xīnshui,名,salary
+6,1468,心疼,xīnténg,动,to feel distressed
+6,1469,新兴,xīnxīng,形,emerging
+6,1470,新颖,xīnyǐng,形,"novel, innovative"
+6,1471,心愿,xīnyuàn,名,"wish, desire"
+6,1472,心脏,xīnzàng,名,heart
+6,1473,信赖,xìnlài,动,to trust
+6,1474,信念,xìnniàn,名,"faith, belief"
+6,1475,兴起,xīngqǐ,动,"to rise, to spring up"
+6,1476,型号,xínghào,名,"model, type"
+6,1477,形态,xíngtài,名,"form, shape"
+6,1478,性价比,xìngjiàbǐ,名,cost-performance ratio
+6,1479,性能,xìngnéng,名,performance
+6,1480,胸,xiōng,名,chest
+6,1481,修订,xiūdìng,动,to revise
+6,1482,修复,xiūfù,动,to repair
+6,1483,袖子,xiùzi,名,sleeve
+6,1484,许可,xǔkě,动,to permit
+6,1485,叙述,xùshù,动,"to narrate, to describe"
+6,1486,旋转,xuánzhuǎn,动,"to rotate, to revolve"
+6,1487,选拔,xuǎnbá,动,"to select, to choose"
+6,1488,选修,xuǎnxiū,动,elective course
+6,1489,学会,xuéhuì,名,"learned society, institute"
+6,1490,学位,xuéwèi,名,academic degree
+6,1491,学问,xuéwen,名,knowledge
+6,1492,学员,xuéyuán,名,student
+6,1493,血管,xuèguǎn,名,blood vessel
+6,1494,血型,xuèxíng,名,blood type
+6,1495,血压,xuèyā,名,blood pressure
+6,1496,血液,xuèyè,名,blood
+6,1497,循环,xúnhuán,动,to circulate
+6,1498,寻求,xúnqiú,动,to seek
+6,1499,压缩,yāsuō,动,to compress
+6,1500,亚军,yàjūn,名,runner-up
+6,1501,淹,yān,动,"to flood, to submerge"
+6,1502,淹没,yānmò,动,"to drown, to submerge"
+6,1503,严,yán,形,strict
+6,1504,沿海,yánhǎi,名,coastal area
+6,1505,严寒,yánhán,形,severe cold
+6,1506,严禁,yánjìn,动,strictly prohibit
+6,1507,严厉,yánlì,形,"severe, harsh"
+6,1508,延期,yánqī,动,to postpone
+6,1509,炎热,yánrè,形,"hot, scorching"
+6,1510,延伸,yánshēn,动,to extend
+6,1511,研讨,yántǎo,动,"to discuss, to deliberate"
+6,1512,延续,yánxù,动,to continue
+6,1513,言语,yányǔ,名,"speech, language"
+6,1514,炎症,yánzhèng,名,inflammation
+6,1515,眼光,yǎnguāng,名,"vision, sight, judgment"
+6,1516,眼看,yǎnkàn,副、动,"soon, in a moment; to see something happen"
+6,1517,演奏,yǎnzòu,动,to perform
+6,1518,宴会,yànhuì,名,banquet
+6,1519,验证,yànzhèng,动,to verify
+6,1520,仰,yǎng,动,to look up
+6,1521,痒,yǎng,形,itchy
+6,1522,养老,yǎnglǎo,动,to provide for the elderly
+6,1523,养老院,yǎnglǎoyuàn,名,nursing home
+6,1524,氧气,yǎngqì,名,oxygen
+6,1525,样,yàng,量,"measure word for kinds, types"
+6,1526,遥远,yáoyuǎn,形,distant
+6,1527,要点,yàodiǎn,名,key point
+6,1528,要么,yàome,连,either… or…
+6,1529,要素,yàosù,名,"essential element, factor"
+6,1530,野,yě,形,wild
+6,1531,也好,yěhǎo,助,"that’s fine, or"
+6,1532,野生,yěshēng,形,wild
+6,1533,野外,yěwài,名,"outdoors, open country"
+6,1534,业,yè,后缀,"suffix meaning industry, trade"
+6,1535,液体,yètǐ,名,liquid
+6,1536,依旧,yījiù,动、副,"to remain; still, as before"
+6,1537,依赖,yīlài,动,to rely on
+6,1538,一流,yīliú,形,first-class
+6,1540,医药,yīyào,名,medicine
+6,1541,一一,yīyī,副,one by one
+6,1542,姨,yí,名,aunt
+6,1543,一辈子,yíbèizi,名,a lifetime
+6,1544,遗产,yíchǎn,名,heritage
+6,1545,遗传,yíchuán,动,to inherit
+6,1546,一带,yídài,名,"region, area"
+6,1547,一道,yídào,副,together
+6,1548,一贯,yíguàn,形,"consistent, unswerving"
+6,1549,疑惑,yíhuò,动、名,to doubt; doubt
+6,1550,一律,yílǜ,副,"uniform, all alike; without exception"
+6,1551,移民,yímín,动、名,to immigrate; immigrant
+6,1552,仪器,yíqì,名,"instrument, apparatus"
+6,1553,仪式,yíshì,名,"ceremony, rite"
+6,1554,一向,yíxiàng,副,"always, consistently"
+6,1555,一系列,yíxìliè,形,a series of
+6,1556,一再,yízài,副,"repeatedly, time and again"
+6,1557,一阵,yízhèn,数量,"a period of, a burst of"
+6,1558,遗址,yízhǐ,名,"ruins, historical site"
+6,1559,以便,yǐbiàn,连,"so that, in order to"
+6,1560,以免,yǐmiǎn,连,"so as not to, lest"
+6,1561,以往,yǐwǎng,名,in the past
+6,1562,异常,yìcháng,形、副,"unusual, abnormal; extremely"
+6,1563,益处,yìchù,名,"benefit, advantage"
+6,1565,一口气,yìkǒuqì,副,"in one breath, without a break"
+6,1566,议论,yìlùn,动、名,"to discuss, to comment; discussion"
+6,1568,艺人,yìrén,名,"artist, performer"
+6,1569,一身,yìshēn,名,whole body
+6,1570,一时,yìshí,名、副,temporarily; for a moment
+6,1571,一同,yìtóng,副,"together, along with"
+6,1572,易于,yìyú,动,to be easy to
+6,1573,抑制,yìzhì,动,"to suppress, to inhibit"
+6,1574,因,yīn,介、连,because; due to
+6,1575,音节,yīnjié,名,syllable
+6,1576,银,yín,名,silver
+6,1577,银牌,yínpái,名,silver medal
+6,1578,引,yǐn,动,"to lead, to guide"
+6,1579,隐藏,yǐncáng,动,"to hide, to conceal"
+6,1580,引导,yǐndǎo,动,"to guide, to lead"
+6,1581,引发,yǐnfā,动,"to trigger, to cause"
+6,1582,引入,yǐnrù,动,to introduce
+6,1583,隐私,yǐnsī,名,privacy
+6,1584,饮用水,yǐnyòngshuǐ,名,drinking water
+6,1585,印,yìn,名、动,"seal, stamp; to print"
+6,1586,婴儿,yīng’ér,名,baby
+6,1587,英雄,yīngxióng,名,hero
+6,1588,影子,yǐngzi,名,shadow
+6,1589,拥挤,yōngjǐ,动、形,crowded; to crowd
+6,1590,涌现,yǒngxiàn,动,"to emerge, to appear"
+6,1591,勇于,yǒngyú,动,to be brave enough to
+6,1592,用餐,yòngcān,动,to have a meal
+6,1593,用处,yòngchù,名,"use, value"
+6,1594,用功,yònggōng,动、形,to be diligent; diligent
+6,1595,用人,yòngrén,动,to employ someone
+6,1596,用心,yòngxīn,形,"attentively, with concentration"
+6,1597,优化,yōuhuà,动,to optimize
+6,1598,优先,yōuxiān,动,priority
+6,1599,优异,yōuyì,形,excellent
+6,1600,由来,yóulái,名,"origin, history"
+6,1601,游人,yóurén,名,tourist
+6,1602,犹如,yóurú,动,"like, as if"
+6,1603,有机,yǒujī,形,organic
+6,1604,有劲,yǒujìn,动、形,"energetic, vigorous; to be strong"
+6,1605,有序,yǒuxù,形,orderly
+6,1606,于,yú,介,"in, at, to"
+6,1607,余额,yú’é,名,"balance, remainder"
+6,1608,与其,yǔqí,连,rather than
+6,1609,羽绒服,yǔróngfú,名,down jacket
+6,1610,预定,yùdìng,动,"to book, to reserve"
+6,1611,预料,yùliào,动、名,to predict; prediction
+6,1612,预期,yùqī,动,"to expect, to anticipate"
+6,1613,浴室,yùshì,名,bathroom
+6,1614,欲望,yùwàng,名,desire
+6,1615,原本,yuánběn,副,"originally, at first"
+6,1616,原材料,yuáncáiliào,名,raw material
+6,1617,原理,yuánlǐ,名,principle
+6,1618,原料,yuánliào,名,raw material
+6,1619,园林,yuánlín,名,"garden, landscape"
+6,1620,圆满,yuánmǎn,形,"satisfactory, successful"
+6,1621,原始,yuánshǐ,形,"primitive, original"
+6,1622,元素,yuánsù,名,element
+6,1623,原先,yuánxiān,名,"former, original"
+6,1624,元宵,yuánxiāo,名,"sweet dumplings, Yuanxiao"
+6,1625,源于,yuányú,动,to originate from
+6,1626,远程,yuǎnchéng,形,"long-distance, remote"
+6,1627,远方,yuǎnfāng,名,distant place
+6,1628,约束,yuēshù,动,"to restrain, to bind"
+6,1629,月光,yuèguāng,名,moonlight
+6,1630,乐器,yuèqì,名,musical instrument
+6,1631,月球,yuèqiú,名,moon
+6,1632,乐曲,yuèqǔ,名,musical composition
+6,1633,晕,yūn,形、动,dizzy; to faint
+6,1634,晕车,yùnchē,动,to get carsick
+6,1635,运送,yùnsòng,动,to transport
+6,1636,运行,yùnxíng,动,to operate
+6,1637,运营,yùnyíng,动,to operate
+6,1638,杂,zá,形,"miscellaneous, mixed"
+6,1639,灾,zāi,名,disaster
+6,1640,灾害,zāihài,名,calamity
+6,1641,灾难,zāinàn,名,catastrophe
+6,1642,灾区,zāiqū,名,disaster area
+6,1643,再三,zàisān,副,"repeatedly, over and over again"
+6,1644,再生,zàishēng,动,"to regenerate, to recycle"
+6,1645,在意,zàiyì,动,"to care about, to mind"
+6,1646,赞赏,zànshǎng,动,"to admire, to appreciate"
+6,1647,赞同,zàntóng,动,"to agree, to approve"
+6,1648,遭到,zāodào,动,"to suffer, to meet with"
+6,1649,遭受,zāoshòu,动,"to suffer, to endure"
+6,1650,遭遇,zāoyù,动、名,"to encounter; fate, luck"
+6,1651,噪声,zàoshēng,名,noise
+6,1652,造型,zàoxíng,动、名,"modeling, design; to style"
+6,1653,则1,zé,连、（助）,"then, or; (auxiliary particle)"
+6,1654,扎,zhā,动,"to prick, to stab"
+6,1655,炸,zhà,动,"to explode, to blast"
+6,1656,粘,zhān,动,"to stick, to glue"
+6,1657,粘贴,zhāntiē,动,"to stick, to paste"
+6,1658,崭新,zhǎnxīn,形,brand-new
+6,1659,占比,zhànbǐ,名,"proportion, percentage"
+6,1660,战斗,zhàndòu,名、动,"battle, fight; to fight"
+6,1661,占据,zhànjù,动,to occupy
+6,1662,战胜,zhànshèng,动,to defeat
+6,1663,占有,zhànyǒu,动,"to own, to hold"
+6,1664,战争,zhànzhēng,名,war
+6,1665,章,zhāng,量,measure word for chapters
+6,1666,长辈,zhǎngbèi,名,elder generation
+6,1667,障碍,zhàng’ài,名、动,obstacle; to hinder
+6,1668,账单,zhàngdān,名,"bill, check"
+6,1669,招,zhāo,动,"to recruit, to attract"
+6,1670,招待,zhāodài,动,to entertain
+6,1671,招生,zhāoshēng,动,to recruit students
+6,1672,招手,zhāoshǒu,动,to wave
+6,1673,招收,zhāoshōu,动,"to hire, to recruit"
+6,1674,照明,zhàomíng,动,lighting
+6,1675,折,zhé,动,"to break, to fold"
+6,1676,针,zhēn,名,needle
+6,1677,真相,zhēnxiàng,名,truth
+6,1678,珍珠,zhēnzhū,名,pearl
+6,1679,枕头,zhěntou,名,pillow
+6,1680,镇,zhèn,动、名,to guard; town
+6,1681,阵雨,zhènyǔ,名,shower rain
+6,1682,睁,zhēng,动,to open
+6,1683,争吵,zhēngchǎo,动,"to quarrel, to argue"
+6,1684,争夺,zhēngduó,动,"to fight for, to compete for"
+6,1685,争论,zhēnglùn,动,"to debate, to argue"
+6,1686,征求,zhēngqiú,动,"to solicit, to seek"
+6,1687,争议,zhēngyì,动,"dispute, controversy; to dispute"
+6,1688,政策,zhèngcè,名,policy
+6,1689,正规,zhèngguī,形,"regular, formal"
+6,1690,正面,zhèngmiàn,名、形,"front side; positive, direct"
+6,1691,证实,zhèngshí,动,"to confirm, to verify"
+6,1692,正义,zhèngyì,名、形,justice; just
+6,1693,症状,zhèngzhuàng,名,symptom
+6,1694,支2,zhī,动,to support
+6,1695,枝,zhī,名、量,"branch; measure word for long, thin objects"
+6,1696,支撑,zhīchēng,动,to support
+6,1697,支出,zhīchū,动、名,to pay out; expenditure
+6,1698,脂肪,zhīfáng,名,fat
+6,1699,之所以,zhīsuǒyǐ,连,the reason why
+6,1700,值班,zhíbān,动,to be on duty
+6,1701,职位,zhíwèi,名,"position, post"
+6,1702,职务,zhíwù,名,"duties, job"
+6,1703,职员,zhíyuán,名,"office worker, staff"
+6,1704,职责,zhízé,名,"responsibility, duty"
+6,1705,侄子,zhízi,名,nephew
+6,1706,只得,zhǐdé,副,"can only, have to"
+6,1707,指定,zhǐdìng,动,"to designate, to appoint"
+6,1708,只顾,zhǐgù,副,"to be only concerned with, to solely attend to"
+6,1709,指挥,zhǐhuī,动、名,"to command; command, direction"
+6,1710,指示,zhǐshì,动、名,to instruct; instruction
+6,1711,指责,zhǐzé,动,"to accuse, to criticize"
+6,1712,制,zhì,动,"to produce, to manufacture"
+6,1714,智力,zhìlì,名,intelligence
+6,1715,治理,zhìlǐ,动,"to govern, to manage"
+6,1716,制品,zhìpǐn,名,product
+6,1717,秩序,zhìxù,名,"order, discipline"
+6,1718,质疑,zhìyí,动,"to question, to doubt"
+6,1719,至于,zhìyú,动、介,"to go so far as to; as for, as to"
+6,1720,中等,zhōngděng,形,"medium, moderate"
+6,1721,终点,zhōngdiǎn,名,"end point, destination"
+6,1722,中断,zhōngduàn,动,to interrupt
+6,1723,终身,zhōngshēn,名,"lifelong, entire life"
+6,1724,钟头,zhōngtóu,名,hour
+6,1725,中旬,zhōngxún,名,middle ten days of a month
+6,1726,中央,zhōngyāng,名,center
+6,1727,肿,zhǒng,动,to swell
+6,1728,中,zhòng,动,"to hit, to be hit by"
+6,1729,种地,zhòngdì,动,"to farm, to cultivate land"
+6,1730,中毒,zhòngdú,动,to be poisoned
+6,1731,中奖,zhòngjiǎng,动,to win a prize
+6,1732,众人,zhòngrén,名,"crowd, everyone"
+6,1733,中暑,zhòngshǔ,名、动,heatstroke; to suffer heatstroke
+6,1735,重心,zhòngxīn,名,"center of gravity, core"
+6,1736,州,zhōu,名,"prefecture, state"
+6,1737,粥,zhōu,名,porridge
+6,1738,周边,zhōubiān,名,"surrounding area, periphery"
+6,1739,周到,zhōudào,形,"thoughtful, considerate"
+6,1740,周期,zhōuqī,名,"cycle, period"
+6,1741,株,zhū,量,measure word for plants
+6,1742,珠宝,zhūbǎo,名,"jewelry, gems"
+6,1743,诸多,zhūduō,形,"many, numerous"
+6,1744,主办,zhǔbàn,动,"to host, to sponsor"
+6,1745,主播,zhǔbō,动、名,to host a live stream; live streamer
+6,1746,主导,zhǔdǎo,动、名,"to lead, to guide; leadership"
+6,1747,主管,zhǔguǎn,动、名,to be in charge; supervisor
+6,1748,主角,zhǔjué,名,"leading role, protagonist"
+6,1749,主流,zhǔliú,名,mainstream
+6,1750,主演,zhǔyǎn,动、名,to star in; lead actor
+6,1751,主张,zhǔzhāng,动、名,"to advocate; view, stance"
+6,1752,祝福,zhùfú,动,to bless
+6,1753,助理,zhùlǐ,形、名,assisting; assistant
+6,1754,助手,zhùshǒu,名,"assistant, helper"
+6,1755,祝愿,zhùyuàn,动,"to wish, to express good wishes"
+6,1756,住宅,zhùzhái,名,residence
+6,1757,著作,zhùzuò,名,"work, writing"
+6,1758,砖,zhuān,名,brick
+6,1759,专科,zhuānkē,名,"specialized subject, specialty"
+6,1760,专利,zhuānlì,名,patent
+6,1761,专题,zhuāntí,名,special topic
+6,1762,专用,zhuānyòng,动,"dedicated, specialized"
+6,1763,专注,zhuānzhù,形,"concentrated, focused"
+6,1764,转换,zhuǎnhuàn,动,"to convert, to transform"
+6,1765,转交,zhuǎnjiāo,动,"to pass on, to hand over"
+6,1766,转让,zhuǎnràng,动,to transfer
+6,1767,转身,zhuǎnshēn,动,to turn around
+6,1768,转移,zhuǎnyí,动,"to transfer, to shift"
+6,1769,转,zhuàn,动,"to turn, to revolve"
+6,1770,转动,zhuàndòng,动,"to rotate, to spin"
+6,1771,装备,zhuāngbèi,动、名,to equip; equipment
+6,1772,庄稼,zhuāngjia,名,crops
+6,1773,追究,zhuījiū,动,"to investigate, to look into"
+6,1774,捉,zhuō,动,"to catch, to capture"
+6,1775,资本,zīběn,名,capital
+6,1776,资产,zīchǎn,名,assets
+6,1777,自豪,zìháo,形,"proud, self-respecting"
+6,1778,自来水,zìláishuǐ,名,"running water, tap water"
+6,1779,自律,zìlǜ,动,self-discipline
+6,1780,字幕,zìmù,名,"subtitles, captions"
+6,1781,自杀,zìshā,动,to commit suicide
+6,1782,自我,zìwǒ,代,"self, oneself"
+6,1783,自言自语,zìyán-zìyǔ,,to talk to oneself
+6,1784,自愿,zìyuàn,动,to be willing
+6,1785,自助,zìzhù,动,self-service
+6,1786,棕色,zōngsè,名,brown color
+6,1787,总裁,zǒngcái,名,"CEO, president"
+6,1788,总计,zǒngjì,动,"to total, to sum up"
+6,1789,总理,zǒnglǐ,名,"premier, prime minister"
+6,1790,总算,zǒngsuàn,副,"finally, at last"
+6,1791,粽子,zòngzi,名,"zongzi, sticky rice dumpling"
+6,1792,走廊,zǒuláng,名,corridor
+6,1793,足,zú,形、副,"foot, sufficient; sufficiently, fully"
+6,1794,足以,zúyǐ,动,"sufficient to, enough to"
+6,1795,阻碍,zǔ’ài,动、名,"to hinder, to obstruct; obstacle"
+6,1796,阻挡,zǔdǎng,动,"to block, to stop"
+6,1797,祖国,zǔguó,名,motherland
+6,1798,祖先,zǔxiān,名,ancestors
+6,1799,钻,zuān,动,"to drill, to go into"
+6,1800,罪,zuì,名,"crime, guilt"

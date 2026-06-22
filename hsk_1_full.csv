@@ -1,0 +1,301 @@
+hsk_level,number,word,pinyin,pos,translation
+1,1,爱,ài,verb,to love
+1,2,八,bā,number,eight
+1,3,爸爸,bàba,noun,dad
+1,4,吧,ba,auxiliary,"particle indicating suggestion, confirmation, or hesitation"
+1,5,白天,báitiān,noun,daytime
+1,6,百,bǎi,number,hundred
+1,7,半,bàn,number、（adverb）,"half; (half, semi-)"
+1,8,包子,bāozi,noun,steamed stuffed bun
+1,9,杯子,bēizi,noun,"cup, glass"
+1,10,本,běn,classifier,measure word for books
+1,11,边,biān,noun、suffix,side; suffix indicating direction
+1,12,病,bìng,noun、verb,"illness, disease; to be ill"
+1,13,不,bù,adverb,"not, no"
+1,14,不客气,bú kèqi,,you’re welcome
+1,15,不要,búyào,adverb,"don’t, not want"
+1,16,菜,cài,noun,"vegetable, dish"
+1,17,茶,chá,noun,tea
+1,18,唱,chàng,verb,to sing
+1,19,超市,chāoshì,noun,supermarket
+1,20,车,chē,noun,"vehicle, car"
+1,21,吃,chī,verb,to eat
+1,22,出租车,chūzūchē,noun,taxi
+1,23,穿,chuān,verb,to wear
+1,24,打电话,dǎ diànhuà,,to make a phone call
+1,25,大,dà,adjective,big
+1,26,大家,dàjiā,pronoun,everyone
+1,27,大学,dàxué,noun,university
+1,28,大学生,dàxuéshēng,noun,university student
+1,29,到,dào,verb,to arrive
+1,30,的,de,auxiliary,possessive or modifying particle
+1,31,第,dì,prefix,prefix for ordinal numbers
+1,32,弟弟,dìdi,noun,younger brother
+1,33,点,diǎn,classifier、（noun）,"measure word for small round things; (point, dot)"
+1,34,店,diàn,noun,"shop, store"
+1,35,电话,diànhuà,noun,"telephone, phone call"
+1,36,电脑,diànnǎo,noun,computer
+1,37,电视,diànshì,noun,television
+1,38,电影,diànyǐng,noun,"movie, film"
+1,39,电影院,diànyǐngyuàn,noun,cinema
+1,40,东西,dōngxi,noun,"thing, object"
+1,41,都,dōu,adverb,"all, both"
+1,42,读,dú,verb,to read
+1,43,读书,dúshū,verb,to read a book
+1,44,对,duì,adjective、preposition、（verb、classifier）,"correct, right; to, toward, for; (to treat; pair)"
+1,45,对不起,duìbuqǐ,verb,sorry
+1,46,多,duō,adjective、verb、pronoun、（number、adverb）,"many, much; to have more; how many, how much; (more, over)"
+1,47,多少,duōshao,pronoun,"how many, how much"
+1,48,儿子,érzi,noun,son
+1,49,二,èr,number,two
+1,50,饭,fàn,noun,"cooked rice, meal"
+1,51,饭店,fàndiàn,noun,restaurant
+1,52,房间,fángjiān,noun,room
+1,53,非常,fēicháng,adverb,"very, extremely"
+1,54,飞机,fēijī,noun,airplane
+1,55,分,fēn,classifier、（verb、noun）,"minute; (to divide, to separate; component, part)"
+1,56,分钟,fēnzhōng,classifier,minute
+1,57,高兴,gāoxìng,adjective,"happy, glad"
+1,58,歌,gē,noun,song
+1,59,哥哥,gēge,noun,older brother
+1,60,个,gè,classifier,measure word for general objects
+1,61,给,gěi,verb、（preposition）,"to give; (to, for)"
+1,62,公司,gōngsī,noun,company
+1,63,工作,gōngzuò,verb、noun,work; to work
+1,64,狗,gǒu,noun,dog
+1,65,贵,guì,adjective,expensive
+1,66,国,guó,noun,country
+1,67,还,hái,adverb,"still, also; quite"
+1,68,孩子,háizi,noun,child
+1,69,汉语,Hànyǔ,noun,Chinese language
+1,70,汉字,Hànzì,noun,Chinese character
+1,71,好,hǎo,adjective、（adverb）、（verb）,good; (well); (to be fond of)
+1,72,好吃,hǎochī,adjective,"delicious, tasty"
+1,73,好看,hǎokàn,adjective,good-looking
+1,74,好听,hǎotīng,adjective,pleasant to listen to
+1,75,好玩儿,hǎowánr,adjective,"fun, amusing"
+1,76,号,hào,noun、classifier,"number; measure word for people, items"
+1,77,喝,hē,verb,to drink
+1,78,和,hé,preposition、conjunction,"and, with"
+1,79,很,hěn,adverb,very
+1,80,后,hòu,noun,"behind, later"
+1,81,回,huí,verb、（classifier）,to return; (measure word for times)
+1,82,会,huì,verb,"can, to be able to"
+1,83,火车,huǒchē,noun,train
+1,84,鸡蛋,jīdàn,noun,egg
+1,85,几,jǐ,pronoun、number,"how many, a few"
+1,86,家,jiā,noun、classifier、（suffix）,"home, family; measure word for families; (suffix indicating a person specializing in something)"
+1,87,家人,jiārén,noun,family member
+1,88,见,jiàn,verb,to see
+1,89,件,jiàn,classifier,measure word for items
+1,90,饺子,jiǎozi,noun,dumpling
+1,91,叫,jiào,verb、（preposition）,"to be called, to call; to make; (by)"
+1,92,姐姐,jiějie,noun,older sister
+1,93,今年,jīnnián,noun,this year
+1,94,今天,jīntiān,noun,today
+1,95,九,jiǔ,number,nine
+1,96,觉得,juéde,verb,"to feel, to think"
+1,97,开,kāi,verb,to open
+1,98,开车,kāichē,verb,to drive
+1,99,看,kàn,verb,"to see, to look"
+1,100,看病,kànbìng,verb,to see a doctor
+1,101,看见,kànjiàn,verb,to see
+1,102,可以,kěyǐ,verb、adjective,"can, may; okay, fine"
+1,103,课,kè,noun,"class, lesson"
+1,104,口,kǒu,noun、classifier,"mouth; measure word for family members, bites"
+1,105,块,kuài,classifier,"measure word for pieces, chunks, money"
+1,106,来,lái,verb,to come
+1,107,老师,lǎoshī,noun,teacher
+1,108,了,le,auxiliary,particle indicating completed action or change of state
+1,109,冷,lěng,adjective,cold
+1,110,里,lǐ,noun,"inside, in, mile"
+1,111,两,liǎng,number,two
+1,112,零,líng,number,zero
+1,113,六,liù,number,six
+1,114,妈妈,māma,noun,mom
+1,115,吗,ma,auxiliary,question particle
+1,116,买,mǎi,verb,to buy
+1,117,卖,mài,verb,to sell
+1,118,忙,máng,adjective、verb,busy; to be busy
+1,119,猫,māo,noun,cat
+1,120,没关系,méi guānxi,,"never mind, it’s okay"
+1,121,没事,méishì,verb,"to have nothing to do, it doesn’t matter"
+1,122,没有,méiyǒu,verb、adverb,to not have; have not
+1,123,妹妹,mèimei,noun,younger sister
+1,124,们,men,suffix,plural suffix for pronouns and nouns
+1,125,米饭,mǐfàn,noun,cooked rice
+1,126,面包,miànbāo,noun,bread
+1,127,面条儿,miàntiáor,noun,noodles
+1,128,明年,míngnián,noun,next year
+1,129,明天,míngtiān,noun,tomorrow
+1,130,名字,míngzi,noun,name
+1,131,哪,nǎ,pronoun,which
+1,132,哪个,nǎge,pronoun,which one
+1,133,哪里,nǎlǐ,pronoun,where
+1,134,哪儿,nǎr,pronoun,where
+1,135,哪些,nǎxiē,pronoun,which ones
+1,136,那,nà,pronoun、（conjunction）,that; (then)
+1,137,那边,nàbiān,pronoun,over there
+1,138,那个,nàge,pronoun,that one
+1,139,那里,nàlǐ,pronoun,there
+1,140,那儿,nàr,pronoun,there
+1,141,那些,nàxiē,pronoun,those
+1,142,男,nán,adjective,male
+1,143,男朋友,nánpéngyou,noun,boyfriend
+1,144,呢,ne,auxiliary,question or continuation particle
+1,145,能,néng,verb,"can, be able to"
+1,146,你,nǐ,pronoun,you
+1,147,你好,nǐ hǎo,,hello
+1,148,你们,nǐmen,pronoun,you plural
+1,149,年,nián,noun、classifier,year; measure word for years
+1,150,您,nín,pronoun,you
+1,151,牛奶,niúnǎi,noun,milk
+1,152,女,nǚ,adjective,female
+1,153,女儿,nǚ’ér,noun,daughter
+1,154,女朋友,nǚpéngyou,noun,girlfriend
+1,155,女士,nǚshì,noun,"lady, Ms."
+1,156,朋友,péngyou,noun,friend
+1,157,便宜,piányi,adjective,cheap
+1,158,漂亮,piàoliang,adjective,beautiful
+1,159,苹果,píngguǒ,noun,apple
+1,160,七,qī,number,seven
+1,161,起床,qǐchuáng,verb,to get up
+1,162,千,qiān,number,thousand
+1,163,前,qián,noun,"front, before"
+1,164,钱,qián,noun,money
+1,165,请,qǐng,verb,please
+1,166,请问,qǐngwèn,verb,may I ask
+1,167,去,qù,verb,to go
+1,168,去年,qùnián,noun,last year
+1,169,热,rè,adjective,hot
+1,170,人,rén,noun,person
+1,171,认识,rènshi,verb,"to know, to recognize"
+1,172,日,rì,classifier、（noun）,measure word for days; (sun)
+1,173,三,sān,number,three
+1,174,商店,shāngdiàn,noun,"store, shop"
+1,175,上,shàng,noun、verb,"up, above; to go up"
+1,176,上班,shàngbān,verb,to go to work
+1,177,上课,shàngkè,verb,to attend class
+1,178,上午,shàngwǔ,noun,morning
+1,179,上学,shàngxué,verb,to go to school
+1,180,少,shǎo,adjective、verb,"few, little; to lack"
+1,181,谁,shéi/shuí,pronoun,who
+1,182,什么,shénme,pronoun,what
+1,183,生病,shēngbìng,verb,to get sick
+1,184,十,shí,number,ten
+1,185,时候,shíhou,noun,"moment, time"
+1,186,时间,shíjiān,noun,time
+1,187,事,shì,noun,"matter, thing"
+1,188,是,shì,verb,to be
+1,189,手机,shǒujī,noun,cell phone
+1,190,书,shū,noun,book
+1,191,书店,shūdiàn,noun,bookstore
+1,192,水,shuǐ,noun,water
+1,193,水果,shuǐguǒ,noun,fruit
+1,194,睡,shuì,verb,to sleep
+1,195,睡觉,shuìjiào,verb,to sleep
+1,196,说,shuō,verb,"to speak, to say"
+1,197,说话,shuōhuà,verb,to talk
+1,198,四,sì,number,four
+1,199,岁,suì,classifier,measure word for age
+1,200,他,tā,pronoun,"he, him"
+1,201,它,tā,pronoun,it
+1,202,她,tā,pronoun,she
+1,203,他们,tāmen,pronoun,they
+1,204,它们,tāmen,pronoun,they
+1,205,她们,tāmen,pronoun,they
+1,206,太,tài,adverb,"too, extremely"
+1,207,天,tiān,noun、classifier,day; measure word for days
+1,208,天气,tiānqì,noun,weather
+1,209,听,tīng,verb,to listen
+1,210,听见,tīngjiàn,verb,to hear
+1,211,同学,tóngxué,noun,classmate
+1,212,外,wài,noun,"outside, exterior"
+1,213,外边,wàibian,noun,outside
+1,214,玩,wán,verb,to play
+1,215,晚,wǎn,adjective,late
+1,216,晚饭,wǎnfàn,noun,dinner
+1,217,晚上,wǎnshang,noun,evening
+1,218,喂,wèi,interjection,hello used when answering the phone)
+1,219,问,wèn,verb,to ask
+1,220,问题,wèntí,noun,question
+1,221,我,wǒ,pronoun,I
+1,222,我们,wǒmen,pronoun,we
+1,223,五,wǔ,number,five
+1,224,午饭,wǔfàn,noun,lunch
+1,225,喜欢,xǐhuan,verb,to like
+1,226,下,xià,noun、verb、classifier,"down, below; to go down; measure word for times"
+1,227,下雨,xià yǔ,,to rain
+1,228,下班,xiàbān,verb,to get off work
+1,229,下课,xiàkè,verb,to finish class
+1,230,下午,xiàwǔ,noun,afternoon
+1,231,先生,xiānsheng,noun,"Mr., husband"
+1,232,现在,xiànzài,noun,now
+1,233,想,xiǎng,verb,to think; to want
+1,234,小,xiǎo,adjective、prefix,small; prefix indicating small size or endearment
+1,235,小朋友,xiǎopéngyǒu,noun,"little friend, child"
+1,236,小时,xiǎoshí,noun,hour
+1,237,小学,xiǎoxué,noun,primary school
+1,238,小学生,xiǎoxuéshēng,noun,primary school student
+1,239,些,xiē,classifier,measure word for an indefinite amount
+1,240,写,xiě,verb,to write
+1,241,谢谢,xièxie,verb,to thank
+1,242,新,xīn,adjective,new
+1,243,星期,xīngqī,noun,week
+1,244,星期日,xīngqīrì,noun,Sunday
+1,245,星期天,xīngqītiān,noun,Sunday
+1,246,休息,xiūxi,verb,to rest
+1,247,学,xué,verb,"to learn, to study"
+1,248,学生,xuéshēng,noun,student
+1,249,学习,xuéxí,verb,to study
+1,250,学校,xuéxiào,noun,school
+1,251,雪,xuě,noun,snow
+1,252,要,yào,verb,"to want, to need"
+1,253,也,yě,adverb,"also, too"
+1,254,一,yī,number,one
+1,255,衣服,yīfu,noun,clothes
+1,256,医生,yīshēng,noun,doctor
+1,257,医院,yīyuàn,noun,hospital
+1,258,一半,yíbàn,number,half
+1,259,一下,yíxià,numberclassifier、（adverb）,"once, a little; (in a short while)"
+1,260,椅子,yǐzi,noun,chair
+1,261,一点儿,yìdiǎnr,number-classifier,"a little, a bit"
+1,262,一些,yìxiē,number-classifier,"some, a few"
+1,263,有,yǒu,verb,"to have, to exist"
+1,264,有的,yǒude,pronoun,some of them
+1,265,有点儿,yǒudiǎnr,adverb,"a little, slightly"
+1,266,有些,yǒuxiē,pronoun、（adverb）,"some, some of; (somewhat, rather)"
+1,267,雨,yǔ,noun,rain
+1,268,元,yuán,classifier,yuan
+1,269,月,yuè,noun,month; moon
+1,270,再,zài,adverb,"again, then"
+1,271,在,zài,verb、preposition、adverb,to be at; at; in the middle of
+1,272,再见,zàijiàn,verb,goodbye
+1,273,早,zǎo,adjective,early
+1,274,早饭,zǎofàn,noun,breakfast
+1,275,早上,zǎoshang,noun,morning
+1,276,怎么,zěnme,pronoun,how
+1,277,怎么样,zěnmeyàng,pronoun,"how about, what do you think"
+1,278,找,zhǎo,verb,to look for
+1,279,这,zhè,pronoun,this
+1,280,这边,zhèbiān,pronoun,here
+1,281,这个,zhège,pronoun,this one
+1,282,这里,zhèlǐ,pronoun,here
+1,283,这儿,zhèr,pronoun,here
+1,284,这些,zhèxiē,pronoun,these
+1,285,真,zhēn,adverb、（adjective）,really; (true)
+1,286,正在,zhèngzài,adverb,in the process of
+1,287,只,zhī,classifier,"measure word for animals, one of a pair"
+1,288,知道,zhīdào,verb,to know
+1,289,中国,Zhōngguó,noun,China
+1,290,中文,Zhōngwén,noun,Chinese language
+1,291,中午,zhōngwǔ,noun,noon
+1,292,中学,zhōngxué,noun,middle school
+1,293,中学生,zhōngxuéshēng,noun,middle school student
+1,294,住,zhù,verb,"to live, to reside"
+1,295,桌子,zhuōzi,noun,"table, desk"
+1,296,字,zì,noun,"character, script"
+1,297,昨天,zuótiān,noun,yesterday
+1,298,坐,zuò,verb,to sit
+1,299,做,zuò,verb,"to do, to make"
+1,300,做饭,zuò fàn,verb,to cook

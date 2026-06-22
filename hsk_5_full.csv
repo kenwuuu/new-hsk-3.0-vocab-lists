@@ -1,0 +1,1594 @@
+hsk_level,number,word,pinyin,pos,translation
+5,1,哎,āi,interjection,"hey, oh"
+5,2,哎呀,āiyā,interjection,"oh my, ah"
+5,3,唉,ài,interjection,"alas, oh"
+5,4,爱护,àihù,verb,"to cherish, to take good care of"
+5,5,安,ān,adjective、verb,"peaceful, calm; to pacify, to comfort"
+5,6,安全带,ānquándài,noun,seatbelt
+5,7,安慰,ānwèi,verb、adjective,"to comfort, to console; comforting"
+5,8,安装,ānzhuāng,verb,"to install, to set up"
+5,9,暗,àn,adjective,dark
+5,10,熬夜,áoyè,verb,to stay up late
+5,11,把握,bǎwò,verb、noun,"to grasp, to hold; certainty"
+5,12,白,bái,adjective、adverb,"white; in vain, for nothing"
+5,13,半夜,bànyè,number-classifier、noun,midnight; the middle of the night
+5,14,傍晚,bàngwǎn,noun,"evening, dusk"
+5,15,包裹,bāoguǒ,verb、noun,"to wrap; parcel, package"
+5,16,包含,bāohán,verb,to contain
+5,17,包括,bāokuò,verb,to include
+5,18,包装,bāozhuāng,verb、noun,"to pack, to package; packaging"
+5,19,薄,báo,adjective,thin
+5,20,宝,bǎo,noun,"treasure, precious"
+5,21,保,bǎo,verb、noun,"to protect, to safeguard; guardian"
+5,22,保安,bǎo’ān,verb、noun,to ensure safety; security guard
+5,23,宝贝,bǎobèi,noun,"treasure, baby"
+5,24,保持,bǎochí,verb,"to keep, to maintain"
+5,25,保存,bǎocún,verb,"to preserve, to save"
+5,26,宝贵,bǎoguì,adjective,"precious, valuable"
+5,27,保留,bǎoliú,verb,"to retain, to keep"
+5,28,保险,bǎoxiǎn,noun、adjective,"insurance; safe, secure"
+5,29,保质期,bǎozhìqī,noun,"shelf life, expiration date"
+5,30,报到,bàodào,verb,"to report for duty, to check in"
+5,31,报道,bàodào,verb、noun,to report news; news report
+5,32,报告,bàogào,verb、noun,to report; report
+5,33,报警,bàojǐng,verb,to report to the police
+5,34,暴雨,bàoyǔ,noun,"torrential rain, rainstorm"
+5,35,抱怨,bàoyuàn,verb,to complain
+5,36,背,bèi,noun、verb、adjective,"back, the back of the body; to carry on the back, to bear, to recite from memory; out-of-the-way, remote"
+5,37,背后,bèihòu,noun,"behind, at the back"
+5,38,背景,bèijǐng,noun,background
+5,39,被子,bèizi,noun,"blanket, quilt"
+5,40,本,běn,adverb、pronoun,"originally; this, current"
+5,41,本地,běndì,noun,local area
+5,42,本领,běnlǐng,noun,"skill, ability"
+5,43,本人,běnrén,pronoun,"oneself, I"
+5,44,本质,běnzhì,noun,"essence, nature"
+5,45,彼此,bǐcǐ,pronoun,"each other, one another"
+5,46,比分,bǐfēn,noun,score
+5,47,比例,bǐlì,noun,"proportion, ratio"
+5,48,比喻,bǐyù,verb、noun,"to compare to; metaphor, analogy"
+5,49,必,bì,adverb,"certainly, necessarily"
+5,50,毕竟,bìjìng,adverb,"after all, after all"
+5,51,避免,bìmiǎn,verb,to avoid
+5,52,闭幕式,bìmùshì,noun,closing ceremony
+5,53,必然,bìrán,adjective、noun,inevitable; inevitability
+5,54,必需,bìxū,verb,"must have, essential"
+5,55,必要,bìyào,adjective,necessary
+5,56,便,biàn,adverb,"then, in that case"
+5,57,变动,biàndòng,verb,"to change, to fluctuate"
+5,58,便利,biànlì,adjective、verb,convenient; to facilitate
+5,59,便利店,biànlìdiàn,noun,convenience store
+5,60,标题,biāotí,noun,"title, heading"
+5,61,标志,biāozhì,noun、verb,"symbol, sign; to mark"
+5,62,表达,biǎodá,verb,to express
+5,63,表面,biǎomiàn,noun,surface
+5,64,表明,biǎomíng,verb,"to show, to indicate"
+5,65,表情,biǎoqíng,noun,expression
+5,66,别,bié,verb,"to leave, to part ways"
+5,67,饼,bǐng,noun,"cake, biscuit"
+5,68,病房,bìngfáng,noun,"sickroom, ward"
+5,69,病情,bìngqíng,noun,illness condition
+5,70,拨打,bōdǎ,verb,to dial
+5,71,玻璃,bōli,noun,glass
+5,72,博物馆,bówùguǎn,noun,museum
+5,73,不利,búlì,adjective,unfavorable
+5,74,不幸,búxìng,adjective、noun,"unfortunate, unlucky; misfortune"
+5,75,不要紧,búyàojǐn,adjective,"not serious, not matter"
+5,76,补充,bǔchōng,verb,"to supplement, to replenish"
+5,77,不得了,bùdéliǎo,adjective,"terrible, serious"
+5,78,不符,bùfú,verb,not in accordance with
+5,79,不良,bùliáng,adjective,"bad, harmful"
+5,80,不然,bùrán,conjunction、（adjective）,otherwise; (or else)
+5,81,步行,bùxíng,verb,to walk
+5,82,不足,bùzú,verb、noun,"to be insufficient, to lack; insufficiency, shortage"
+5,83,才,cái,noun,"talent, ability"
+5,84,裁判,cáipàn,verb、noun,"to judge; referee, judge"
+5,85,采访,cǎifǎng,verb,to interview
+5,86,采取,cǎiqǔ,verb,"to adopt, to use"
+5,87,彩色,cǎisè,noun,color
+5,88,采用,cǎiyòng,verb,"to adopt, to use"
+5,89,参考,cānkǎo,verb,"to consult, to refer to"
+5,90,餐饮,cānyǐn,noun,catering
+5,91,参与,cānyù,verb,to participate
+5,92,藏,cáng,verb,to hide
+5,93,操作,cāozuò,verb,to operate
+5,94,册,cè,,measure word for books
+5,95,测,cè,verb,to measure
+5,96,测试,cèshì,verb,to test
+5,97,曾,céng,adverb,"once, ever"
+5,98,曾经,céngjīng,adverb,"once, ever"
+5,99,插,chā,verb,to insert
+5,100,差别,chābié,noun,difference
+5,101,差距,chājù,noun,"gap, disparity"
+5,102,叉子,chāzi,noun,fork
+5,103,拆,chāi,verb,"to tear down, to dismantle"
+5,104,产,chǎn,verb,to produce
+5,105,产量,chǎnliàng,noun,"output, production"
+5,106,产品,chǎnpǐn,noun,product
+5,107,产业,chǎnyè,noun,industry
+5,108,长处,chángchù,noun,"strength, strong point"
+5,109,长度,chángdù,noun,length
+5,110,长久,chángjiǔ,adjective,long-lasting
+5,111,长期,chángqī,noun、adjective,long-term; long period
+5,112,常识,chángshí,noun,common knowledge
+5,113,尝试,chángshì,verb,"to attempt, to try"
+5,114,长途,chángtú,adjective,long-distance
+5,115,长远,chángyuǎn,adjective,"long-term, far-reaching"
+5,116,场所,chǎngsuǒ,noun,"place, venue"
+5,117,超,chāo,verb,"to exceed, to surpass"
+5,118,超出,chāochū,verb,"to exceed, to go beyond"
+5,119,超级,chāojí,adjective,"super, ultra"
+5,120,超速,chāosù,verb,"to speed, to exceed the speed limit"
+5,121,朝,cháo,verb、preposition,to face; towards
+5,122,吵,chǎo,adjective、verb,noisy; to quarrel
+5,123,炒,chǎo,verb,to stir-fry
+5,124,车祸,chēhuò,noun,car accident
+5,125,车库,chēkù,noun,garage
+5,126,车辆,chēliàng,noun,vehicle
+5,127,车厢,chēxiāng,noun,"carriage, compartment"
+5,128,车主,chēzhǔ,noun,vehicle owner
+5,129,彻底,chèdǐ,adjective,"thorough, complete"
+5,130,沉,chén,verb、adjective,"to sink; deep, heavy"
+5,131,沉默,chénmò,verb,to keep silent
+5,132,称1,chēng,verb,"to call, to address"
+5,133,称2,chēng,verb,to weigh
+5,134,称为,chēngwéi,verb,"to be called, to be known as"
+5,135,称赞,chēngzàn,verb,"to praise, to commend"
+5,136,成本,chéngběn,noun,cost
+5,137,承担,chéngdān,verb,"to bear, to undertake"
+5,138,程度,chéngdù,noun,"degree, level"
+5,139,成分,chéngfèn,noun,"ingredient, component"
+5,140,成果,chéngguǒ,noun,"achievement, result"
+5,141,成就,chéngjiù,noun、verb,"accomplishment, achievement; to achieve"
+5,142,成立,chénglì,verb,"to establish, to set up"
+5,143,成年,chéngnián,verb,to become an adult
+5,144,城区,chéngqū,noun,urban area
+5,145,成人,chéngrén,verb、noun,to become an adult; adult
+5,146,承认,chéngrèn,verb,"to admit, to acknowledge"
+5,147,承受,chéngshòu,verb,"to bear, to endure"
+5,148,成熟,chéngshú,verb、adjective,to mature; mature
+5,149,乘务员,chéngwùyuán,noun,"attendant, crew member"
+5,150,程序,chéngxù,noun,"procedure, program"
+5,151,成员,chéngyuán,noun,member
+5,152,成长,chéngzhǎng,verb,to grow up
+5,153,橙子,chéngzi,noun,orange
+5,154,池,chí,noun,"pool, pond"
+5,155,持续,chíxù,verb,"to continue, to last"
+5,156,尺子,chǐzi,noun,ruler
+5,157,翅膀,chìbǎng,noun,wing
+5,158,冲,chōng,verb,"to rush, to rinse, to pour"
+5,159,充电,chōngdiàn,verb,to charge
+5,160,充分,chōngfèn,adjective,"sufficient, ample"
+5,161,充满,chōngmǎn,verb,"to fill, to be full of"
+5,162,充值,chōngzhí,verb,"to recharge, to top up"
+5,163,充足,chōngzú,adjective,"sufficient, adequate"
+5,164,重复,chóngfù,verb,to repeat
+5,165,虫子,chóngzi,noun,"insect, bug"
+5,166,宠物,chǒngwù,noun,pet
+5,167,抽,chōu,verb,"to take out, to pull out, to smoke"
+5,168,丑,chǒu,adjective,ugly
+5,169,臭,chòu,adjective,"smelly, stinky"
+5,170,初,chū,noun、adverb、prefix,"beginning, early; for the first time; prefix for early times"
+5,171,出版,chūbǎn,verb,to publish
+5,172,初级,chūjí,adjective,"elementary, primary"
+5,173,初期,chūqī,noun,early period
+5,174,出色,chūsè,adjective,"outstanding, excellent"
+5,175,出售,chūshòu,verb,to sell
+5,176,出席,chūxí,verb,to attend
+5,177,出自,chūzì,verb,to come from
+5,178,除夕,chúxī,noun,Chinese New Year’s Eve
+5,179,处,chǔ,verb,"to handle, to manage"
+5,180,处理,chǔlǐ,verb,"to handle, to deal with"
+5,181,处于,chǔyú,verb,"to be in, to be located at"
+5,182,处,chù,noun,"place, location"
+5,183,传,chuán,verb,"to pass, to spread"
+5,184,传播,chuánbō,verb,"to spread, to propagate"
+5,185,传递,chuándì,verb,"to pass on, to transmit"
+5,186,传说,chuánshuō,verb、noun,"it is said; legend, tradition"
+5,187,传统,chuántǒng,noun、adjective,tradition; traditional
+5,188,窗台,chuāngtái,noun,windowsill
+5,189,床单,chuángdān,noun,bedsheet
+5,190,创新,chuàngxīn,verb、noun,to innovate; innovation
+5,191,创业,chuàngyè,verb,to start a business
+5,192,创造,chuàngzào,verb,to create
+5,193,创作,chuàngzuò,verb、noun,to create; creation
+5,194,词汇,cíhuì,noun,vocabulary
+5,195,辞职,cízhí,verb,to resign from a job
+5,196,此后,cǐhòu,noun,after this
+5,197,此前,cǐqián,noun,before this
+5,198,此时,cǐshí,noun,at this moment
+5,199,刺激,cìjī,verb、noun,to stimulate; stimulus
+5,200,从不,cóng bù,,never
+5,201,从而,cóng’ér,conjunction,"thus, thereby"
+5,202,从前,cóngqián,noun,"formerly, before"
+5,203,从事,cóngshì,verb,"to engage in, to pursue"
+5,204,促进,cùjìn,verb,"to promote, to advance"
+5,205,促使,cùshǐ,verb,"to urge, to prompt"
+5,206,促销,cùxiāo,verb,to promote (sales)
+5,207,催,cuī,verb,"to urge, to hurry"
+5,208,存放,cúnfàng,verb,"to deposit, to store"
+5,209,存款,cúnkuǎn,verb、noun,to deposit money; deposit
+5,210,存在,cúnzài,verb,to exist
+5,211,措施,cuòshī,noun,"measure, step"
+5,212,达成,dáchéng,verb,"to reach, to accomplish"
+5,213,打扮,dǎban,verb,"to dress up, to disguise"
+5,214,打包,dǎbāo,verb,"to pack, to take out"
+5,215,打断,dǎduàn,verb,to interrupt
+5,216,打破,dǎpò,verb,to break
+5,217,打听,dǎting,verb,to ask about
+5,218,大胆,dàdǎn,adjective,"bold, daring"
+5,219,大多,dàduō,adverb,mostly
+5,220,大会,dàhuì,noun,"general meeting, conference"
+5,221,大力,dàlì,noun、adverb,"great strength; vigorously, with great effort"
+5,222,大妈,dàmā,noun,"aunt, middle-aged woman"
+5,223,大米,dàmǐ,noun,rice
+5,224,大脑,dànǎo,noun,brain
+5,225,大批,dàpī,adjective,large batch
+5,226,大厦,dàshà,noun,"mansion, building"
+5,227,大事,dàshì,noun,important matter
+5,228,大象,dàxiàng,noun,elephant
+5,229,大型,dàxíng,adjective,large-scale
+5,230,大爷,dàye,noun,"uncle, elderly man"
+5,231,大于,dàyú,verb,to be greater than
+5,232,大众,dàzhòng,noun,"the masses, public"
+5,233,代,dài,verb、noun,to represent; generation
+5,234,代表,dàibiǎo,noun、verb,representative; to represent
+5,235,带动,dàidòng,verb,"to drive, to bring about"
+5,236,代替,dàitì,verb,to replace
+5,237,待遇,dàiyù,noun,"treatment, salary"
+5,238,单,dān,adjective、adverb、noun、,"single; alone; bill, list; measure word"
+5,239,单独,dāndú,adverb,"alone, separately"
+5,240,担任,dānrèn,verb,to hold the position of
+5,241,单一,dānyī,adjective,"single, singular"
+5,242,单元,dānyuán,noun,unit
+5,243,胆小,dǎnxiǎo,adjective,"timid, cowardly"
+5,244,淡,dàn,adjective,"light, weak, bland"
+5,245,当地,dāngdì,noun,local area
+5,246,当年,dāngnián,noun,"that year, those days"
+5,247,当前,dāngqián,verb、noun,"to face; current, present"
+5,248,当中,dāngzhōng,noun,"among, in the middle"
+5,249,挡,dǎng,verb,to block
+5,250,当,dàng,verb,"to treat as, to regard as; to serve as"
+5,251,当成,dàngchéng,verb,"to treat as, to regard as"
+5,252,当作,dàngzuò,verb,"to treat as, to regard as, to consider as"
+5,253,倒,dǎo,verb,"to fall, to collapse"
+5,254,导演,dǎoyǎn,verb、noun,director; to direct
+5,255,导致,dǎozhì,verb,"to cause, to lead to; director"
+5,256,到达,dàodá,verb,to arrive
+5,257,道理,dàolǐ,noun,"reason, principle"
+5,258,到期,dàoqī,verb,to expire
+5,259,登,dēng,verb,"to ascend, to board, to register"
+5,260,灯光,dēngguāng,noun,light
+5,261,登记,dēngjì,verb,"to register, to record"
+5,262,登录,dēnglù,verb,to log in
+5,263,等待,děngdài,verb,to wait
+5,264,等候,děnghòu,verb,to wait
+5,265,等于,děngyú,verb,to be equal to
+5,266,低头,dītóu,verb,to lower one’s head
+5,267,的确,díquè,adverb,"indeed, certainly"
+5,268,敌人,dírén,noun,enemy
+5,269,递,dì,verb,"to pass, to hand over"
+5,270,地理,dìlǐ,noun,geography
+5,271,地面,dìmiàn,noun,"ground, floor"
+5,272,地区,dìqū,noun,"region, area"
+5,273,地位,dìwèi,noun,"status, position"
+5,274,地下,dìxià,noun、adjective,"underground, basement; underground"
+5,275,地震,dìzhèn,verb,to have an earthquake
+5,276,点心,diǎnxin,noun,"snack, dessert"
+5,277,点赞,diǎnzàn,verb,"to like, to give a thumbs-up"
+5,278,电池,diànchí,noun,battery
+5,279,电动,diàndòng,adjective,"electric, electrically powered"
+5,280,电器,diànqì,noun,electrical appliance
+5,281,电商,diànshāng,noun,e-commerce
+5,282,电视台,diànshìtái,noun,television station
+5,283,电子版,diànzǐbǎn,noun,electronic version
+5,284,调,diào,verb,"to transfer, to move; tone"
+5,285,调研,diàoyán,verb,"to investigate, to conduct research"
+5,286,定期,dìngqī,verb、adjective,to fix regularly; regular
+5,287,丢失,diūshī,verb,"to lose, to be missing"
+5,288,冻,dòng,verb,to freeze
+5,289,洞,dòng,noun,"hole, cave"
+5,290,动画,dònghuà,noun,"animation, cartoon"
+5,291,动人,dòngrén,adjective,"moving, touching"
+5,292,动手,dòngshǒu,verb,"to start work, to take action"
+5,293,豆腐,dòufu,noun,tofu
+5,294,豆浆,dòujiāng,noun,soy milk
+5,295,独立,dúlì,verb、adjective,to be independent; independent
+5,296,独特,dútè,adjective,"unique, distinctive"
+5,297,读音,dúyīn,noun,pronunciation
+5,298,独自,dúzì,adverb,"alone, by oneself"
+5,299,堵,dǔ,verb、adjective、,"to block, to clog; blocked; measure word for walls"
+5,300,度,dù,、noun、verb、suffix,measure word for occurrences; degree; to measure; suffix for degree
+5,301,短处,duǎnchù,noun,"shortcoming, weakness"
+5,302,短期,duǎnqī,noun、adjective,short term; short-term
+5,303,断,duàn,verb,"to break, to cut off"
+5,304,堆,duī,verb、noun、,to pile up; pile; measure word for piles
+5,305,对比,duìbǐ,verb、noun,"to compare; comparison, contrast"
+5,306,对待,duìdài,verb,"to treat, to handle"
+5,307,对手,duìshǒu,noun,"opponent, adversary"
+5,308,队伍,duìwu,noun,"team, ranks"
+5,309,对象,duìxiàng,noun,"object, partner, boyfriend/girlfriend"
+5,310,吨,dūn,,ton
+5,311,朵,duǒ,,"measure word for flowers, clouds"
+5,312,躲,duǒ,verb,"to hide, to avoid"
+5,313,儿女,érnǚ,noun,"children, sons and daughters"
+5,314,二手,èrshǒu,adjective,second-hand
+5,315,二维码,èrwéimǎ,noun,QR code
+5,316,发表,fābiǎo,verb,"to publish, to issue"
+5,317,发布,fābù,verb,"to release, to announce"
+5,318,发达,fādá,adjective、verb,to develop; developed
+5,319,发挥,fāhuī,verb,"to bring into play, to give full play to"
+5,320,发明,fāmíng,verb、noun,to invent; invention
+5,321,发起,fāqǐ,verb,"to initiate, to launch"
+5,322,发言,fāyán,verb、noun,to speak; speech
+5,323,发音,fāyīn,verb、noun,to pronounce; pronunciation
+5,324,罚,fá,verb,"to punish, to fine"
+5,325,罚款,fákuǎn,verb、noun,to fine; fine
+5,326,法院,fǎyuàn,noun,"court, law court"
+5,327,翻,fān,verb,"to turn over, to flip"
+5,328,番茄,fānqié,noun,tomato
+5,329,繁荣,fánróng,adjective、verb,prosperous; to prosper
+5,330,反,fǎn,adjective、verb、adverb,opposite; to oppose; on the contrary
+5,331,反而,fǎn’ér,adverb,"on the contrary, instead"
+5,332,反复,fǎnfù,adverb、verb、noun,repeatedly; to repeat; repetition
+5,333,返回,fǎnhuí,verb,"to return, to turn back"
+5,334,反应,fǎnyìng,verb、noun,"to react; reaction, response"
+5,335,反映,fǎnyìng,verb,"to reflect, to report"
+5,336,反正,fǎnzhèng,adverb,"anyway, in any case"
+5,337,范围,fànwéi,noun,"scope, range"
+5,338,方,fāng,adjective、noun,"square; direction, side"
+5,339,方案,fāng’àn,noun,"plan, scheme"
+5,340,防,fáng,verb,to prevent
+5,341,房屋,fángwū,noun,"house, building"
+5,342,防止,fángzhǐ,verb,to prevent
+5,343,仿佛,fǎngfú,adverb,"as if, seem"
+5,344,访问,fǎngwèn,verb,to visit
+5,345,飞行,fēixíng,verb,to fly
+5,346,飞行员,fēixíngyuán,noun,pilot
+5,347,非洲,Fēizhōu,noun,Africa
+5,348,分别,fēnbié,verb、adverb、noun,to part; respectively; difference
+5,349,分布,fēnbù,verb,"to distribute, to spread"
+5,350,纷纷,fēnfēn,adjective、adverb,numerous and confused; one after another
+5,351,分类,fēnlèi,verb,to classify
+5,352,分离,fēnlí,verb,to separate
+5,353,分配,fēnpèi,verb,"to allocate, to distribute"
+5,354,分手,fēnshǒu,verb,"to break up, to part ways"
+5,355,分析,fēnxī,verb,to analyze
+5,356,分享,fēnxiǎng,verb,to share
+5,357,奋斗,fèndòu,verb,"to strive, to struggle"
+5,359,风格,fēnggé,noun,style
+5,360,疯狂,fēngkuáng,adjective,"crazy, insane"
+5,361,风俗,fēngsú,noun,"custom, tradition"
+5,362,风险,fēngxiǎn,noun,risk
+5,363,否定,fǒudìng,verb、adjective,to negate; negative
+5,364,否认,fǒurèn,verb,to deny
+5,365,夫妇,fūfù,noun,husband and wife
+5,366,扶,fú,verb,to support with hand
+5,367,福,fú,noun,"blessing, good fortune"
+5,368,服装,fúzhuāng,noun,"clothing, apparel"
+5,369,副,fù,,"measure word for pairs, sets"
+5,370,富,fù,adjective,"rich, wealthy"
+5,371,付出,fùchū,verb,"to pay, to give"
+5,372,负担,fùdān,verb、noun,to bear; burden
+5,373,妇女,fùnǚ,noun,woman
+5,374,富有,fùyǒu,adjective、verb,"to possess; rich, wealthy"
+5,375,复制,fùzhì,verb,"to duplicate, to copy"
+5,376,改革,gǎigé,verb,"to reform, to change"
+5,377,改进,gǎijìn,verb,to improve
+5,378,改善,gǎishàn,verb,to improve
+5,379,改天,gǎitiān,adverb,some other day
+5,380,改正,gǎizhèng,verb,to correct
+5,381,盖,gài,noun、verb,"lid, cover; to cover"
+5,382,概括,gàikuò,verb、adjective,to summarize; general
+5,383,概念,gàiniàn,noun,"concept, idea"
+5,384,敢于,gǎnyú,verb,to dare to
+5,385,刚好,gānghǎo,adjective、adverb,"just right, exactly; coincidentally"
+5,386,高大,gāodà,adjective,"tall, lofty"
+5,387,高档,gāodàng,adjective,"high-end, upscale"
+5,388,高度,gāodù,noun、adjective,height; high
+5,389,高级,gāojí,adjective,"advanced, high-level"
+5,390,高科技,gāokējì,noun,"high technology, high-tech"
+5,391,高效,gāoxiào,adjective,"efficient, high-efficiency"
+5,392,搞,gǎo,verb,"to do, to make"
+5,393,告别,gàobié,verb,"to bid farewell, to say goodbye"
+5,394,歌词,gēcí,noun,lyrics
+5,395,歌曲,gēqǔ,noun,song
+5,396,隔,gé,verb,"to separate, to partition"
+5,397,格外,géwài,adverb,"especially, particularly"
+5,398,个别,gèbié,adverb、adjective,"individual, a few; special, exceptional"
+5,400,个人,gèrén,noun,"individual, personal"
+5,401,个性,gèxìng,noun,"personality, individuality"
+5,402,各自,gèzì,pronoun,"each, respective"
+5,403,根,gēn,noun、,"root; measure word for long, thin objects"
+5,404,根本,gēnběn,noun、adjective、adverb,"foundation, root; fundamental; simply"
+5,405,更换,gēnghuàn,verb,"to replace, to change"
+5,406,更新,gēngxīn,verb,to update
+5,407,公布,gōngbù,verb,"to announce, to make public"
+5,408,工程,gōngchéng,noun,"project, engineering"
+5,409,工程师,gōngchéngshī,noun,engineer
+5,410,工具,gōngjù,noun,"tool, instrument"
+5,411,功能,gōngnéng,noun,function
+5,412,公平,gōngpíng,adjective,"fair, just"
+5,413,公务员,gōngwùyuán,noun,civil servant
+5,414,恭喜,gōngxǐ,verb,to congratulate
+5,415,工业,gōngyè,noun,industry
+5,416,工艺,gōngyì,noun,"craft, technology"
+5,417,公寓,gōngyù,noun,apartment
+5,418,贡献,gòngxiàn,verb、noun,to contribute; contribution
+5,419,共享,gòngxiǎng,verb,to share
+5,420,沟通,gōutōng,verb,to communicate
+5,421,构成,gòuchéng,verb、noun,to constitute; composition
+5,422,古,gǔ,adjective,ancient
+5,423,鼓,gǔ,noun、verb、adjective,"drum; to bulge, to swell, to encourage, to urge; bulging, plump"
+5,424,古代,gǔdài,noun,ancient times
+5,425,古老,gǔlǎo,adjective,ancient
+5,426,鼓掌,gǔzhǎng,verb,to applaud
+5,427,固定,gùdìng,verb,"to fix, to fasten"
+5,428,故乡,gùxiāng,noun,hometown
+5,429,挂号,guàhào,verb,to register for medical appointment
+5,430,怪,guài,adjective、verb、adverb,strange; to blame; quite
+5,431,关闭,guānbì,verb,to close
+5,432,观察,guānchá,verb,to observe
+5,433,观点,guāndiǎn,noun,"viewpoint, opinion"
+5,434,观念,guānniàn,noun,"concept, idea"
+5,435,冠军,guànjūn,noun,champion
+5,436,光临,guānglín,verb,to honor with one’s presence
+5,437,光明,guāngmíng,noun、adjective,"brightness; bright, light"
+5,438,光线,guāngxiàn,noun,"light, ray"
+5,439,广,guǎng,adjective,"wide, broad"
+5,440,广场,guǎngchǎng,noun,"square, plaza"
+5,441,广大,guǎngdà,adjective,"vast, extensive"
+5,442,广泛,guǎngfàn,adjective,"extensive, widespread"
+5,443,规律,guīlǜ,noun、adjective,"law, regular pattern; regular"
+5,444,规模,guīmó,noun,"scale, size"
+5,445,规则,guīzé,noun、adjective,"rule, regulation; regular"
+5,446,贵姓,guìxìng,noun,your honor surname
+5,447,柜子,guìzi,noun,"cupboard, cabinet"
+5,448,滚,gǔn,verb,to roll
+5,449,锅,guō,noun,pot
+5,450,国画,guóhuà,noun,traditional Chinese painting
+5,451,国庆,guóqìng,noun,National Day
+5,452,果然,guǒrán,adverb,"indeed, as expected"
+5,453,果实,guǒshí,noun,fruit
+5,454,过度,guòdù,adjective,excessive
+5,455,过分,guòfèn,adjective,"excessive, over the top"
+5,456,过敏,guòmǐn,verb,to be allergic
+5,457,过期,guòqī,verb,to expire
+5,458,过于,guòyú,adverb,"too, excessively"
+5,459,哈,hā,拟声、interjection,"ha, onomatopoeia for laughter"
+5,460,海关,hǎiguān,noun,customs
+5,461,海外,hǎiwài,noun,"overseas, abroad"
+5,462,海鲜,hǎixiān,noun,seafood
+5,463,含,hán,verb,to contain
+5,464,含量,hánliàng,noun,content
+5,465,含有,hányǒu,verb,to contain
+5,466,汗水,hànshuǐ,noun,sweat
+5,467,行,háng,noun、,"line, row; measure word for lines"
+5,468,行业,hángyè,noun,industry
+5,469,好评,hǎopíng,noun,"positive review, praise"
+5,470,好运,hǎoyùn,noun,good luck
+5,471,好转,hǎozhuǎn,verb,to take a turn for the better
+5,472,好,hào,verb,"to like, to be fond of"
+5,473,好奇,hàoqí,adjective,curious
+5,474,合,hé,verb,"to close, to fit; to join"
+5,475,合法,héfǎ,adjective,"legal, lawful"
+5,476,盒饭,héfàn,noun,boxed meal
+5,477,合理,hélǐ,adjective,"reasonable, rational"
+5,478,河流,héliú,noun,river
+5,479,合同,hétóng,noun,contract
+5,480,合影,héyǐng,verb、noun,to take a group photo; group photo
+5,481,合作,hézuò,verb,to cooperate
+5,482,黑,hēi,adjective,black
+5,483,红,hóng,adjective,red
+5,484,猴子,hóuzi,noun,monkey
+5,485,厚度,hòudù,noun,thickness
+5,486,后果,hòuguǒ,noun,"consequence, aftermath"
+5,487,忽视,hūshì,verb,"to overlook, to ignore"
+5,488,呼吸,hūxī,verb,to breathe
+5,489,湖,hú,noun,lake
+5,490,蝴蝶,húdié,noun,butterfly
+5,491,胡同,hútòng,noun,"hutong, alley"
+5,492,互动,hùdòng,verb,to interact
+5,493,户外,hùwài,noun,"outdoors, outdoor"
+5,494,花费,huāfèi,verb,"to spend, to cost"
+5,495,滑,huá,adjective、verb,slippery; to slide
+5,496,划,huá,verb,"to row, to paddle"
+5,497,化,huà,suffix、（verb）,"suffix indicating change, transformation; (to change)"
+5,498,话费,huàfèi,noun,"telephone bill, call charges"
+5,499,画面,huàmiàn,noun,"scene, picture, screen"
+5,500,话题,huàtí,noun,"topic, subject of discussion"
+5,501,化学,huàxué,noun,chemistry
+5,502,环节,huánjié,noun,"link, segment"
+5,503,缓解,huǎnjiě,verb,"to ease, to alleviate"
+5,504,缓慢,huǎnmàn,adjective,slow
+5,505,黄瓜,huángguā,noun,cucumber
+5,506,黄金,huángjīn,noun,gold
+5,507,灰,huī,noun、adjective,"ash, gray; gray"
+5,508,挥,huī,verb,"to wave, to wield"
+5,509,恢复,huīfù,verb,"to recover, to restore"
+5,510,灰色,huīsè,noun、adjective,"gray color; gray, ashen"
+5,511,回收,huíshōu,verb,to recycle
+5,512,汇率,huìlǜ,noun,exchange rate
+5,513,婚礼,hūnlǐ,noun,wedding ceremony
+5,514,伙,huǒ,,measure word for groups
+5,515,伙伴,huǒbàn,noun,"companion, partner"
+5,516,火锅,huǒguō,noun,hot pot
+5,517,或是,huòshì,adverb、conjunction,or; either… or…
+5,518,货物,huòwù,noun,goods
+5,519,或许,huòxǔ,adverb,"perhaps, maybe"
+5,520,机构,jīgòu,noun,"organization, institution"
+5,521,激烈,jīliè,adjective,"fierce, intense"
+5,522,机器,jīqì,noun,machine
+5,523,机器人,jīqìrén,noun,robot
+5,524,肌肉,jīròu,noun,muscle
+5,525,及,jí,conjunction,"and, as well as"
+5,526,级,jí,noun、,"level, grade; measure word for steps"
+5,527,集,jí,noun、,"collection, volume; measure word for episodes"
+5,528,疾病,jíbìng,noun,disease
+5,529,及格,jígé,verb,to pass an exam
+5,530,集合,jíhé,verb,"to gather, to assemble"
+5,531,即将,jíjiāng,adverb,"soon, about to"
+5,532,急忙,jímáng,adverb,"hurriedly, hastily"
+5,533,极其,jíqí,adverb,extremely
+5,534,集体,jítǐ,noun,"collective, group"
+5,535,急需,jíxū,verb,to urgently need
+5,536,急诊,jízhěn,verb、noun,to do emergency treatment; emergency case
+5,537,集中,jízhōng,verb、adjective,to concentrate; concentrated
+5,538,挤,jǐ,verb、adjective,"to crowd, to squeeze; crowded"
+5,539,系,jì,verb,"to tie, to fasten"
+5,540,季度,jìdù,noun,quarter (of a year)
+5,541,记录,jìlù,verb、noun,to record; record
+5,542,纪录,jìlù,noun,record as in achievement
+5,543,纪录片,jìlùpiàn,noun,documentary
+5,544,技能,jìnéng,noun,skill
+5,545,纪念,jìniàn,verb、noun,"to commemorate; commemoration, souvenir"
+5,546,纪念日,jìniànrì,noun,anniversary
+5,547,计算,jìsuàn,verb,to calculate
+5,548,计算机,jìsuànjī,noun,computer
+5,549,记忆,jìyì,verb、noun,to remember; memory
+5,550,记载,jìzǎi,verb,to record
+5,551,嘉宾,jiābīn,noun,"guest, honored guest"
+5,552,家电,jiādiàn,noun,household appliances
+5,553,加工,jiāgōng,verb,to process
+5,554,加热,jiārè,verb,to heat
+5,555,加深,jiāshēn,verb,to deepen
+5,556,加速,jiāsù,verb,to speed up
+5,557,家务,jiāwù,noun,household chores
+5,558,甲,jiǎ,noun,first; armor
+5,559,假如,jiǎrú,conjunction,if
+5,560,架,jià,noun、verb、,"shelf, frame; to fight; measure word for planes, etc."
+5,561,驾驶,jiàshǐ,verb,to drive
+5,562,驾照,jiàzhào,noun,driver’s license
+5,563,价值,jiàzhí,noun,value
+5,564,艰苦,jiānkǔ,adjective,"arduous, difficult"
+5,565,坚强,jiānqiáng,adjective,"strong, steadfast"
+5,566,捡,jiǎn,verb,to pick up
+5,567,剪,jiǎn,verb,to cut
+5,568,剪刀,jiǎndāo,noun,scissors
+5,569,减肥,jiǎnféi,verb,to lose weight
+5,570,简历,jiǎnlì,noun,"resume, CV"
+5,571,简直,jiǎnzhí,adverb,"simply, absolutely"
+5,572,建,jiàn,verb,to build
+5,573,键,jiàn,noun,"key (on keyboard), button"
+5,574,渐渐,jiànjiàn,adverb,gradually
+5,575,建立,jiànlì,verb,to establish
+5,576,键盘,jiànpán,noun,keyboard
+5,577,建设,jiànshè,verb,"to construct, to build"
+5,578,建造,jiànzào,verb,"to construct, to build"
+5,579,建筑,jiànzhù,verb、noun,"to build; building, architecture"
+5,580,将近,jiāngjìn,adverb,"almost, nearly"
+5,581,讲话,jiǎnghuà,noun,speech
+5,582,讲究,jiǎngjiu,verb、adjective,"to be particular about; exquisite, refined"
+5,583,奖励,jiǎnglì,verb,"to reward, to award"
+5,584,讲述,jiǎngshù,verb,"to narrate, to tell"
+5,585,讲座,jiǎngzuò,noun,"lecture, seminar"
+5,586,降水,jiàngshuǐ,verb,"to have precipitation, to precipitate"
+5,587,浇,jiāo,verb,"to water, to pour"
+5,588,交换,jiāohuàn,verb,to exchange
+5,589,交往,jiāowǎng,verb,"to associate, to interact"
+5,590,交易,jiāoyì,verb、noun,"to trade; transaction, deal"
+5,591,脚步,jiǎobù,noun,"footstep, step"
+5,592,角度,jiǎodù,noun,angle
+5,593,较,jiào,preposition、adverb,"than; relatively, comparatively"
+5,594,教材,jiàocái,noun,teaching materials
+5,595,接触,jiēchù,verb,to contact
+5,596,接待,jiēdài,verb,"to receive (guests), to host"
+5,597,阶段,jiēduàn,noun,"stage, phase"
+5,598,接近,jiējìn,verb,"to approach, to get close to"
+5,599,接收,jiēshōu,verb,to receive
+5,600,结,jié,verb、noun,"to tie, to knot; result"
+5,601,结构,jiégòu,noun,structure
+5,602,结合,jiéhé,verb,"to combine, to unite"
+5,603,结论,jiélùn,noun,conclusion
+5,604,节省,jiéshěng,verb,"to save, to economize"
+5,605,届,jiè,,"measure word for sessions, terms"
+5,606,今日,jīnrì,noun,today
+5,607,紧,jǐn,adjective、verb,tight; to tighten
+5,608,紧急,jǐnjí,adjective,"urgent, critical"
+5,609,尽快,jǐnkuài,adverb,as soon as possible
+5,610,尽量,jǐnliàng,adverb,to the best of one’s ability
+5,611,紧密,jǐnmì,adjective,"close, tight"
+5,612,谨慎,jǐnshèn,adjective,"cautious, prudent"
+5,613,进步,jìnbù,verb、adjective,"to advance, to improve; progress, improvement"
+5,614,近代,jìndài,noun,modern times
+5,615,进口,jìnkǒu,verb,to import
+5,616,尽力,jìnlì,verb,to do one’s best
+5,617,近年来,jìnnián lái,,in recent years
+5,618,近期,jìnqī,noun,recent period
+5,619,近日,jìnrì,noun,"recently, in recent days"
+5,620,进一步,jìnyíbù,adverb,further
+5,621,经典,jīngdiǎn,noun、adjective,classic; classical
+5,622,精力,jīnglì,noun,"energy, vigor"
+5,623,精神,jīngshen,noun、adjective,"spirit, mind; mental, lively"
+5,624,惊喜,jīngxǐ,adjective,"pleasant surprise, delight"
+5,625,经营,jīngyíng,verb,"to manage, to operate"
+5,626,静,jìng,adjective、verb,"quiet, still; to become quiet"
+5,627,酒吧,jiǔbā,noun,bar
+5,628,久远,jiǔyuǎn,adjective,"long, remote, far-reaching"
+5,629,救,jiù,verb,"to save, to rescue"
+5,630,救护车,jiùhùchē,noun,ambulance
+5,631,就业,jiùyè,verb,"to get a job, to be employed"
+5,632,居民,jūmín,noun,resident
+5,633,居然,jūrán,adverb,unexpectedly
+5,634,居住,jūzhù,verb,"to live, to reside"
+5,635,橘子,júzi,noun,orange
+5,636,据,jù,preposition,"according to, based on"
+5,637,距,jù,verb,"to be apart from, to distance"
+5,638,具备,jùbèi,verb,"to possess, to have"
+5,639,剧场,jùchǎng,noun,theater
+5,640,巨大,jùdà,adjective,"huge, enormous"
+5,641,据说,jùshuō,verb,"it is said, reportedly"
+5,642,具体,jùtǐ,adjective、verb,"concrete, specific; to embody"
+5,643,具有,jùyǒu,verb,"to have, to possess"
+5,644,捐,juān,verb,to donate
+5,645,绝对,juéduì,adjective、adverb,absolute; absolutely
+5,646,决赛,juésài,verb、noun,to compete in a final; final match
+5,647,角色,juésè,noun,"role, character"
+5,648,决心,juéxīn,noun、verb,"determination, resolve; to be determined"
+5,649,开发,kāifā,verb,to develop
+5,650,开放,kāifàng,verb、adjective,to open; open
+5,651,开幕,kāimù,verb,to open a ceremony or exhibition
+5,652,开幕式,kāimùshì,noun,opening ceremony
+5,653,开水,kāishuǐ,noun,boiled water
+5,654,开通,kāitōng,verb,to open service or line
+5,655,开业,kāiyè,verb,to open for business
+5,656,开展,kāizhǎn,verb,"to develop, to carry out"
+5,657,看,kān,verb,"to look after, to watch"
+5,658,看望,kànwàng,verb,to visit
+5,659,看作,kànzuò,verb,"to regard as, to consider as"
+5,660,靠,kào,verb,"to lean on, to rely on, to be close to"
+5,661,靠近,kàojìn,verb,"to approach, to get close to"
+5,662,颗,kē,,measure word for small round objects
+5,663,科研,kēyán,verb,scientific research
+5,664,可见,kějiàn,conjunction,"it can be seen that, obviously"
+5,665,可靠,kěkào,adjective,"reliable, dependable"
+5,666,可怕,kěpà,adjective,"terrible, frightening"
+5,667,克服,kèfú,verb,to overcome
+5,668,客服,kèfú,adjective,customer service
+5,669,客观,kèguān,adjective,objective
+5,670,客户,kèhù,noun,"client, customer"
+5,671,空间,kōngjiān,noun,space
+5,672,空中,kōngzhōng,noun、adjective,"in the air, sky; aerial"
+5,673,控制,kòngzhì,verb,to control
+5,674,口袋,kǒudai,noun,pocket
+5,675,口味,kǒuwèi,noun,"taste, flavor"
+5,676,库,kù,noun,warehouse
+5,677,宽,kuān,adjective、noun、（verb）,"wide, broad; width; (to widen)"
+5,678,宽度,kuāndù,noun,width
+5,679,亏,kuī,verb,"to lose, to suffer a loss"
+5,680,昆虫,kūnchóng,noun,insect
+5,681,扩大,kuòdà,verb,to expand
+5,682,来源,láiyuán,noun、verb,"source, origin; to originate from"
+5,683,劳verb,láodòng,noun、verb,"labor, work; to work"
+5,684,老百姓,lǎobǎixìng,noun,"common people, ordinary people"
+5,685,老板,lǎobǎn,noun,boss
+5,686,老公,lǎogōng,noun,husband
+5,687,姥姥,lǎolao,noun,grandmother
+5,688,老婆,lǎopo,noun,wife
+5,689,姥爷,lǎoye,noun,grandfather
+5,690,乐观,lèguān,adjective,optimistic
+5,691,乐趣,lèqù,noun,"fun, delight"
+5,692,泪,lèi,noun,tear
+5,693,类,lèi,noun、,"category, kind; measure word for categories"
+5,694,泪水,lèishuǐ,noun,tears
+5,695,类似,lèisì,verb,"similar, alike"
+5,696,类型,lèixíng,noun,"type, category"
+5,697,梨,lí,noun,pear
+5,698,离婚,líhūn,verb,to divorce
+5,699,厘米,límǐ,,centimeter
+5,700,离职,lízhí,verb,"to resign, to leave a job"
+5,701,理论,lǐlùn,noun、verb,to theorize; theory
+5,702,里头,lǐtou,noun,inside
+5,703,理由,lǐyóu,noun,"reason, justification"
+5,704,力,lì,noun、suffix,"strength, power; suffix indicating force"
+5,705,立即,lìjí,adverb,immediately
+5,706,立刻,lìkè,adverb,immediately
+5,707,力量,lìliàng,noun,"strength, power"
+5,708,利润,lìrùn,noun,profit
+5,709,利益,lìyì,noun,"benefit, interest"
+5,710,利用,lìyòng,verb,"to use, to make use of"
+5,711,联合,liánhé,verb、adjective,"to unite, to combine; united"
+5,712,连接,liánjiē,verb,"to connect, to link"
+5,713,连忙,liánmáng,adverb,"hurriedly, quickly"
+5,714,连续,liánxù,verb,"continuous, successive; to continue"
+5,715,脸色,liǎnsè,noun,"complexion, face color"
+5,716,恋爱,liàn’ài,verb、noun,"to fall in love; love, romance"
+5,717,良好,liánghǎo,adjective,"good, favorable"
+5,718,粮食,liángshi,noun,"grain, food"
+5,719,量,liàng,noun,"quantity, amount"
+5,720,了不起,liǎobuqǐ,adjective,"amazing, extraordinary"
+5,721,列车,lièchē,noun,train
+5,722,临时,línshí,adverb、adjective,temporarily; temporary
+5,723,铃,líng,noun,bell
+5,724,灵活,línghuó,adjective,"flexible, agile"
+5,725,领,lǐng,noun、verb,to lead; collar
+5,726,领带,lǐngdài,noun,neckite
+5,727,领导,lǐngdǎo,verb、noun,to lead; leader
+5,728,领取,lǐngqǔ,verb,"to receive, to collect"
+5,729,领先,lǐngxiān,verb,"to lead, to be in the lead"
+5,730,领域,lǐngyù,noun,"field, domain, realm"
+5,731,令,lìng,verb、noun,"to order, to command; order, command"
+5,732,流传,liúchuán,verb,"to spread, to circulate"
+5,733,流感,liúgǎn,noun,"flu, influenza"
+5,734,浏览,liúlǎn,verb,to browse
+5,735,留言,liúyán,verb、noun,to leave a message; message
+5,736,龙,lóng,noun,dragon
+5,737,漏,lòu,verb,to leak
+5,738,录,lù,verb,to record
+5,739,陆地,lùdì,noun,land
+5,740,录取,lùqǔ,verb,"to enroll, to admit"
+5,741,路人,lùrén,noun,passerby
+5,742,路线,lùxiàn,noun,"route, path"
+5,743,陆续,lùxù,adverb,"one after another, successively"
+5,744,录音,lùyīn,verb、noun,to record; recording
+5,745,旅行社,lǚxíngshè,noun,travel agency
+5,746,论文,lùnwén,noun,"thesis, paper"
+5,747,逻辑,luójí,noun,logic
+5,748,骂,mà,verb,"to scold, to swear"
+5,749,买卖,mǎimai,noun,"business, buying and selling"
+5,750,满足,mǎnzú,verb,to satisfy
+5,751,忙碌,mánglù,adjective,busy
+5,752,毛笔,máobǐ,noun,writing brush
+5,753,毛病,máobìng,noun,"fault, trouble, illness"
+5,754,矛盾,máodùn,noun、verb、adjective,contradiction; to conflict; contradictory
+5,755,没法儿,méifǎr,verb,there is no way
+5,756,玫瑰,méigui,noun,rose
+5,757,媒体,méitǐ,noun,media
+5,758,美术,měishù,noun,"art, fine arts"
+5,759,美味,měiwèi,noun,"delicious food, delicacy"
+5,760,魅力,mèilì,noun,"charm, appeal"
+5,761,门诊,ménzhěn,verb,outpatient clinic
+5,762,迷,mí,verb,"to be fascinated, to be infatuated"
+5,763,迷路,mílù,verb,to lose one’s way
+5,764,秘密,mìmì,adjective、noun,secret; secret
+5,765,密切,mìqiè,adjective、verb,"close, intimate; to become close"
+5,766,秘书,mìshū,noun,secretary
+5,767,面2,miàn,noun,"side, aspect, surface"
+5,768,面积,miànjī,noun,area
+5,769,面临,miànlín,verb,to face
+5,770,面向,miànxiàng,verb,"to face, to be oriented toward"
+5,771,描述,miáoshù,verb,to describe
+5,772,敏感,mǐngǎn,adjective,sensitive
+5,773,名称,míngchēng,noun,"name, designation"
+5,774,名牌,míngpái,noun,famous brand
+5,775,名片,míngpiàn,noun,business card
+5,776,明确,míngquè,adjective、verb,"clear, explicit; to clarify"
+5,777,明显,míngxiǎn,adjective,"obvious, evident"
+5,778,明星,míngxīng,noun,star
+5,779,命,mìng,noun,"life, fate"
+5,780,命运,mìngyùn,noun,"destiny, fate"
+5,781,摸,mō,verb,to touch
+5,782,模糊,móhu,adjective、verb,"vague, blurred; to blur"
+5,783,模式,móshì,noun,"pattern, mode"
+5,784,陌生,mòshēng,adjective,"strange, unfamiliar"
+5,785,某,mǒu,pronoun,"certain, some"
+5,786,目光,mùguāng,noun,"gaze, look"
+5,787,木头,mùtou,noun,wood
+5,788,哪怕,nǎpà,conjunction,"even if, no matter"
+5,789,难得,nándé,adjective,"rare, hard to come by"
+5,790,难度,nándù,noun,degree of difficulty
+5,791,难以,nányǐ,verb,"difficult to, hard to"
+5,792,男子,nánzǐ,noun,"man, male"
+5,793,闹,nào,adjective、verb,"noisy, lively; to make a noise"
+5,794,闹钟,nàozhōng,noun,alarm clock
+5,795,内部,nèibù,noun,"inside, interior"
+5,796,能干,nénggàn,adjective,"capable, competent"
+5,797,年初,niánchū,noun,beginning of the year
+5,798,年代,niándài,noun,"era, decade"
+5,799,年纪,niánjì,noun,age
+5,800,年夜饭,niányèfàn,noun,New Year’s Eve dinner
+5,801,念,niàn,verb,"to read aloud, to miss"
+5,802,牛仔裤,niúzǎikù,noun,jeans
+5,803,浓,nóng,adjective,"dense, thick, strong"
+5,804,农民,nóngmín,noun,farmer
+5,805,农业,nóngyè,noun,agriculture
+5,806,女子,nǚzǐ,noun,"woman, female"
+5,807,哦,ò,interjection,oh (interjection indicating understanding)
+5,808,欧洲,Ōuzhōu,noun,Europe
+5,809,偶然,ǒurán,adjective,"accidental, by chance"
+5,810,拍摄,pāishè,verb,to shoot (photo or film)
+5,811,排列,páiliè,verb,to arrange
+5,812,派,pài,verb、（noun、）,"to send, to dispatch; (faction; measure word for groups)"
+5,813,派出所,pàichūsuǒ,noun,police substation
+5,814,跑道,pǎodào,noun,"runway, track"
+5,815,赔,péi,verb,to compensate
+5,816,陪伴,péibàn,verb,to accompany
+5,817,培训,péixùn,verb,to train
+5,818,培养,péiyǎng,verb,"to cultivate, to foster"
+5,819,配,pèi,verb、adjective,"to match; suitable, well-matched"
+5,820,配合,pèihé,verb,"to coordinate, to cooperate"
+5,821,配送,pèisòng,verb,to deliver
+5,822,盆,pén,noun,basin
+5,823,碰,pèng,verb,"to bump, to touch"
+5,824,碰见,pèngjiàn,verb,"to run into, to meet"
+5,825,批1,pī,,measure word for batches
+5,826,批2,pī,verb,"to criticize, to approve"
+5,827,批准,pīzhǔn,verb,to approve
+5,828,匹,pǐ,,"measure word for horses, cloth"
+5,829,骗,piàn,verb,"to cheat, to deceive"
+5,830,拼,pīn,verb,"to piece together, to work hard"
+5,831,拼音,pīnyīn,verb,"to spell, pinyin"
+5,832,品,pǐn,suffix、（verb）,"suffix indicating character, quality; (product)"
+5,833,品牌,pǐnpái,noun,brand
+5,834,品质,pǐnzhì,noun,quality
+5,835,品种,pǐnzhǒng,noun,"variety, breed"
+5,836,聘请,pìnqǐng,verb,to hire
+5,837,平,píng,adjective、（verb）,"flat, level; (to level)"
+5,838,评,píng,verb,"to judge, to evaluate"
+5,839,凭,píng,verb、preposition,"to rely on, to base on; by means of"
+5,840,平安,píng’ān,adjective,"safe, peaceful"
+5,841,平衡,pínghéng,adjective、verb,"balanced, even; to balance"
+5,842,评价,píngjià,verb、noun,to evaluate; evaluation
+5,843,凭借,píngjiè,verb,"to rely on, to use"
+5,844,平静,píngjìng,adjective,"calm, quiet"
+5,845,平均,píngjūn,verb、adjective,to average; average
+5,846,屏幕,píngmù,noun,screen
+5,847,平台,píngtái,noun,platform
+5,848,破坏,pòhuài,verb,to destroy
+5,849,普及,pǔjí,verb,"to popularize, to spread"
+5,850,期待,qīdài,verb,"to expect, to look forward to"
+5,851,期间,qījiān,noun,"period, during"
+5,852,齐,qí,adjective、（verb、adverb）,"neat, uniform; (together; equally)"
+5,853,其,qí,pronoun,"his, its, that"
+5,854,奇迹,qíjì,noun,miracle
+5,855,其余,qíyú,pronoun,"the rest, the others"
+5,856,企业,qǐyè,noun,enterprise
+5,857,气球,qìqiú,noun,balloon
+5,858,汽油,qìyóu,noun,gasoline
+5,859,签,qiān,verb,to sign
+5,860,签订,qiāndìng,verb,"to sign, to conclude a contract"
+5,861,签名,qiānmíng,verb、noun,to sign one’s name; signature
+5,862,签字,qiānzì,verb、noun,to sign; signature
+5,863,前进,qiánjìn,verb,"to advance, to go forward"
+5,864,前来,qiánlái,verb,"to come, to come forward"
+5,865,前途,qiántú,noun,"future, prospect"
+5,866,前往,qiánwǎng,verb,"to go to, to head for"
+5,867,浅,qiǎn,adjective,shallow
+5,868,欠,qiàn,verb,"to owe, to be short of"
+5,869,墙,qiáng,noun,wall
+5,870,强大,qiángdà,adjective,"strong, powerful"
+5,871,强调,qiángdiào,verb,to emphasize
+5,872,强度,qiángdù,noun,"intensity, strength"
+5,873,强烈,qiángliè,adjective,"strong, intense"
+5,874,抢,qiǎng,verb,"to snatch, to grab"
+5,875,抢救,qiǎngjiù,verb,to rescue
+5,876,悄悄,qiāoqiāo,adverb,"quietly, secretly"
+5,877,切,qiē,verb,to cut
+5,878,亲,qīn,adjective、verb,"close, dear; to kiss"
+5,879,亲爱,qīn’ài,adjective,dear
+5,881,亲切,qīnqiè,adjective,"cordial, kind"
+5,882,亲情,qīnqíng,noun,family affection
+5,883,亲人,qīnrén,noun,"family member, relative"
+5,884,亲自,qīnzì,adverb,personally
+5,885,勤奋,qínfèn,adjective,"diligent, hardworking"
+5,886,青,qīng,adjective,"green, blue"
+5,887,轻易,qīngyì,adjective、adverb,easy; easily
+5,888,轻重,qīngzhòng,noun,"importance, degree of seriousness"
+5,889,情感,qínggǎn,noun,"emotion, feeling"
+5,890,情景,qíngjǐng,noun,"scene, situation"
+5,891,情绪,qíngxù,noun,"mood, emotion"
+5,892,请教,qǐngjiào,verb,to ask for advice
+5,893,请求,qǐngqiú,verb、noun,to request; request
+5,894,穷,qióng,adjective,poor
+5,895,趋势,qūshì,noun,trend
+5,896,区域,qūyù,noun,"region, area"
+5,897,去世,qùshì,verb,to pass away
+5,898,权,quán,noun、（adverb）,"power, authority; (tentatively)"
+5,899,权利,quánlì,noun,"right, entitlement"
+5,900,全力,quánlì,noun、adverb,"full strength, all-out effort; with all one’s might"
+5,901,全面,quánmiàn,adjective,"comprehensive, all-around"
+5,902,全体,quántǐ,noun,"all, whole"
+5,903,全新,quánxīn,adjective,brand new
+5,904,劝,quàn,verb,to persuade
+5,905,缺乏,quēfá,verb,to lack
+5,906,确保,quèbǎo,verb,to ensure
+5,907,确定,quèdìng,adjective、verb,"certain, definite; to determine"
+5,908,确认,quèrèn,verb,to confirm
+5,909,群,qún,、noun,measure word for groups; group
+5,910,群体,qúntǐ,noun,"group, community"
+5,911,燃烧,ránshāo,verb,to burn
+5,912,绕,rào,verb,"to go around, to circle"
+5,913,热爱,rè’ài,verb,to love deeply
+5,914,热量,rèliàng,noun,heat
+5,915,热烈,rèliè,adjective,"warm, enthusiastic"
+5,916,热心,rèxīn,adjective,"enthusiastic, warmhearted"
+5,917,人才,réncái,noun,"talented person, talent"
+5,918,人工,réngōng,adjective、noun,"artificial, manual; manual labor"
+5,919,人际,rénjì,adjective,interpersonal
+5,920,人口,rénkǒu,noun,population
+5,921,人类,rénlèi,noun,"humanity, mankind"
+5,922,人力,rénlì,noun,"manpower, labor"
+5,923,人民,rénmín,noun,people
+5,924,人民币,rénmínbì,noun,"Renminbi, Chinese currency"
+5,925,人群,rénqún,noun,crowd
+5,926,人体,réntǐ,noun,human body
+5,927,人物,rénwù,noun,"person, character, figure"
+5,928,忍,rěn,verb,"to endure, to bear"
+5,929,认,rèn,verb,"to recognize, to know"
+5,930,日历,rìlì,noun,calendar
+5,931,日用品,rìyòngpǐn,noun,daily necessities
+5,932,如,rú,verb、conjunction,"like, as; if"
+5,933,如此,rúcǐ,pronoun,"such, so"
+5,934,如何,rúhé,pronoun,"how, what"
+5,935,如今,rújīn,noun,"nowadays, these days"
+5,936,如同,rútóng,verb,"like, as"
+5,937,如下,rúxià,verb,as follows
+5,938,软,ruǎn,adjective,soft
+5,939,软件,ruǎnjiàn,noun,software
+5,940,弱,ruò,adjective,weak
+5,941,洒,sǎ,verb,to sprinkle
+5,942,赛场,sàichǎng,noun,"competition venue, arena"
+5,943,色彩,sècǎi,noun,color
+5,944,沙漠,shāmò,noun,desert
+5,945,沙子,shāzi,noun,sand
+5,946,傻,shǎ,adjective,"stupid, foolish"
+5,947,晒,shài,verb,"to sunbathe, to dry in the sun"
+5,948,删,shān,verb,to delete
+5,949,扇,shān,verb,to fan
+5,950,删除,shānchú,verb,to delete
+5,951,山区,shānqū,noun,mountain area
+5,952,擅长,shàncháng,verb,"to be good at, to be skilled in"
+5,953,善良,shànliáng,adjective,"kind, virtuous"
+5,954,善于,shànyú,verb,to be good at
+5,955,扇子,shànzi,noun,fan
+5,956,伤,shāng,noun、verb,"injury, wound; to injure"
+5,957,伤害,shānghài,verb,to harm
+5,958,商家,shāngjiā,noun,"business, merchant"
+5,959,商人,shāngrén,noun,"businessman, merchant"
+5,960,商务,shāngwù,noun,"business, commercial affairs"
+5,961,商业,shāngyè,noun,"commerce, business"
+5,962,赏,shǎng,verb,"to appreciate, to reward"
+5,963,上传,shàngchuán,verb,to upload
+5,964,上升,shàngshēng,verb,"to rise, to go up"
+5,965,上下,shàngxià,noun,"up and down, high and low"
+5,966,上涨,shàngzhǎng,verb,"to rise, to increase"
+5,967,烧,shāo,verb、noun,"to burn; barbecue, burnt food"
+5,968,烧烤,shāokǎo,noun,barbecue
+5,969,蛇,shé,noun,snake
+5,970,舍不得,shěbude,verb,"to hate to part with, to be reluctant to give up"
+5,971,舍得,shěde,verb,to be willing to
+5,972,设备,shèbèi,noun,"equipment, device"
+5,973,设计,shèjì,verb、noun,to design; design
+5,974,设立,shèlì,verb,to establish
+5,975,社区,shèqū,noun,community
+5,976,设施,shèshī,noun,facilities
+5,977,摄影,shèyǐng,verb,to take a photograph
+5,978,设置,shèzhì,verb,"to set up, to install"
+5,979,伸,shēn,verb,to stretch
+5,980,身材,shēncái,noun,"figure, stature"
+5,981,深度,shēndù,noun、adjective,depth; deep
+5,982,身份,shēnfèn,noun,identity
+5,983,深厚,shēnhòu,adjective,"deep, profound"
+5,984,深刻,shēnkè,adjective,"profound, deep"
+5,985,深入,shēnrù,verb、adjective,"to penetrate deeply; deep, thorough"
+5,986,深远,shēnyuǎn,adjective,far-reaching
+5,987,神话,shénhuà,noun,"myth, mythology"
+5,988,神秘,shénmì,adjective,mysterious
+5,989,升,shēng,verb,"to rise, to go up"
+5,990,生产,shēngchǎn,verb,"to produce, to manufacture"
+5,991,生存,shēngcún,verb,to survive
+5,992,生动,shēngdòng,adjective,"vivid, lively"
+5,993,升级,shēngjí,verb,to upgrade
+5,994,升温,shēngwēn,verb,to heat up
+5,995,生物,shēngwù,noun,"living things, organism"
+5,996,生肖,shēngxiào,noun,Chinese zodiac
+5,997,生长,shēngzhǎng,verb,to grow
+5,998,省,shěng,verb,to save
+5,999,省份,shěngfèn,noun,province
+5,1000,省会,shěnghuì,noun,provincial capital
+5,1001,胜,shèng,verb,"to win, to defeat"
+5,1002,胜利,shènglì,verb,"victory, triumph; to win"
+5,1003,诗,shī,noun,poetry
+5,1004,湿,shī,adjective,"wet, damp"
+5,1005,失恋,shīliàn,verb,to lose in love
+5,1006,失眠,shīmián,verb,to suffer from insomnia
+5,1007,诗人,shīrén,noun,poet
+5,1008,失误,shīwù,verb、noun,"to make a mistake; mistake, error"
+5,1009,失业,shīyè,verb,"to lose one’s job, to be unemployed"
+5,1010,时差,shíchā,noun,time difference
+5,1011,时常,shícháng,adverb,often
+5,1012,时代,shídài,noun,"era, times"
+5,1013,实践,shíjiàn,verb,"to practice, to put into practice"
+5,1014,时刻,shíkè,noun、adverb,moment; constantly
+5,1015,实力,shílì,noun,"strength, capability"
+5,1016,时期,shíqī,noun,"period, phase"
+5,1017,实施,shíshī,verb,to implement
+5,1018,石头,shítou,noun,stone
+5,1019,实习,shíxí,verb,"to intern, to practice"
+5,1020,实现,shíxiàn,verb,"to realize, to achieve"
+5,1021,实行,shíxíng,verb,"to implement, to carry out"
+5,1022,实验,shíyàn,verb、noun,to experiment; experiment
+5,1023,实验室,shíyànshì,noun,laboratory
+5,1024,实用,shíyòng,adjective,"practical, functional"
+5,1025,食用,shíyòng,verb,"to eat, to be edible"
+5,1026,使得,shǐde,verb,"to cause, to make"
+5,1027,始终,shǐzhōng,noun、adverb,from beginning to end; always
+5,1028,式,shì,suffix,"suffix meaning style, type"
+5,1029,适当,shìdàng,adjective,"appropriate, suitable"
+5,1030,似的,shìde,auxiliary,"like, as if"
+5,1031,事故,shìgù,noun,accident
+5,1032,事件,shìjiàn,noun,"incident, event"
+5,1033,试卷,shìjuàn,noun,exam paper
+5,1034,市民,shìmín,noun,citizen
+5,1035,事实,shìshí,noun,fact
+5,1036,视为,shìwéi,verb,to regard as
+5,1037,事物,shìwù,noun,"thing, object"
+5,1038,事先,shìxiān,noun,in advance
+5,1039,试验,shìyàn,verb,"to test, to experiment"
+5,1040,事业,shìyè,noun,"career, undertaking, cause"
+5,1041,试用,shìyòng,verb,"to try out, to be on probation"
+5,1042,适用,shìyòng,adjective,"applicable, suitable"
+5,1043,收获,shōuhuò,verb、noun,to reap; harvest
+5,1044,收集,shōují,verb,to collect
+5,1045,收看,shōukàn,verb,"to watch (TV, program)"
+5,1046,守,shǒu,verb,"to guard, to keep"
+5,1047,首次,shǒucì,number,first time
+5,1048,手段,shǒuduàn,noun,"method, means"
+5,1049,手工,shǒugōng,noun,"handmade, manual"
+5,1050,手术,shǒushù,noun、verb,surgery; to operate
+5,1051,手套,shǒutào,noun,glove
+5,1052,手续,shǒuxù,noun,"procedure, formality"
+5,1053,手指,shǒuzhǐ,noun,finger
+5,1054,售价,shòujià,noun,selling price
+5,1055,蔬菜,shūcài,noun,vegetable
+5,1056,书法,shūfǎ,noun,calligraphy
+5,1057,书房,shūfáng,noun,"study, den"
+5,1058,书架,shūjià,noun,bookshelf
+5,1059,输入,shūrù,verb,to input
+5,1060,舒适,shūshì,adjective,comfortable
+5,1061,熟练,shúliàn,adjective,"skilled, proficient"
+5,1062,熟人,shúrén,noun,acquaintance
+5,1063,数,shǔ,verb,to count
+5,1064,鼠标,shǔbiāo,noun,mouse
+5,1065,属于,shǔyú,verb,to belong to
+5,1066,束,shù,,measure word for bunches
+5,1067,数据,shùjù,noun,data
+5,1068,树木,shùmù,noun,trees
+5,1069,摔,shuāi,verb,"to fall, to throw"
+5,1070,双方,shuāngfāng,noun,"both sides, both parties"
+5,1071,水分,shuǐfèn,noun,"moisture, water content"
+5,1072,税,shuì,noun,tax
+5,1073,睡眠,shuìmián,noun,sleep
+5,1074,顺,shùn,verb、preposition、adjective,to go along; to arrange; smooth; in sequence
+5,1075,说不定,shuōbudìng,verb、adverb,"hard to say; maybe, perhaps"
+5,1076,说服,shuōfú,verb,to persuade
+5,1077,思考,sīkǎo,verb,to think
+5,1078,私人,sīrén,noun,"private, personal"
+5,1079,思维,sīwéi,noun、verb,"thought, thinking; to think"
+5,1080,思想,sīxiǎng,noun,"thought, idea"
+5,1081,四处,sìchù,noun,"all around, everywhere"
+5,1082,似乎,sìhū,adverb,"seem, as if"
+5,1083,四周,sìzhōu,noun,all around
+5,1084,搜,sōu,verb,to search
+5,1085,搜索,sōusuǒ,verb,to search
+5,1086,宿舍,sùshè,noun,dormitory
+5,1088,随,suí,verb,to follow
+5,1089,随后,suíhòu,adverb,afterward
+5,1090,随时,suíshí,adverb,at any time
+5,1091,随手,suíshǒu,adverb,"conveniently, without extra effort"
+5,1092,随意,suíyì,adjective,"as one pleases, casual"
+5,1093,碎,suì,verb、adjective,"to break, to smash; broken"
+5,1094,损害,sǔnhài,verb,"to damage, to harm"
+5,1095,损失,sǔnshī,verb、noun,to lose; loss
+5,1096,缩短,suōduǎn,verb,to shorten
+5,1097,缩小,suōxiǎo,verb,"to shrink, to reduce"
+5,1098,所,suǒ,、noun,"measure word for places; place, office"
+5,1099,锁,suǒ,noun、verb,lock; to lock
+5,1100,他人,tārén,pronoun,"others, other people"
+5,1101,台灯,táidēng,noun,desk lamp
+5,1102,台阶,táijiē,noun,"steps, stairs"
+5,1103,太太,tàitai,noun,"wife (respectful), Mrs."
+5,1104,谈话,tánhuà,verb,"to talk, to have a conversation"
+5,1105,桃,táo,noun,peach
+5,1106,套,tào,noun、verb、,"set, suit; to cover, to encase; measure word for sets"
+5,1107,特产,tèchǎn,noun,"specialty, local product"
+5,1108,特色,tèsè,noun,"characteristic, feature"
+5,1109,特殊,tèshū,adjective,"special, particular"
+5,1110,特有,tèyǒu,adjective,"characteristic, distinctive"
+5,1111,特征,tèzhēng,noun,"feature, characteristic"
+5,1112,疼痛,téngtòng,adjective,painful
+5,1113,提倡,tíchàng,verb,to advocate
+5,1114,提交,tíjiāo,verb,"to submit, to hand in"
+5,1115,题目,tímù,noun,"topic, subject, question"
+5,1116,提起,tíqǐ,verb,"to mention, to bring up"
+5,1117,提升,tíshēng,verb,"to promote, to raise"
+5,1118,提问,tíwèn,verb,to ask a question
+5,1119,体会,tǐhuì,verb、noun,"to understand, to realize; understanding"
+5,1120,体力,tǐlì,noun,physical strength
+5,1121,体现,tǐxiàn,verb,"to embody, to reflect"
+5,1122,体验,tǐyàn,verb,to experience
+5,1123,替,tì,verb、preposition,"to replace, to substitute; on behalf of"
+5,1124,天空,tiānkōng,noun,sky
+5,1125,天上,tiānshàng,noun,"in the sky, heaven"
+5,1126,填,tián,verb,to fill
+5,1127,甜品,tiánpǐn,noun,"dessert, sweet snack"
+5,1128,挑,tiāo,verb,"to choose, to pick"
+5,1129,挑选,tiāoxuǎn,verb,"to select, to choose"
+5,1130,调,tiáo,verb,"to adjust, to tune"
+5,1131,调皮,tiáopí,adjective,"naughty, mischievous"
+5,1132,调整,tiáozhěng,verb,to adjust
+5,1133,挑战,tiǎozhàn,verb、noun,to challenge; challenge
+5,1134,跳高,tiàogāo,verb,high jump
+5,1135,跳远,tiàoyuǎn,verb,long jump
+5,1136,贴,tiē,verb,"to paste, to stick"
+5,1137,铁路,tiělù,noun,railway
+5,1138,停留,tíngliú,verb,"to stay, to remain"
+5,1139,通常,tōngcháng,adjective、adverb,"usual, common; usually"
+5,1140,通行,tōngxíng,verb,to pass through
+5,1141,同,tóng,adjective、verb、adverb、preposition、conjunction,"same, alike; to share, to be the same; together; with; and, as well as"
+5,1142,同情,tóngqíng,verb,"to sympathize, to have compassion"
+5,1143,同一,tóngyī,adjective,"identical, the same"
+5,1144,统计,tǒngjì,verb,"to count, to tally"
+5,1145,统一,tǒngyī,verb、adjective,to unify; unified
+5,1146,痛苦,tòngkǔ,adjective,painful
+5,1147,投,tóu,verb,"to throw, to cast"
+5,1148,投入,tóurù,verb、adjective、noun,"to invest, to put into; absorbed; investment"
+5,1149,头,tou,suffix,suffix used after nouns
+5,1150,突出,tūchū,verb、adjective,to protrude; outstanding
+5,1151,图画,túhuà,noun,"picture, drawing"
+5,1152,图书,túshū,noun,books
+5,1153,土地,tǔdì,noun,land
+5,1154,土豆,tǔdòu,noun,potato
+5,1155,兔子,tùzi,noun,rabbit
+5,1156,团,tuán,verb、noun、,to unite; group; measure word for round objects
+5,1157,团队,tuánduì,noun,team
+5,1158,推动,tuīdòng,verb,"to promote, to drive forward"
+5,1159,推广,tuīguǎng,verb,"to popularize, to spread"
+5,1160,推荐,tuījiàn,verb,to recommend
+5,1161,推进,tuījìn,verb,"to push forward, to advance"
+5,1162,退,tuì,verb,"to retreat, to withdraw"
+5,1163,退出,tuìchū,verb,"to withdraw, to exit"
+5,1164,退还,tuìhuán,verb,to refund
+5,1165,退休,tuìxiū,verb,to retire
+5,1166,拖鞋,tuōxié,noun,slippers
+5,1167,外部,wàibù,noun,"outside, exterior"
+5,1168,外公,wàigōng,noun,grandfather
+5,1169,外观,wàiguān,noun,"appearance, exterior"
+5,1170,外婆,wàipó,noun,grandmother
+5,1171,外形,wàixíng,noun,"appearance, shape"
+5,1172,弯,wān,adjective、verb、noun,curved; to bend; curve
+5,1173,玩具,wánjù,noun,toy
+5,1174,完美,wánměi,adjective,perfect
+5,1175,完善,wánshàn,adjective、verb,"perfect, flawless; to improve, to perfect"
+5,1176,完整,wánzhěng,adjective,"complete, intact"
+5,1177,万一,wànyī,noun、conjunction,just in case; in case
+5,1178,往返,wǎngfǎn,verb,to go back and forth
+5,1179,网络,wǎngluò,noun,network
+5,1180,危害,wēihài,verb,to harm
+5,1181,微笑,wēixiào,verb、noun,to smile; smile
+5,1182,威胁,wēixié,verb,to threaten
+5,1183,围,wéi,verb,"to enclose, to surround"
+5,1184,为,wéi,preposition,"for, for the sake of"
+5,1185,维持,wéichí,verb,"to maintain, to keep"
+5,1186,违法,wéifǎ,verb,to violate the law
+5,1187,违反,wéifǎn,verb,to violate
+5,1188,围巾,wéijīn,noun,scarf
+5,1189,围绕,wéirào,verb,"to surround, to revolve around"
+5,1190,维修,wéixiū,verb,"to maintain, to repair"
+5,1191,唯一,wéiyī,adjective,"only, sole"
+5,1192,尾巴,wěiba,noun,tail
+5,1193,伟大,wěidà,adjective,"great, mighty"
+5,1194,胃,wèi,noun,stomach
+5,1195,喂,wèi,verb,to feed
+5,1196,未来,wèilái,adjective、noun,"coming, future; future"
+5,1197,位于,wèiyú,verb,to be located at
+5,1198,位置,wèizhì,noun,"location, position"
+5,1199,温暖,wēnnuǎn,adjective、verb,warm; to warm
+5,1200,文学,wénxué,noun,literature
+5,1201,稳定,wěndìng,adjective、verb,stable; to stabilize
+5,1202,问卷,wènjuàn,noun,questionnaire
+5,1203,握,wò,verb,"to hold, to grasp"
+5,1204,卧室,wòshì,noun,bedroom
+5,1205,握手,wòshǒu,verb,to shake hands
+5,1206,无关,wúguān,verb,"to have nothing to do with, to be unrelated"
+5,1207,无奈,wúnài,verb、conjunction,"helpless; but, however"
+5,1208,无数,wúshù,adjective,countless
+5,1209,无限,wúxiàn,adjective,"unlimited, infinite"
+5,1210,无效,wúxiào,verb,"invalid, ineffective"
+5,1211,舞蹈,wǔdǎo,noun,dance
+5,1212,武术,wǔshù,noun,martial arts
+5,1213,舞台,wǔtái,noun,stage
+5,1215,雾,wù,noun,fog
+5,1216,物价,wùjià,noun,price
+5,1217,物理,wùlǐ,noun,physics
+5,1218,物品,wùpǐn,noun,"article, object"
+5,1219,物业,wùyè,noun,property management
+5,1220,物质,wùzhì,noun,"matter, substance"
+5,1221,西餐,xīcān,noun,Western food
+5,1222,吸管,xīguǎn,noun,straw
+5,1223,吸收,xīshōu,verb,to absorb
+5,1224,西装,xīzhuāng,noun,suit
+5,1225,戏,xì,noun,"play, drama, show"
+5,1226,系,xì,noun,"department, system"
+5,1227,细节,xìjié,noun,detail
+5,1228,戏剧,xìjù,noun,drama
+5,1229,系统,xìtǒng,noun、adjective,system; systematic
+5,1230,下载,xiàzài,verb,to download
+5,1231,先后,xiānhòu,noun、adverb,succession; one after another
+5,1232,先进,xiānjìn,adjective、noun,advanced; pioneer
+5,1233,闲,xián,adjective,"idle, free"
+5,1234,显得,xiǎnde,verb,"to appear, to seem"
+5,1235,显然,xiǎnrán,adjective,"obvious, evident"
+5,1236,显示,xiǎnshì,verb,"to show, to display"
+5,1237,县,xiàn,noun,county
+5,1238,现场,xiànchǎng,noun,"scene, site, spot"
+5,1239,现代,xiàndài,noun、adjective,modern times; modern
+5,1240,现代化,xiàndàihuà,verb,to modernize
+5,1241,线路,xiànlù,noun,"line, route"
+5,1242,现实,xiànshí,noun、adjective,reality; real
+5,1243,现象,xiànxiàng,noun,phenomenon
+5,1244,限制,xiànzhì,verb、noun,"to limit, to restrict; limit"
+5,1245,现状,xiànzhuàng,noun,current situation
+5,1246,乡,xiāng,noun,"countryside, village"
+5,1247,相处,xiāngchǔ,verb,to get along
+5,1248,乡村,xiāngcūn,noun,countryside
+5,1249,相当,xiāngdāng,verb、adverb,"to match, to be equal to; quite"
+5,1250,相对,xiāngduì,verb、adjective,"to compare, to face each other; opposite, relative"
+5,1251,相关,xiāngguān,verb,"to be related, to be correlated"
+5,1252,相似,xiāngsì,adjective,similar
+5,1253,想念,xiǎngniàn,verb,to miss
+5,1254,响声,xiǎngshēng,noun,sound
+5,1255,享受,xiǎngshòu,verb,to enjoy
+5,1256,想象,xiǎngxiàng,verb,"to imagine, to picture"
+5,1257,相册,xiàngcè,noun,photo album
+5,1258,项目,xiàngmù,noun,"project, item"
+5,1259,橡皮,xiàngpí,noun,eraser
+5,1260,向上,xiàngshàng,verb,upward; to go up
+5,1261,象征,xiàngzhēng,verb、noun,"to symbolize; symbol, emblem"
+5,1262,消费,xiāofèi,verb,to consume
+5,1263,消费者,xiāofèizhě,noun,consumer
+5,1264,消化,xiāohuà,verb,to digest
+5,1265,消极,xiāojí,adjective,negative
+5,1266,销量,xiāoliàng,noun,sales volume
+5,1267,消失,xiāoshī,verb,to disappear
+5,1268,销售,xiāoshòu,verb,to sell
+5,1269,小姐,xiǎojiě,noun,"Miss, young lady"
+5,1270,小型,xiǎoxíng,adjective,"small-scale, compact"
+5,1271,小于,xiǎoyú,verb,to be less than
+5,1272,效率,xiàolǜ,noun,efficiency
+5,1273,斜,xié,adjective、verb,slanted; to tilt
+5,1274,协议,xiéyì,verb、noun,to agree; agreement
+5,1275,写作,xiězuò,verb,to write
+5,1276,新郎,xīnláng,noun,bridegroom
+5,1277,心理,xīnlǐ,noun,"psychology, mentality"
+5,1278,新娘,xīnniáng,noun,bride
+5,1279,新人,xīnrén,noun,"newcomer, new person"
+5,1280,欣赏,xīnshǎng,verb,"to appreciate, to enjoy"
+5,1281,心态,xīntài,noun,"attitude, mindset"
+5,1282,新型,xīnxíng,adjective,new type
+5,1283,信封,xìnfēng,noun,envelope
+5,1284,信任,xìnrèn,verb,to trust
+5,1285,信用,xìnyòng,noun,"trustworthiness, credit"
+5,1286,行程,xíngchéng,noun,itinerary
+5,1287,形成,xíngchéng,verb,to form
+5,1288,行动,xíngdòng,verb、noun,"to take action; action, movement"
+5,1289,行人,xíngrén,noun,pedestrian
+5,1290,形容,xíngróng,verb,to describe
+5,1291,形式,xíngshì,noun,"form, shape"
+5,1292,形势,xíngshì,noun,"situation, circumstances"
+5,1293,行驶,xíngshǐ,verb,"to travel, to drive"
+5,1294,行为,xíngwéi,noun,behavior
+5,1295,形象,xíngxiàng,noun、adjective,"image, figure; image"
+5,1296,形状,xíngzhuàng,noun,"shape, form"
+5,1297,行走,xíngzǒu,verb,to walk
+5,1298,幸运,xìngyùn,noun、adjective,"luck; lucky, fortunate"
+5,1299,性质,xìngzhì,noun,"nature, characteristic"
+5,1300,修改,xiūgǎi,verb,"to modify, to correct"
+5,1301,修建,xiūjiàn,verb,"to build, to construct"
+5,1302,休闲,xiūxián,verb,"leisure, to relax"
+5,1303,需,xū,verb,to need
+5,1304,需求,xūqiú,noun,"demand, need"
+5,1305,虚心,xūxīn,adjective,"modest, open-minded"
+5,1306,宣布,xuānbù,verb,"to announce, to declare"
+5,1307,宣传,xuānchuán,verb,"to promote, to publicize"
+5,1308,选手,xuǎnshǒu,noun,"contestant, player"
+5,1309,学分,xuéfēn,noun,"credit, academic credit"
+5,1310,学科,xuékē,noun,"discipline, subject"
+5,1311,学历,xuélì,noun,educational background
+5,1312,学年,xuénián,noun,academic year
+5,1313,学术,xuéshù,noun,"academics, scholarship"
+5,1314,学者,xuézhě,noun,scholar
+5,1315,雪糕,xuěgāo,noun,ice cream
+5,1316,询问,xúnwèn,verb,"to inquire, to ask"
+5,1317,寻找,xúnzhǎo,verb,"to look for, to seek"
+5,1318,训练,xùnliàn,verb,to train
+5,1319,迅速,xùnsù,adjective,"rapid, quick"
+5,1320,呀,yā,interjection,"ah, oh"
+5,1321,押金,yājīn,noun,deposit
+5,1322,压岁钱,yāsuìqián,noun,lucky money
+5,1323,鸭子,yāzi,noun,duck
+5,1324,牙齿,yáchǐ,noun,tooth
+5,1325,沿,yán,preposition、verb、noun,along; to follow; edge
+5,1326,延长,yáncháng,verb,"to extend, to prolong"
+5,1327,研发,yánfā,verb,to research and develop
+5,1328,严肃,yánsù,adjective、verb,"serious, stern; to be serious"
+5,1329,研制,yánzhì,verb,to research and develop
+5,1330,眼,yǎn,noun、,"eye; measure word for wells, eyes"
+5,1331,演讲,yǎnjiǎng,verb,to give a speech
+5,1332,眼泪,yǎnlèi,noun,tears
+5,1333,阳台,yángtái,noun,balcony
+5,1334,样式,yàngshì,noun,"style, pattern"
+5,1335,腰,yāo,noun,waist
+5,1336,摇,yáo,verb,to shake
+5,1337,咬,yǎo,verb,to bite
+5,1338,要不,yàobù,conjunction,"otherwise, or else"
+5,1339,要不是,yàobúshì,conjunction,if it were not for
+5,1340,药品,yàopǐn,noun,"medicine, pharmaceutical"
+5,1341,药物,yàowù,noun,medication
+5,1342,夜间,yèjiān,noun,"night, nighttime"
+5,1343,夜市,yèshì,noun,night market
+5,1344,业务,yèwù,noun,"business, professional work"
+5,1345,业余,yèyú,adjective,"amateur, spare time"
+5,1346,依据,yījù,noun、verb、preposition,"basis, foundation; to base on, to rely on; according to, based on"
+5,1347,依靠,yīkào,verb、noun,to rely on; support
+5,1348,医疗,yīliáo,verb,medical treatment
+5,1349,依然,yīrán,adverb,"still, as before"
+5,1350,医学,yīxué,noun,medicine
+5,1351,移,yí,verb,to move
+5,1352,一次性,yícìxìng,adjective,disposable
+5,1353,一代,yídài,noun,generation
+5,1354,一旦,yídàn,adverb,"once, in case"
+5,1355,移动,yídòng,verb,to move
+5,1356,遗憾,yíhàn,noun、adjective,regret; regrettable
+5,1357,一路,yílù,noun、adverb,all the way; throughout the journey
+5,1359,疑问,yíwèn,noun,"doubt, question"
+5,1360,一致,yízhì,adjective、adverb,"consistent, unanimous; consistently"
+5,1361,乙,yǐ,noun,second in sequence
+5,1362,以,yǐ,preposition、（conjunction）,"with, by, according to; (in order to)"
+5,1363,以及,yǐjí,conjunction,"as well as, and"
+5,1364,以来,yǐlái,noun,since
+5,1365,亿,yì,number,hundred million
+5,1366,意识,yìshí,verb、noun,to realize; consciousness
+5,1367,意外,yìwài,adjective、noun,"accidental, unexpected; accident"
+5,1368,意味着,yìwèizhe,verb,"to mean, to imply"
+5,1369,义务,yìwù,noun、adjective,"duty, obligation; voluntary"
+5,1370,意义,yìyì,noun,meaning
+5,1371,因而,yīn’ér,conjunction,"therefore, thus"
+5,1372,音量,yīnliàng,noun,volume of sound
+5,1373,因素,yīnsù,noun,"factor, element"
+5,1374,引进,yǐnjìn,verb,"to introduce, to bring in"
+5,1375,饮食,yǐnshí,noun,"diet, food and drink"
+5,1376,印刷,yìnshuā,verb,to print
+5,1377,应当,yīngdāng,verb,"should, ought to"
+5,1378,迎,yíng,verb,to welcome
+5,1379,迎接,yíngjiē,verb,"to greet, to welcome"
+5,1380,营养,yíngyǎng,noun,nutrition
+5,1381,营业,yíngyè,verb,"to do business, to be open"
+5,1382,影片,yǐngpiàn,noun,"film, movie"
+5,1383,影视,yǐngshì,noun,film and television
+5,1384,硬,yìng,adjective、adverb,"hard; forcibly, with effort"
+5,1385,应对,yìngduì,verb,"to deal with, to handle"
+5,1386,硬件,yìngjiàn,noun,hardware
+5,1387,应用,yìngyòng,verb、adjective,"to apply, to use; applied, practical"
+5,1388,拥抱,yōngbào,verb,to embrace
+5,1389,拥有,yōngyǒu,verb,"to possess, to own"
+5,1390,勇气,yǒngqì,noun,courage
+5,1391,用法,yòngfǎ,noun,"usage, method of use"
+5,1392,用户,yònghù,noun,user
+5,1393,用力,yònglì,verb,"to exert effort, to use strength"
+5,1394,用品,yòngpǐn,noun,"products, goods"
+5,1395,用途,yòngtú,noun,"use, purpose"
+5,1396,优惠,yōuhuì,adjective,"preferential, favorable"
+5,1397,悠久,yōujiǔ,adjective,"long, age-old"
+5,1398,优良,yōuliáng,adjective,"excellent, fine"
+5,1399,优美,yōuměi,adjective,"graceful, beautiful"
+5,1400,优势,yōushì,noun,"advantage, superiority"
+5,1401,优质,yōuzhì,adjective,high quality
+5,1402,由此,yóu cǐ,,"from this, thus"
+5,1403,邮寄,yóujì,verb,to send by mail
+5,1404,邮局,yóujú,noun,post office
+5,1405,游览,yóulǎn,verb,"to visit, to tour"
+5,1406,邮票,yóupiào,noun,postage stamp
+5,1407,油条,yóutiáo,noun,fried dough stick
+5,1408,犹豫,yóuyù,adjective,"hesitant, indecisive"
+5,1409,有害,yǒu hài,,harmful
+5,1410,有力,yǒulì,adjective,"powerful, strong"
+5,1411,有利,yǒulì,adjective,"advantageous, favorable"
+5,1412,有限,yǒuxiàn,adjective,limited
+5,1413,有益,yǒuyì,adjective,beneficial
+5,1414,有助于,yǒuzhùyú,verb,"to help, to contribute to"
+5,1415,幼儿园,yòu’éryuán,noun,kindergarten
+5,1416,娱乐,yúlè,verb、noun,to entertain; entertainment
+5,1417,语气,yǔqì,noun,"tone, manner of speaking"
+5,1418,雨水,yǔshuǐ,noun,rainwater
+5,1419,语文,yǔwén,noun,Chinese language and literature
+5,1420,语音,yǔyīn,noun,"pronunciation, voice"
+5,1421,预报,yùbào,verb、noun,to forecast; forecast
+5,1422,预测,yùcè,verb,to predict
+5,1423,预订,yùdìng,verb,"to book, to reserve"
+5,1424,预防,yùfáng,verb,to prevent
+5,1425,预计,yùjì,verb,"to estimate, to expect"
+5,1426,玉米,yùmǐ,noun,corn
+5,1427,预约,yùyuē,verb,"to make an appointment, to reserve"
+5,1428,原,yuán,adjective,"original, former"
+5,1429,圆,yuán,noun、adjective,"circle, round; round, circular"
+5,1430,原有,yuán yǒu,,"original, previously existing"
+5,1431,元旦,Yuándàn,noun,New Year’s Day
+5,1432,员工,yuángōng,noun,"employee, staff"
+5,1433,原则,yuánzé,noun,principle
+5,1434,愿,yuàn,verb,"to wish, to be willing"
+5,1435,愿望,yuànwàng,noun,"wish, desire"
+5,1436,约定,yuēdìng,verb,"to agree on, to arrange; agreement"
+5,1437,运,yùn,verb,"to transport, to use"
+5,1438,运费,yùnfèi,noun,"freight, shipping cost"
+5,1439,运气,yùnqi,noun,"luck, fortune"
+5,1440,运输,yùnshū,verb,to transport
+5,1441,运用,yùnyòng,verb,"to apply, to utilize"
+5,1442,在场,zàichǎng,verb,to be present
+5,1443,在乎,zàihu,verb,"to care about, to mind"
+5,1444,在内,zàinèi,noun,"including, within"
+5,1445,在线,zàixiàn,verb,online
+5,1446,在于,zàiyú,verb,"to lie in, to be determined by"
+5,1447,赞成,zànchéng,verb,"to approve, to endorse"
+5,1448,糟,zāo,adjective,"bad, terrible"
+5,1449,糟糕,zāogāo,adjective,"terrible, awful"
+5,1450,早期,zǎoqī,noun,early stage
+5,1451,早晚,zǎowǎn,noun、adverb,morning and evening; sooner or later
+5,1452,早已,zǎoyǐ,adverb,"long ago, already"
+5,1453,造,zào,verb,"to make, to build"
+5,1454,造成,zàochéng,verb,"to cause, to bring about"
+5,1455,增,zēng,verb,to increase
+5,1456,增进,zēngjìn,verb,"to enhance, to promote"
+5,1457,增强,zēngqiáng,verb,to strengthen
+5,1458,赠,zèng,verb,to give as a gift
+5,1459,赠送,zèngsòng,verb,"to present, to give as a gift"
+5,1460,炸,zhá,verb,to fry
+5,1461,摘,zhāi,verb,"to pick, to pluck"
+5,1462,窄,zhǎi,adjective,narrow
+5,1463,展出,zhǎnchū,verb,"to exhibit, to display"
+5,1464,展开,zhǎnkāi,verb,"to unfold, to spread out"
+5,1465,展览,zhǎnlǎn,verb,to exhibit
+5,1466,展示,zhǎnshì,verb,"to show, to display"
+5,1467,展现,zhǎnxiàn,verb,"to reveal, to appear"
+5,1468,占,zhàn,verb,"to account for, to occupy"
+5,1469,站台,zhàntái,noun,platform
+5,1470,占线,zhànxiàn,verb,busy phone line
+5,1471,涨,zhǎng,verb,"to rise, to increase"
+5,1472,涨价,zhǎngjià,verb,"to increase in price, to raise prices"
+5,1473,掌声,zhǎngshēng,noun,applause
+5,1474,掌握,zhǎngwò,verb,"to grasp, to master"
+5,1475,账号,zhànghào,noun,account number
+5,1476,账户,zhànghù,noun,account
+5,1477,着凉,zháoliáng,verb,to catch cold
+5,1478,召开,zhàokāi,verb,"to convene, to hold (a meeting)"
+5,1479,折扣,zhékòu,noun,discount
+5,1480,哲学,zhéxué,noun,philosophy
+5,1481,真诚,zhēnchéng,adjective,"sincere, genuine"
+5,1482,针对,zhēnduì,verb,"to target, to aim at"
+5,1483,珍贵,zhēnguì,adjective,"precious, valuable"
+5,1484,真实,zhēnshí,adjective,"true, real"
+5,1485,珍惜,zhēnxī,verb,to cherish
+5,1486,诊断,zhěnduàn,verb,to diagnose
+5,1487,阵,zhèn,,"measure word for bursts, periods"
+5,1488,争,zhēng,verb,"to contend, to compete"
+5,1489,争取,zhēngqǔ,verb,"to strive for, to win over"
+5,1490,整齐,zhěngqí,adjective,"neat, orderly"
+5,1491,整体,zhěngtǐ,noun,"whole, entirety"
+5,1492,整整,zhěngzhěng,adverb,"whole, full"
+5,1493,挣,zhèng,verb,to earn
+5,1494,政府,zhèngfǔ,noun,government
+5,1495,证据,zhèngjù,noun,evidence
+5,1496,正如,zhèngrú,verb,"just like, as"
+5,1497,证书,zhèngshū,noun,certificate
+5,1498,政治,zhèngzhì,noun,politics
+5,1499,支,zhī,,"measure word for long, slender objects"
+5,1500,知名,zhīmíng,adjective,"well-known, famous"
+5,1501,直,zhí,adjective、verb、adverb,"straight; to straighten; directly, continuously"
+5,1502,直播,zhíbō,verb,live broadcast
+5,1503,职场,zhíchǎng,noun,workplace
+5,1504,职工,zhígōng,noun,"staff, worker"
+5,1505,执行,zhíxíng,verb、adjective,"to execute, to carry out; executive"
+5,1506,止,zhǐ,verb,to stop
+5,1507,指导,zhǐdǎo,verb,"to guide, to direct"
+5,1508,至,zhì,verb,"to arrive, to reach"
+5,1509,治,zhì,verb,"to treat, to manage, to cure"
+5,1510,制订,zhìdìng,verb,"to formulate, to work out"
+5,1511,制定,zhìdìng,verb,"to formulate, to establish"
+5,1512,制度,zhìdù,noun,"system, institution"
+5,1513,智慧,zhìhuì,noun,"wisdom, intelligence"
+5,1514,至今,zhìjīn,adverb,"up to now, so far"
+5,1515,治疗,zhìliáo,verb,to treat medically
+5,1516,智能,zhìnéng,noun、adjective,"intelligence; intelligent, smart"
+5,1517,志愿者,zhìyuànzhě,noun,volunteer
+5,1518,制造,zhìzào,verb,"to manufacture, to create"
+5,1519,制作,zhìzuò,verb,"to produce, to make"
+5,1520,中华,Zhōnghuá,noun,China
+5,1522,中级,zhōngjí,adjective,"intermediate, mid-level"
+5,1523,中介,zhōngjiè,noun,"agency, intermediary"
+5,1524,中期,zhōngqī,noun,"medium term, mid-term"
+5,1525,中外,zhōngwài,noun,"China and abroad, domestic and foreign"
+5,1526,中心,zhōngxīn,noun,center
+5,1527,中药,zhōngyào,noun,traditional Chinese medicine
+5,1528,中医,zhōngyī,noun,traditional Chinese medicine practitioner
+5,1529,种类,zhǒnglèi,noun,"type, kind"
+5,1530,种子,zhǒngzi,noun,seed
+5,1531,重大,zhòngdà,adjective,"great, major"
+5,1532,众多,zhòngduō,adjective,numerous
+5,1533,重量,zhòngliàng,noun,weight
+5,1534,种植,zhòngzhí,verb,to plant
+5,1535,周年,zhōunián,noun,anniversary
+5,1536,猪,zhū,noun,pig
+5,1537,逐步,zhúbù,adverb,"step by step, gradually"
+5,1538,逐渐,zhújiàn,adverb,gradually
+5,1539,竹子,zhúzi,noun,bamboo
+5,1540,煮,zhǔ,verb,to boil
+5,1541,主持,zhǔchí,verb,"to host, to preside over"
+5,1542,主动,zhǔdòng,adjective,"proactive, active"
+5,1543,主观,zhǔguān,adjective,subjective
+5,1544,主人,zhǔrén,noun,"owner, host"
+5,1545,主任,zhǔrèn,noun,"director, head"
+5,1546,主食,zhǔshí,noun,staple food
+5,1547,主题,zhǔtí,noun,theme
+5,1548,主席,zhǔxí,noun,chairperson
+5,1549,注册,zhùcè,verb,to register
+5,1550,住房,zhùfáng,noun,housing
+5,1551,住宿,zhùsù,verb,"to stay, to lodge"
+5,1552,住址,zhùzhǐ,noun,address
+5,1553,注重,zhùzhòng,verb,to pay attention to
+5,1554,抓,zhuā,verb,"to grab, to catch"
+5,1555,抓紧,zhuājǐn,verb,to grasp firmly
+5,1556,专家,zhuānjiā,noun,expert
+5,1557,专心,zhuānxīn,adjective,"concentrated, attentive"
+5,1558,转变,zhuǎnbiàn,verb,"to change, to transform"
+5,1559,转告,zhuǎngào,verb,"to pass on a message, to relay"
+5,1560,装饰,zhuāngshì,verb、noun,to decorate; decoration
+5,1561,装修,zhuāngxiū,verb,"to renovate, to decorate"
+5,1562,撞,zhuàng,verb,"to bump, to collide"
+5,1563,状况,zhuàngkuàng,noun,"condition, situation"
+5,1564,状态,zhuàngtài,noun,"state, condition"
+5,1565,追,zhuī,verb,"to chase, to pursue"
+5,1566,追求,zhuīqiú,verb,to pursue
+5,1567,资格,zīgé,noun,qualification
+5,1568,资金,zījīn,noun,funds
+5,1569,姿势,zīshì,noun,posture
+5,1570,咨询,zīxún,verb,"to consult, to seek advice"
+5,1571,资源,zīyuán,noun,resources
+5,1572,紫,zǐ,adjective,purple
+5,1573,子女,zǐnǚ,noun,"children, sons and daughters"
+5,1574,自从,zìcóng,preposition,since
+5,1575,自动,zìdòng,adverb、adjective,automatically; automatic
+5,1576,自觉,zìjué,verb、adjective,"to be aware, to act on one’s own; conscious"
+5,1577,字母,zìmǔ,noun,alphabet letter
+5,1578,自身,zìshēn,noun,oneself
+5,1579,自由,zìyóu,adjective、noun,free; freedom
+5,1580,综合,zōnghé,verb,"to synthesize, to sum up"
+5,1581,总部,zǒngbù,noun,headquarters
+5,1582,总共,zǒnggòng,adverb,"in total, altogether"
+5,1583,总数,zǒngshù,noun,"total, sum"
+5,1584,总体,zǒngtǐ,noun,"overall, general"
+5,1585,总统,zǒngtǒng,noun,president
+5,1586,总之,zǒngzhī,conjunction,"in short, in brief"
+5,1587,租金,zūjīn,noun,rent
+5,1588,族,zú,suffix,"suffix meaning ethnic group, race"
+5,1589,足够,zúgòu,verb,"sufficient, enough; to be sufficient"
+5,1590,组成,zǔchéng,verb,"to form, to compose"
+5,1591,组合,zǔhé,verb、noun,to combine; combination
+5,1592,阻止,zǔzhǐ,verb,"to prevent, to stop"
+5,1593,组织,zǔzhī,verb、noun,to organize; organization
+5,1594,嘴巴,zuǐba,noun,mouth
+5,1595,醉,zuì,verb,to be drunk
+5,1596,最初,zuìchū,noun,"at first, initially"
+5,1597,最佳,zuìjiā,adjective,best
+5,1598,尊敬,zūnjìng,verb、adjective,to respect; respectful
+5,1599,遵守,zūnshǒu,verb,"to obey, to abide by"
+5,1600,作出,zuòchū,verb,"to put forward, to make a decision"

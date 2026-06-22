@@ -1,0 +1,500 @@
+hsk_level,number,word,pinyin,pos,translation
+3,1,阿姨,āyí,noun,aunt
+3,2,矮,ǎi,adjective,short
+3,3,爱人,àiren,noun,spouse
+3,4,安静,ānjìng,adjective,quiet
+3,5,安全,ānquán,adjective,safe
+3,6,把,bǎ,classifier、preposition,measure word for objects with handles; particle for object-fronting
+3,7,搬,bān,verb,"to move, to carry"
+3,8,班级,bānjí,noun,"class, grade"
+3,9,搬家,bānjiā,verb,to move house
+3,10,办,bàn,verb,"to do, to handle"
+3,11,办法,bànfǎ,noun,"way, solution"
+3,12,办公室,bàngōngshì,noun,office
+3,13,半天,bàntiān,number-classifier,"half a day, a long time"
+3,14,帮助,bāngzhù,verb,help
+3,15,饱,bǎo,adjective,full
+3,16,报纸,bàozhǐ,noun,newspaper
+3,17,北,běi,noun,north
+3,18,北方,běifāng,noun,north
+3,19,被,bèi,preposition,by
+3,20,笔记,bǐjì,noun,notes
+3,21,比较,bǐjiào,verb、preposition、adverb,"to compare; quite, relatively; than"
+3,22,笔记本,bǐjìběn,noun,notebook
+3,23,比如,bǐrú,verb,for example
+3,24,比赛,bǐsài,verb、noun,"to compete; game, match"
+3,25,必须,bìxū,adverb,must
+3,26,变,biàn,verb,"to change, to become"
+3,27,遍,biàn,classifier,measure word for actions
+3,28,变成,biànchéng,verb,"to become, to turn into"
+3,29,变化,biànhuà,verb、noun,to change; change
+3,30,表演,biǎoyǎn,verb,"to perform, to act"
+3,31,别的,biéde,pronoun,other
+3,32,别人,biérén,pronoun,other people
+3,33,宾馆,bīnguǎn,noun,hotel
+3,34,冰,bīng,noun、（verb）,ice; (to freeze)
+3,35,冰激凌,bīngjīlíng,noun,ice cream
+3,36,冰箱,bīngxiāng,noun,refrigerator
+3,37,病人,bìngrén,noun,patient
+3,38,不但,búdàn,conjunction,not only
+3,39,不见,bújiàn,verb,"to disappear, to not see"
+3,40,不用,búyòng,adverb,need not
+3,41,不同,bù tóng,,different
+3,42,不久,bùjiǔ,adjective,"soon, not long after"
+3,43,不行,bùxíng,verb、adjective,"not allowed, won’t do; not good"
+3,44,才,cái,adverb,"just, only"
+3,45,菜单,càidān,noun,menu
+3,46,参加,cānjiā,verb,"to join, to attend"
+3,47,草,cǎo,noun,grass
+3,48,草地,cǎodì,noun,grassland
+3,49,层,céng,classifier,"measure word for layer, floor"
+3,50,查,chá,verb,to check
+3,51,差,chà,adjective、verb,"bad, poor; to lack"
+3,52,差不多,chàbuduō,adjective、adverb,"almost, similar; nearly"
+3,53,尝,cháng,verb,to taste
+3,54,常,cháng,adverb,"often, frequent"
+3,55,常见,cháng jiàn,,common
+3,57,常常,chángcháng,adverb,often
+3,58,衬衫,chènshān,noun,shirt
+3,59,成绩,chéngjì,noun,"score, grade, achievement"
+3,60,城市,chéngshì,noun,city
+3,61,迟到,chídào,verb,to be late
+3,62,出发,chūfā,verb,"to set out, to leave"
+3,63,出生,chūshēng,verb,to be born
+3,64,出院,chūyuàn,verb,to be discharged from hospital
+3,65,初中,chūzhōng,noun,junior high school
+3,66,除了,chúle,preposition,"except, besides"
+3,67,船,chuán,noun,boat
+3,68,春天,chūntiān,noun,spring
+3,69,词典,cídiǎn,noun,dictionary
+3,70,聪明,cōngmíng,adjective,"smart, clever"
+3,71,打扫,dǎsǎo,verb,to clean
+3,72,打算,dǎsuàn,verb、noun,"to plan, intend; plan"
+3,73,大概,dàgài,adjective、adverb、（noun）,"general, rough; probably, approximately; (general idea)"
+3,74,大人,dàren,noun,adult
+3,75,大小,dàxiǎo,noun,size
+3,76,大熊猫,dàxióngmāo,noun,giant panda
+3,77,大衣,dàyī,noun,coat
+3,78,带,dài,verb、（noun）,"to bring, to take; (belt)"
+3,79,担心,dānxīn,verb,to worry
+3,80,蛋糕,dàngāo,noun,cake
+3,81,当然,dāngrán,adverb,of course
+3,82,到处,dàochù,adverb,everywhere
+3,83,得,dé,verb,"to get, to obtain"
+3,84,得到,dédào,verb,"to get, to obtain"
+3,85,得分,défēn,verb、noun,to score; score
+3,86,的话,dehuà,auxiliary,"particle used after a condition clause, if…"
+3,87,得,děi,verb,"must, need"
+3,88,灯,dēng,noun,"lamp, light"
+3,89,地,dì,noun,"ground, earth, land"
+3,90,地点,dìdiǎn,noun,"place, location"
+3,91,地方,dìfang,noun,place
+3,92,地图,dìtú,noun,map
+3,93,电,diàn,noun、（verb）,electricity; (to give an electric shock)
+3,94,电梯,diàntī,noun,elevator
+3,95,电子书,diànzǐshū,noun,e-book
+3,96,丢,diū,verb,"to lose, to throw away"
+3,97,东,dōng,noun,east
+3,98,东北,dōngběi,noun,northeast
+3,99,东方,dōngfāng,noun,east
+3,100,东南,dōngnán,noun,southeast
+3,101,冬天,dōngtiān,noun,winter
+3,102,懂得,dǒngde,verb,to understand
+3,103,动物,dòngwù,noun,animal
+3,104,动物园,dòngwùyuán,noun,zoo
+3,105,短,duǎn,adjective,short
+3,106,短裤,duǎnkù,noun,shorts
+3,107,段,duàn,classifier,"measure word of segment, paragraph"
+3,108,锻炼,duànliàn,verb,to exercise
+3,109,对话,duìhuà,verb,"dialogue, conversation"
+3,110,饿,è,adjective,hungry
+3,111,而且,érqiě,conjunction,"and, moreover"
+3,112,耳朵,ěrduo,noun,ear
+3,113,耳机,ěrjī,noun,earphone
+3,114,发,fā,verb,"to send, to issue"
+3,115,发烧,fāshāo,verb,to have a fever
+3,116,发生,fāshēng,verb,to happen
+3,117,发现,fāxiàn,verb,"to find, to discover"
+3,118,发展,fāzhǎn,verb,to develop
+3,119,方便,fāngbiàn,adjective,convenient
+3,120,方便面,fāngbiànmiàn,noun,instant noodles
+3,121,方法,fāngfǎ,noun,method
+3,122,方向,fāngxiàng,noun,direction
+3,123,房子,fángzi,noun,house
+3,124,放,fàng,verb,"to put, to place"
+3,125,放假,fàngjià,verb,to have a holiday
+3,126,放心,fàngxīn,verb,"to relax, to feel at ease"
+3,127,放学,fàngxué,verb,school is over
+3,128,分开,fēnkāi,verb,to separate
+3,129,风,fēng,noun,wind
+3,130,封,fēng,classifier、（verb）,measure word for letters; (to seal)
+3,131,夫妻,fūqī,noun,husband and wife
+3,132,服务,fúwù,verb,to serve
+3,133,附近,fùjìn,noun,nearby
+3,134,复习,fùxí,verb,to review
+3,135,该,gāi,verb,should
+3,136,干净,gānjìng,adjective,clean
+3,137,感兴趣,gǎn xìngqù,,to be interested in
+3,138,感到,gǎndào,verb,to feel
+3,139,感冒,gǎnmào,noun、verb,cold; to catch a cold
+3,140,干,gàn,verb,"to do, to work"
+3,141,刚,gāng,adverb,"just, just now"
+3,142,刚才,gāngcái,noun,just now
+3,143,刚刚,gānggāng,adverb,"just now, a moment ago"
+3,144,高铁,gāotiě,noun,high-speed rail
+3,145,根据,gēnjù,verb、preposition、（noun）,to base on; according to; (basis)
+3,146,更,gèng,adverb,more
+3,147,公斤,gōngjīn,classifier,kilogram
+3,148,公园,gōngyuán,noun,park
+3,149,工作日,gōngzuòrì,noun,workday
+3,150,故事,gùshi,noun,story
+3,151,刮,guā,verb,"to scrape, to blow"
+3,152,关,guān,verb、（noun）,"to close, to turn off; pass"
+3,153,关机,guānjī,verb,to turn off device
+3,154,关系,guānxì,noun、（verb）,relationship; (to relate)
+3,155,关心,guānxīn,verb,"to care about, to be concerned"
+3,156,关于,guānyú,preposition,"about, regarding"
+3,157,关注,guānzhù,verb,"to pay attention to, to follow"
+3,158,国家,guójiā,noun,country
+3,159,过节,guòjié,verb,to celebrate a festival
+3,160,过去,guòqù,noun,past
+3,161,海,hǎi,noun,sea
+3,162,害怕,hàipà,verb,to be afraid
+3,163,好多,hǎoduō,number,"many, a lot"
+3,164,好久,hǎojiǔ,adjective,a long time
+3,165,好像,hǎoxiàng,verb、adverb,"to seem, as if; perhaps"
+3,166,号码,hàomǎ,noun,"number, code"
+3,167,河,hé,noun,river
+3,168,合适,héshì,adjective,suitable
+3,169,黑板,hēibǎn,noun,blackboard
+3,170,红绿灯,hóng-lǜdēng,noun,traffic light
+3,171,后来,hòulái,noun,"later, afterwards"
+3,172,后年,hòunián,noun,the year after next
+3,173,后天,hòutiān,noun,the day after tomorrow
+3,174,护照,hùzhào,noun,passport
+3,175,花园,huāyuán,noun,garden
+3,176,画家,huàjiā,noun,"painter, artist"
+3,177,欢迎,huānyíng,verb,to welcome
+3,178,还,huán,verb,"to return, to give back"
+3,179,环境,huánjìng,noun,environment
+3,180,换,huàn,verb,"to exchange, to change"
+3,181,黄色,huángsè,noun,yellow
+3,182,回答,huídá,verb,to answer
+3,183,会,huì,noun,meeting
+3,184,会议,huìyì,noun,meeting
+3,185,或,huò,conjunction、（adverb）,"or; (perhaps, maybe)"
+3,186,或者,huòzhě,conjunction,or
+3,187,鸡,jī,noun,chicken
+3,188,几乎,jīhū,adverb,almost
+3,189,机会,jīhuì,noun,opportunity
+3,190,极,jí,adverb,extremely
+3,191,急,jí,adjective、verb,urgent; (to worry)
+3,192,记,jì,verb,to remember
+3,193,季,jì,noun,season
+3,194,季节,jìjié,noun,season
+3,195,加,jiā,verb,to add
+3,196,假期,jiàqī,noun,vacation
+3,197,坚持,jiānchí,verb,to persist
+3,198,检查,jiǎnchá,verb,"to check, to inspect"
+3,199,简单,jiǎndān,adjective,simple
+3,200,检票,jiǎnpiào,verb,ticket checking
+3,201,健康,jiànkāng,adjective,healthy
+3,202,见面,jiànmiàn,verb,to meet
+3,203,讲,jiǎng,verb,"to speak, to talk"
+3,204,角,jiǎo,classifier,"measure word for fractions, angle, currency"
+3,205,脚,jiǎo,noun,foot
+3,206,接,jiē,verb,"to pick up, to receive"
+3,207,街,jiē,noun,street
+3,208,节,jié,classifier、noun、（verb）,"measure word for segments, sections, lessons; festival, joint; (to save, to control)"
+3,209,结婚,jiéhūn,verb,to marry
+3,210,节目,jiémù,noun,program
+3,211,节日,jiérì,noun,festival
+3,212,结束,jiéshù,verb,to end
+3,213,解决,jiějué,verb,to solve
+3,214,姐妹,jiěmèi,noun,sister
+3,215,借,jiè,verb,to borrow
+3,216,斤,jīn,classifier,catty
+3,217,经过,jīngguò,verb、noun,to pass; process
+3,218,经理,jīnglǐ,noun,manager
+3,219,久,jiǔ,adjective,long
+3,220,酒,jiǔ,noun,alcohol
+3,221,旧,jiù,adjective,old
+3,222,句,jù,classifier,measure word of sentence
+3,223,句子,jùzi,noun,sentence
+3,224,决定,juédìng,verb、noun,to decide; decision
+3,225,卡,kǎ,noun,card
+3,226,开花,kāihuā,verb,to bloom
+3,227,开会,kāihuì,verb,to have a meeting
+3,228,开机,kāijī,verb,to turn on device
+3,229,开心,kāixīn,adjective,happy
+3,230,看来,kànlái,verb,"it seems, it appears"
+3,231,可,kě,conjunction、（adverb）,but; (yet)
+3,232,渴,kě,adjective,thirsty
+3,233,可爱,kě’ài,adjective,lovely
+3,234,可是,kěshì,conjunction,but
+3,235,刻,kè,classifier、（verb）,quarter; to carve
+3,236,课本,kèběn,noun,textbook
+3,237,客人,kèrén,noun,guest
+3,238,课文,kèwén,noun,text
+3,239,空调,kōngtiáo,noun,air conditioner
+3,240,哭,kū,verb,to cry
+3,241,筷子,kuàizi,noun,chopsticks
+3,242,矿泉水,kuàngquánshuǐ,noun,mineral water
+3,243,来自,láizì,verb,to come from
+3,244,蓝,lán,adjective,blue
+3,245,老,lǎo,adjective、prefix、（adverb）,"old, aged; prefix indicating seniority or endearment; (always, constantly)"
+3,246,老人,lǎorén,noun,elderly person
+3,247,离开,líkāi,verb,to leave
+3,248,礼物,lǐwù,noun,gift
+3,249,历史,lìshǐ,noun,history
+3,250,脸,liǎn,noun,face
+3,251,练,liàn,verb,to practice
+3,252,练习,liànxí,verb、noun,to practice; exercise
+3,253,凉快,liángkuai,adjective,cool
+3,254,辆,liàng,classifier,measure word for vehicles
+3,255,聊,liáo,verb,to chat
+3,256,聊天儿,liáotiānr,verb,to chat
+3,257,了解,liǎojiě,verb,to understand
+3,258,邻居,línjū,noun,neighbor
+3,259,留学,liúxué,verb,to study abroad
+3,260,留学生,liúxuéshēng,noun,overseas student
+3,261,楼梯,lóutī,noun,stairs
+3,262,路边,lùbiān,noun,roadside
+3,263,路口,lùkǒu,noun,intersection
+3,264,马,mǎ,noun,horse
+3,265,马路,mǎlù,noun,road
+3,266,马上,mǎshàng,adverb,immediately
+3,267,满意,mǎnyì,verb,satisfied
+3,268,毛,máo,classifier、（noun）,measure word for money; (hair)
+3,269,米,mǐ,classifier,meter
+3,270,面前,miànqián,noun,in front of
+3,271,明白,míngbai,adjective、verb,to understand; clear
+3,272,名单,míngdān,noun,name list
+3,273,名人,míngrén,noun,famous person
+3,274,南,nán,noun,south
+3,275,难,nán,adjective、（verb）,difficult; (to make difficult)
+3,276,南方,nánfāng,noun,south
+3,277,难过,nánguò,adjective,sad
+3,278,难看,nánkàn,adjective,ugly
+3,279,男人,nánrén,noun,man
+3,280,男生,nánshēng,noun,boy student
+3,281,难题,nántí,noun,difficult problem
+3,282,难听,nántīng,adjective,unpleasant to hear
+3,283,年级,niánjí,noun,grade
+3,284,年轻,niánqīng,adjective,young
+3,285,牛,niú,noun、（adjective）,cow; (awesome)
+3,286,努力,nǔlì,verb、adjective,to work hard; hardworking
+3,287,女人,nǚrén,noun,woman
+3,288,女生,nǚshēng,noun,girl student
+3,289,爬,pá,verb,to climb
+3,290,怕,pà,verb、（adverb）,to fear; (perhaps)
+3,291,拍照,pāizhào,verb,to take a photo
+3,292,盘子,pánzi,noun,plate
+3,293,胖,pàng,adjective,fat
+3,294,啤酒,píjiǔ,noun,beer
+3,295,平时,píngshí,noun,usually
+3,296,瓶子,píngzi,noun,bottle
+3,297,骑,qí,verb,to ride
+3,298,奇怪,qíguài,adjective,strange
+3,299,其实,qíshí,adverb,actually
+3,300,其他,qítā,pronoun,other
+3,301,起,qǐ,verb、（classifier）,"to rise, to get up; (measure word for events)"
+3,302,起飞,qǐfēi,verb,to take off
+3,303,汽车,qìchē,noun,car
+3,304,铅笔,qiānbǐ,noun,pencil
+3,305,前年,qiánnián,noun,the year before last
+3,306,前天,qiántiān,noun,the day before yesterday
+3,307,清楚,qīngchu,adjective、verb,"clear, obvious; to understand"
+3,308,请假,qǐngjià,verb,to ask for leave
+3,309,请客,qǐngkè,verb,"to invite guests, to treat someone"
+3,310,秋天,qiūtiān,noun,autumn
+3,311,球场,qiúchǎng,noun,"sports field, court"
+3,312,裙子,qúnzi,noun,skirt
+3,313,然后,ránhòu,conjunction,"then, afterwards"
+3,314,热情,rèqíng,adjective,enthusiastic
+3,315,认得,rènde,verb,"to recognize, to know"
+3,316,认为,rènwéi,verb,"to think, to consider"
+3,317,认真,rènzhēn,adjective,"serious, earnest"
+3,318,容易,róngyì,adjective,easy
+3,319,如果,rúguǒ,conjunction,if
+3,320,伞,sǎn,noun,umbrella
+3,321,扫,sǎo,verb,to sweep
+3,322,沙发,shāfā,noun,sofa
+3,323,山,shān,noun,mountain
+3,324,上衣,shàngyī,noun,"jacket, top garment"
+3,325,勺子,sháozi,noun,spoon
+3,326,身边,shēnbiān,noun,by one’s side
+3,327,身高,shēngāo,noun,height
+3,328,声,shēng,noun、classifier,"sound, voice; measure word for sounds"
+3,329,生活,shēnghuó,noun、verb,life; to live
+3,330,生气,shēngqì,verb,to get angry
+3,331,声音,shēngyīn,noun,sound
+3,332,市,shì,noun,city
+3,333,试,shì,verb,to try
+3,334,室,shì,noun,room
+3,335,世界,shìjiè,noun,world
+3,336,收,shōu,verb,to receive
+3,337,收到,shōudào,verb,to receive
+3,338,受,shòu,verb,"to receive, to be affected"
+3,339,瘦,shòu,adjective,"thin, slim"
+3,340,受到,shòudào,verb,"to receive, to be subjected to"
+3,341,叔叔,shūshu,noun,uncle
+3,342,树,shù,noun,tree
+3,343,数学,shùxué,noun,mathematics
+3,344,刷,shuā,verb,"to brush, to scrub"
+3,345,双,shuāng,classifier,"pair, measure word for pairs"
+3,346,水平,shuǐpíng,noun,"level, standard"
+3,347,司机,sījī,noun,driver
+3,348,四季,sìjì,noun,four seasons
+3,349,太阳,tàiyáng,noun,sun
+3,350,糖,táng,noun,"candy, sugar"
+3,351,特别,tèbié,adjective、adverb,special; particularly
+3,352,提高,tígāo,verb,"to raise, to improve"
+3,353,体育,tǐyù,noun,physical education
+3,354,体育馆,tǐyùguǎn,noun,gymnasium
+3,355,甜,tián,adjective,sweet
+3,356,跳,tiào,verb,to jump
+3,357,听说,tīngshuō,verb,to hear said
+3,358,挺,tǐng,adverb、（verb）,"quite, rather; (to endure)"
+3,359,同事,tóngshì,noun,colleague
+3,360,同意,tóngyì,verb,to agree
+3,361,头发,tóufa,noun,hair
+3,362,突然,tūrán,adjective,sudden
+3,363,图书馆,túshūguǎn,noun,library
+3,364,腿,tuǐ,noun,leg
+3,365,外地,wàidì,noun,other place
+3,366,外卖,wàimài,verb、noun,takeaway; to order takeout
+3,367,外语,wàiyǔ,noun,foreign language
+3,368,完成,wánchéng,verb,to complete
+3,369,碗,wǎn,noun,bowl
+3,370,晚点,wǎndiǎn,verb,to be late
+3,371,晚会,wǎnhuì,noun,evening party
+3,372,网球,wǎngqiú,noun,tennis
+3,373,网站,wǎngzhàn,noun,website
+3,374,忘记,wàngjì,verb,to forget
+3,375,为,wèi,preposition,"for, because of, to"
+3,376,为了,wèile,preposition,in order to
+3,377,卫生间,wèishēngjiān,noun,"bathroom, restroom"
+3,378,文化,wénhuà,noun,culture
+3,379,屋子,wūzi,noun,"room, house"
+3,380,西,xī,noun,west
+3,381,西北,xīběi,noun,northwest
+3,382,西方,xīfāng,noun,west
+3,383,西瓜,xīguā,noun,watermelon
+3,384,西南,xīnán,noun,southwest
+3,385,习惯,xíguàn,verb、noun,to be used to; habit
+3,386,喜爱,xǐ’ài,verb,"to like, to love"
+3,387,洗衣机,xǐyījī,noun,washing machine
+3,388,洗澡,xǐzǎo,verb,to take a bath
+3,389,夏天,xiàtiān,noun,summer
+3,390,先,xiān,adverb,"first, before"
+3,391,香蕉,xiāngjiāo,noun,banana
+3,392,相信,xiāngxìn,verb,to believe
+3,393,箱子,xiāngzi,noun,"box, case"
+3,394,向,xiàng,verb、preposition,"to face, to turn toward; toward, to"
+3,395,像,xiàng,verb、（adverb）、（noun）,"to resemble, to be like; (as if, such as); (image, statue, portrait)"
+3,396,相机,xiàngjī,noun,camera
+3,397,小区,xiǎoqū,noun,residential community
+3,398,小心,xiǎoxīn,verb、adjective,to be careful; careful
+3,399,校园,xiàoyuán,noun,campus
+3,400,校长,xiàozhǎng,noun,"principal, headmaster"
+3,401,鞋,xié,noun,shoe
+3,402,心里,xīnlǐ,noun,"heart, mind"
+3,403,新年,xīnnián,noun,New Year
+3,404,新闻,xīnwén,noun,news
+3,405,新鲜,xīnxiān,adjective,fresh
+3,406,信,xìn,verb、noun,to believe; letter
+3,407,信用卡,xìnyòngkǎ,noun,credit card
+3,408,行,xíng,verb、adjective,"to go; okay, permissible"
+3,409,行李,xíngli,noun,luggage
+3,410,兴趣,xìngqù,noun,interest
+3,411,休假,xiūjià,verb,to take a holiday
+3,412,需要,xūyào,verb、noun,to need; need
+3,413,选,xuǎn,verb,to choose
+3,414,选择,xuǎnzé,verb,to choose
+3,415,学期,xuéqī,noun,semester
+3,416,牙,yá,noun,tooth
+3,417,牙刷,yáshuā,noun,toothbrush
+3,418,羊,yáng,noun,sheep
+3,419,养,yǎng,verb,"to raise, to keep"
+3,420,要求,yāoqiú,verb、noun,to demand; requirement
+3,421,页,yè,classifier,measure word for page
+3,422,一定,yídìng,adjective、adverb,certain; certainly
+3,423,一共,yígòng,adverb,"altogether, in total"
+3,424,一块儿,yíkuàir,noun、adverb,the same place; together
+3,425,一样,yíyàng,adjective,same
+3,426,以后,yǐhòu,noun,"later, after"
+3,427,以前,yǐqián,noun,before
+3,428,以上,yǐshàng,noun,"above, more than"
+3,429,以外,yǐwài,noun,"except, besides"
+3,430,以为,yǐwéi,verb,"to think, to believe"
+3,431,以下,yǐxià,noun,"below, less than"
+3,432,一般,yìbān,adjective,"general, ordinary"
+3,433,一边,yìbiān,adverb,at the same time
+3,434,一直,yìzhí,adverb,"always, straight"
+3,435,音乐,yīnyuè,noun,music
+3,436,银行,yínháng,noun,bank
+3,437,银行卡,yínhángkǎ,noun,bank card
+3,438,饮料,yǐnliào,noun,beverage
+3,439,应该,yīnggāi,verb,"should, ought to"
+3,440,影响,yǐngxiǎng,verb、noun,to affect; influence
+3,441,用,yòng,verb,to use
+3,442,邮件,yóujiàn,noun,mail
+3,443,游客,yóukè,noun,tourist
+3,444,游戏,yóuxì,noun,game
+3,445,邮箱,yóuxiāng,noun,mailbox
+3,446,有关,yǒuguān,verb、preposition,to have to do with; concerning
+3,447,有名,yǒumíng,adjective,famous
+3,448,有用,yǒuyòng,adjective,useful
+3,449,又,yòu,adverb,"again, also"
+3,450,羽毛球,yǔmáoqiú,noun,badminton
+3,451,语言,yǔyán,noun,language
+3,452,雨衣,yǔyī,noun,raincoat
+3,453,遇到,yùdào,verb,to encounter
+3,454,遇见,yùjiàn,verb,to meet
+3,455,园,yuán,noun,garden
+3,456,员,yuán,suffix,suffix for person with a certain job
+3,457,愿意,yuànyì,verb,willing
+3,458,越,yuè,adverb,"more, increasingly"
+3,459,月亮,yuèliang,noun,moon
+3,460,运动会,yùndònghuì,noun,sports meet
+3,461,运动员,yùndòngyuán,noun,athlete
+3,462,咱们,zánmen,pronoun,we
+3,463,脏,zāng,adjective,dirty
+3,464,怎么办,zěnme bàn,,what to do
+3,465,怎样,zěnyàng,pronoun,how
+3,466,站,zhàn,verb,to stand; station
+3,467,张,zhāng,verb、classifier,to open; measure word for flat objects
+3,468,长,zhǎng,verb、suffix,to grow; suffix for head
+3,469,着急,zháojí,adjective,anxious
+3,470,照,zhào,verb,"to shine, to photograph"
+3,471,照顾,zhàogù,verb,to take care of
+3,472,照片,zhàopiàn,noun,photo
+3,473,照相,zhàoxiàng,verb,to take a picture
+3,474,直到,zhídào,verb,until
+3,475,只,zhǐ,adverb,"only, merely"
+3,476,纸,zhǐ,noun,paper
+3,477,只能,zhǐ néng,,can only
+3,478,只是,zhǐshì,adverb、conjunction,"only, merely; but"
+3,479,只要,zhǐyào,conjunction,as long as
+3,480,只有,zhǐyǒu,conjunction,only if
+3,481,中,zhōng,noun,middle
+3,482,中间,zhōngjiān,noun,"middle, between"
+3,483,终于,zhōngyú,adverb,finally
+3,484,种,zhǒng,classifier,measure word for kinds
+3,485,重要,zhòngyào,adjective,important
+3,486,周末,zhōumò,noun,weekend
+3,487,主要,zhǔyào,adjective,main
+3,488,注意,zhùyì,verb,to pay attention to
+3,489,住院,zhùyuàn,verb,to be hospitalized
+3,490,字典,zìdiǎn,noun,dictionary
+3,491,自行车,zìxíngchē,noun,bicycle
+3,492,子,zi,suffix,noun suffix
+3,493,总,zǒng,adverb、（verb、adjective）,"always, invariably; (to sum up, to assemble; total, overall)"
+3,494,总是,zǒngshì,adverb,always
+3,495,嘴,zuǐ,noun,mouth
+3,496,最好,zuìhǎo,adverb,best
+3,497,最后,zuìhòu,noun,"last, final"
+3,498,最近,zuìjìn,noun,recently
+3,499,做客,zuòkè,verb,to be a guest
+3,500,作业,zuòyè,noun,homework
